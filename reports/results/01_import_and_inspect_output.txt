@@ -1,0 +1,73 @@
+[1] 1000   15
+Rows: 1,000
+Columns: 15
+$ id                   <dbl> 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15~
+$ website              <chr> "Youtube.com", "Instagram.com", "Amazon.com", "Fa~
+$ country_1            <chr> "United States", "United States", "United States"~
+$ country_2            <chr> "India", "India", "India", "Philippines", "India"~
+$ country_3            <chr> "Brazil", "Brazil", "United Kingdom", "Vietnam", ~
+$ country_4            <chr> "Japan", "Turkey", "Canada", "Canada", "Mexico", ~
+$ country_5            <chr> "Germany", "Argentina", "Colombia", "Thailand", "~
+$ traffic_share_1_pct  <dbl> 19.19, 15.98, 85.91, 24.23, 19.66, 28.59, 33.53, ~
+$ traffic_share_2_pct  <dbl> 8.23, 12.79, 1.17, 6.41, 15.63, 11.86, 14.48, 23.~
+$ traffic_share_3_pct  <dbl> 4.79, 7.39, 0.86, 5.93, 7.37, 4.34, 5.82, 5.11, 3~
+$ traffic_share_4_pct  <dbl> 4.45, 3.82, 0.75, 3.84, 5.26, 3.81, 3.48, 3.29, 3~
+$ traffic_share_5_pct  <dbl> 3.65, 3.53, 0.68, 3.65, 4.31, 3.56, 3.43, 3.05, 2~
+$ category             <chr> "Streaming", "Social Network", "E-Commerce", "Soc~
+$ date                 <chr> "2026-09", "2026-09", "2026-09", "2026-09", "2026~
+$ top5_total_share_pct <dbl> 40.31, 43.51, 89.37, 44.06, 52.23, 52.16, 60.74, ~
+                  id              website            country_1 
+                   0                    0                    0 
+           country_2            country_3            country_4 
+                   0                    0                    0 
+           country_5  traffic_share_1_pct  traffic_share_2_pct 
+                   0                    0                    0 
+ traffic_share_3_pct  traffic_share_4_pct  traffic_share_5_pct 
+                   0                    0                    0 
+            category                 date top5_total_share_pct 
+                   0                    0                    0 
+[1] 1
+# A tibble: 2 x 15
+     id website  country_1 country_2   country_3 country_4 country_5
+  <dbl> <chr>    <chr>     <chr>       <chr>     <chr>     <chr>    
+1   608 Trip.com Japan     South Korea Malaysia  Thailand  Hong Kong
+2   803 Trip.com Japan     South Korea Malaysia  Thailand  Hong Kong
+# i 8 more variables: traffic_share_1_pct <dbl>, traffic_share_2_pct <dbl>,
+#   traffic_share_3_pct <dbl>, traffic_share_4_pct <dbl>,
+#   traffic_share_5_pct <dbl>, category <chr>, date <chr>,
+#   top5_total_share_pct <dbl>
+[1] 1
+# A tibble: 23 x 2
+   category          n
+   <chr>         <int>
+ 1 Technology      290
+ 2 Entertainment    97
+ 3 Education        88
+ 4 Reference        70
+ 5 News             67
+ 6 Business         62
+ 7 Creativity       46
+ 8 Hosting          39
+ 9 Travel           38
+10 E-Commerce       37
+# i 13 more rows
+# A tibble: 3 x 2
+  date        n
+  <chr>   <int>
+1 2026-09    89
+2 2026-10   876
+3 2026-11    35
+ traffic_share_1_pct traffic_share_2_pct traffic_share_3_pct
+ Min.   : 5.51       Min.   : 0.490      Min.   : 0.200     
+ 1st Qu.:19.82       1st Qu.: 6.360      1st Qu.: 4.350     
+ Median :31.61       Median : 8.590      Median : 5.595     
+ Mean   :37.08       Mean   : 9.661      Mean   : 5.962     
+ 3rd Qu.:50.98       3rd Qu.:11.980      3rd Qu.: 7.152     
+ Max.   :97.44       Max.   :41.110      Max.   :23.080     
+ traffic_share_4_pct traffic_share_5_pct top5_total_share_pct
+ Min.   : 0.140      Min.   : 0.110      Min.   : 23.57      
+ 1st Qu.: 3.337      1st Qu.: 2.650      1st Qu.: 46.46      
+ Median : 4.315      Median : 3.560      Median : 58.17      
+ Mean   : 4.464      Mean   : 3.554      Mean   : 60.72      
+ 3rd Qu.: 5.383      3rd Qu.: 4.383      3rd Qu.: 73.96      
+ Max.   :17.060      Max.   :12.790      Max.   :100.00      

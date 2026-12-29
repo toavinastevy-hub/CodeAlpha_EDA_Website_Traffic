@@ -1,0 +1,70 @@
+
+--- Q1a: Countries that are the #1 audience ---
+# A tibble: 10 x 3
+   country_1      n_sites_first pct_of_sites
+   <chr>                  <int>        <dbl>
+ 1 United States            768         77  
+ 2 India                     59          5.9
+ 3 Japan                     20          2  
+ 4 United Kingdom            18          1.8
+ 5 Indonesia                 17          1.7
+ 6 Germany                   15          1.5
+ 7 Brazil                    13          1.3
+ 8 China                     12          1.2
+ 9 France                    10          1  
+10 Russia                     9          0.9
+
+--- Q1b: Countries appearing in the top 5 ---
+# A tibble: 12 x 4
+   country        n_sites_top5 mean_share_when_present pct_of_sites
+   <chr>                 <int>                   <dbl>        <dbl>
+ 1 United States           961                    33.4         96.3
+ 2 India                   621                     8.9         62.2
+ 3 United Kingdom          607                     7           60.8
+ 4 Canada                  442                     4.6         44.3
+ 5 Germany                 279                     6.5         28  
+ 6 Brazil                  241                     7.3         24.1
+ 7 Australia               231                     3.8         23.1
+ 8 Japan                   180                    11.1         18  
+ 9 Indonesia               151                     8.8         15.1
+10 France                  145                     7.2         14.5
+11 Mexico                  104                     4.9         10.4
+12 Russia                  104                     8.7         10.4
+
+--- Q2: Top-country share by category ---
+# A tibble: 19 x 6
+   category_grouped             n median_top1 mean_top1    q1    q3
+   <chr>                    <int>       <dbl>     <dbl> <dbl> <dbl>
+ 1 News                        67        54.9      54.2  33.1  71.3
+ 2 Publishing                  12        49.5      54.2  41.9  71.4
+ 3 Travel                      37        49.1      48.6  19.7  70.1
+ 4 Health                      24        48        47    37.5  57.2
+ 5 Education                   87        36.5      40.2  22.8  54.7
+ 6 E-Commerce                  37        36.1      44.8  29.8  64  
+ 7 Streaming                   14        36        36.7  19.4  44.9
+ 8 Entertainment               97        35.8      39.2  25    50  
+ 9 Business                    62        34.6      39.4  20.9  54.1
+10 Finance                     25        34.2      40.9  21.7  61.8
+11 Social Network              26        30.2      34.6  20.8  46.9
+12 Reference                   70        30        34.6  20.6  48.7
+13 Hosting                     39        29.1      29.9  19.4  40.1
+14 Sports                      21        28.6      36.2  16.6  62.9
+15 Technology                 290        24.8      30.8  17.5  40.1
+16 Search Engines              12        23.8      35    20.9  47.1
+17 AI                          14        22.6      26.7  17.2  29.3
+18 Creativity                  46        22.4      29.1  16    35.1
+19 Other (small categories)    18        20.3      29.8  16.3  33.4
+
+Kruskal-Wallis: H = 120.53 | df = 18 | p-value = <2e-16 | epsilon-squared = 0.121 
+
+--- Q3: US-led vs other-led ---
+# A tibble: 2 x 5
+  lead_group                n median_top1 mean_top1 median_top5_total
+  <chr>                 <int>       <dbl>     <dbl>             <dbl>
+1 Another country is #1   230        22.4      30.5              55.7
+2 US is #1 audience       768        33.7      39.1              59.2
+
+Wilcoxon: W = 62428.5 | p-value = 1.46e-11 | rank-biserial = -0.29 
+Median top-country share: US-led = 33.71 | other-led = 22.35 
+
+Charts saved in visualizations/

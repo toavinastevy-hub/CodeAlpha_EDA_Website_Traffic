@@ -1,0 +1,55 @@
+Rows in raw data: 1000 
+Rows after removing duplicates: 999 
+
+--- CHECKS ---
+Rows: 998 
+Duplicate websites: 0 
+Missing values: 0 
+Rows flagged repeated country: 2 
+Date range: 2026-09-01 to 2026-11-01 
+Negative rest_of_world values: 0 
+# A tibble: 19 x 2
+   category_grouped             n
+   <chr>                    <int>
+ 1 Technology                 290
+ 2 Entertainment               97
+ 3 Education                   87
+ 4 Reference                   70
+ 5 News                        67
+ 6 Business                    62
+ 7 Creativity                  46
+ 8 Hosting                     39
+ 9 E-Commerce                  37
+10 Travel                      37
+11 Social Network              26
+12 Finance                     25
+13 Health                      24
+14 Sports                      21
+15 Other (small categories)    18
+16 AI                          14
+17 Streaming                   14
+18 Publishing                  12
+19 Search Engines              12
+
+Saved: data/processed/traffic_clean_wide.csv
+Rows: 998
+Columns: 19
+$ id                    <dbl> 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 1~
+$ website               <chr> "Youtube.com", "Instagram.com", "Amazon.com", "F~
+$ country_1             <chr> "United States", "United States", "United States~
+$ country_2             <chr> "India", "India", "India", "Philippines", "India~
+$ country_3             <chr> "Brazil", "Brazil", "United Kingdom", "Vietnam",~
+$ country_4             <chr> "Japan", "Turkey", "Canada", "Canada", "Mexico",~
+$ country_5             <chr> "Germany", "Argentina", "Colombia", "Thailand", ~
+$ traffic_share_1_pct   <dbl> 19.19, 15.98, 85.91, 24.23, 19.66, 28.59, 33.53,~
+$ traffic_share_2_pct   <dbl> 8.23, 12.79, 1.17, 6.41, 15.63, 11.86, 14.48, 23~
+$ traffic_share_3_pct   <dbl> 4.79, 7.39, 0.86, 5.93, 7.37, 4.34, 5.82, 5.11, ~
+$ traffic_share_4_pct   <dbl> 4.45, 3.82, 0.75, 3.84, 5.26, 3.81, 3.48, 3.29, ~
+$ traffic_share_5_pct   <dbl> 3.65, 3.53, 0.68, 3.65, 4.31, 3.56, 3.43, 3.05, ~
+$ category              <chr> "Streaming", "Social Network", "E-Commerce", "So~
+$ date                  <date> 2026-09-01, 2026-09-01, 2026-09-01, 2026-09-01,~
+$ top5_total_share_pct  <dbl> 40.31, 43.51, 89.37, 44.06, 52.23, 52.16, 60.74,~
+$ website_original      <chr> "Youtube.com", "Instagram.com", "Amazon.com", "F~
+$ repeated_country_flag <lgl> FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE,~
+$ rest_of_world_pct     <dbl> 59.69, 56.49, 10.63, 55.94, 47.77, 47.84, 39.26,~
+$ category_grouped      <chr> "Streaming", "Social Network", "E-Commerce", "So~

@@ -1,0 +1,85 @@
+
+--- Q4: Sites with a top-country share >= 90% ---
+Number of sites: 10 
+# A tibble: 10 x 4
+   website        category   country_1     traffic_share_1_pct
+   <chr>          <chr>      <chr>                       <dbl>
+ 1 Gap.com        E-Commerce United States                97.4
+ 2 Citi.com       Finance    United States                96.7
+ 3 Craigslist.org E-Commerce United States                94.1
+ 4 Iqiyi.com      Streaming  China                        93.7
+ 5 Delta.com      Travel     United States                92.5
+ 6 Rebrand.ly     Technology Indonesia                    92.3
+ 7 Aa.com         Travel     United States                90.7
+ 8 Cricbuzz.com   Sports     India                        90.6
+ 9 Expedia.com    Travel     United States                90.5
+10 United.com     Travel     United States                90.3
+
+By country:
+# A tibble: 4 x 2
+  country_1         n
+  <chr>         <int>
+1 United States     7
+2 China             1
+3 India             1
+4 Indonesia         1
+
+By category:
+# A tibble: 6 x 2
+  category       n
+  <chr>      <int>
+1 Travel         4
+2 E-Commerce     2
+3 Finance        1
+4 Sports         1
+5 Streaming      1
+6 Technology     1
+
+--- Q5: % of websites led by the US, by category ---
+# A tibble: 19 x 3
+   category_grouped         n_cat pct_us_led
+   <chr>                    <int>      <dbl>
+ 1 Publishing                  12       91.7
+ 2 Entertainment               97       90.7
+ 3 Education                   87       86.2
+ 4 Health                      24       83.3
+ 5 Business                    62       80.6
+ 6 AI                          14       78.6
+ 7 Streaming                   14       78.6
+ 8 E-Commerce                  37       78.4
+ 9 Other (small categories)    18       77.8
+10 Technology                 290       77.2
+11 Reference                   70       77.1
+12 Finance                     25       76  
+13 News                        67       74.6
+14 Creativity                  46       71.7
+15 Travel                      37       67.6
+16 Social Network              26       65.4
+17 Hosting                     39       64.1
+18 Search Engines              12       41.7
+19 Sports                      21       33.3
+
+--- % of websites led by India, by category (top 6) ---
+# A tibble: 6 x 3
+  category_grouped n_cat pct_india_led
+  <chr>            <int>         <dbl>
+1 Creativity          46          19.6
+2 Sports              21          14.3
+3 Technology         290           8.6
+4 Health              24           8.3
+5 Search Engines      12           8.3
+6 AI                  14           7.1
+
+Chi-square: X2 = 56.48 | simulated p-value = 1e-04 | Cramer's V = 0.238 
+
+--- Q6: Spearman correlation matrix ---
+        Share 1 Share 2 Share 3 Share 4 Share 5
+Share 1    1.00   -0.37   -0.53   -0.59   -0.68
+Share 2   -0.37    1.00    0.60    0.43    0.35
+Share 3   -0.53    0.60    1.00    0.77    0.65
+Share 4   -0.59    0.43    0.77    1.00    0.85
+Share 5   -0.68    0.35    0.65    0.85    1.00
+
+Share 1 vs Share 2: rho = -0.37 | p-value = <2e-16 
+
+Charts saved in visualizations/

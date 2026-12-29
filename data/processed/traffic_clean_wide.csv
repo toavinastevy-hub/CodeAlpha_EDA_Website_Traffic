@@ -1,0 +1,999 @@
+id,website,country_1,country_2,country_3,country_4,country_5,traffic_share_1_pct,traffic_share_2_pct,traffic_share_3_pct,traffic_share_4_pct,traffic_share_5_pct,category,date,top5_total_share_pct,website_original,repeated_country_flag,rest_of_world_pct,category_grouped
+1,Youtube.com,United States,India,Brazil,Japan,Germany,19.19,8.23,4.79,4.45,3.65,Streaming,2026-09-01,40.31,Youtube.com,FALSE,59.69,Streaming
+2,Instagram.com,United States,India,Brazil,Turkey,Argentina,15.98,12.79,7.39,3.82,3.53,Social Network,2026-09-01,43.51,Instagram.com,FALSE,56.49,Social Network
+3,Amazon.com,United States,India,United Kingdom,Canada,Colombia,85.91,1.17,0.86,0.75,0.68,E-Commerce,2026-09-01,89.37,Amazon.com,FALSE,10.63,E-Commerce
+4,Facebook.com,United States,Philippines,Vietnam,Canada,Thailand,24.23,6.41,5.93,3.84,3.65,Social Network,2026-09-01,44.06,Facebook.com,FALSE,55.94,Social Network
+5,Whatsapp.com,Brazil,India,Indonesia,Mexico,Peru,19.66,15.63,7.37,5.26,4.31,Social Network,2026-09-01,52.23,Whatsaap.com,FALSE,47.77,Social Network
+6,X.com,United States,Japan,United Kingdom,Turkey,Spain,28.59,11.86,4.34,3.81,3.56,Social Network,2026-09-01,52.16,X.com,FALSE,47.84,Social Network
+7,Medium.com,United States,India,United Kingdom,Indonesia,Canada,33.53,14.48,5.82,3.48,3.43,Business,2026-09-01,60.74,Medium.com,FALSE,39.26,Business
+8,Quora.com,United States,India,United Kingdom,Canada,Indonesia,42.66,23.34,5.11,3.29,3.05,Reference,2026-09-01,77.45,Quora.com,FALSE,22.55,Reference
+9,Tiktok.com,Brazil,United States,Indonesia,Vietnam,Germany,32.32,13.79,3.83,3.43,2.61,Social Network,2026-09-01,55.98,Tiktok.com,FALSE,44.02,Social Network
+10,Reddit.com,United States,United Kingdom,Canada,India,Australia,48.4,6.76,5.71,5.6,3.17,Social Network,2026-09-01,69.64,Reddit.com,FALSE,30.36,Social Network
+11,Wikipedia.org,United States,India,United Kingdom,Japan,Germany,20.22,9.06,6.18,6.17,4.72,Reference,2026-09-01,46.35,Wikipedia.org,FALSE,53.65,Reference
+12,Github.com,United States,India,China,Russia,Germany,17.53,11.57,10.5,7.55,4.08,Technology,2026-09-01,51.23,Github.com,FALSE,48.77,Technology
+13,Netflix.com,United States,India,Brazil,United Kingdom,Germany,20.05,6.73,4.97,4.72,4.24,Streaming,2026-09-01,40.71,Netflix.com,FALSE,59.29,Streaming
+14,Disney+.com,United States,United Kingdom,Brazil,Canada,Mexico,29.79,6.08,5.62,4.59,4.52,Streaming,2026-09-01,50.6,Disney+.com,FALSE,49.4,Streaming
+15,Pinterest.com,United States,Brazil,India,Russia,United Kingdom,24.43,6.65,5.9,4.57,3.25,Social Network,2026-09-01,44.8,Pinterest.com,FALSE,55.2,Social Network
+16,Telegram.org,Russia,Ukraine,India,Brazil,United States,16.26,8.86,7.72,4.75,4.6,Social Network,2026-09-01,42.19,Telegram.org,FALSE,57.81,Social Network
+17,Letterboxd.com,United States,United Kingdom,Canada,India,Brazil,29.55,7.05,4.8,4.52,4.24,Entertainment,2026-09-01,50.16,Letterboxd.com,FALSE,49.84,Entertainment
+18,Microsoft.com,United States,India,United Kingdom,Brazil,Japan,23,5.78,5.3,4.6,4.56,Technology,2026-09-01,43.24,Microsoft.com,FALSE,56.76,Technology
+19,Twitch.tv,United States,Russia,Germany,France,Spain,24.11,10.15,8.79,6.5,4.82,Entertainment,2026-09-01,54.37,Twitch.tv,FALSE,45.63,Entertainment
+20,Discord.com,United States,Brazil,Philippines,India,United Kingdom,30.12,4.38,4.33,4.11,3.71,Social Network,2026-09-01,46.65,Discord.com,FALSE,53.35,Social Network
+21,Shopify.com,United States,United Kingdom,India,Canada,Germany,43.61,6.48,5.85,4.5,3.6,Business,2026-09-01,64.04,Shopify.com,FALSE,35.96,Business
+22,Chatgpt.com,United States,India,Brazil,Japan,United Kingdom,19.53,9.72,5.65,4.89,3.66,AI,2026-09-01,43.45,Chatgpt.com,FALSE,56.55,AI
+23,Canva.com,United States,Indonesia,Brazil,India,Philippines,18.45,10.84,7.1,4.82,4.82,Creativity,2026-09-01,46.03,Canva.com,FALSE,53.97,Creativity
+24,Primevideo.com,India,United States,Brazil,Canada,Italy,15.09,11.22,9.18,7.54,6.54,Streaming,2026-09-01,49.57,Primevideo.com,FALSE,50.43,Streaming
+25,Ebay.com,United States,Mexico,Canada,Japan,Brazil,79.68,1.49,1.08,0.96,0.94,E-Commerce,2026-09-01,84.15,Ebay.com,FALSE,15.85,E-Commerce
+26,Blogger.com,United States,India,Brazil,Indonesia,Spain,14.6,13.06,10.31,6.35,4.68,Creativity,2026-09-01,49,Blogger.com,FALSE,51,Creativity
+27,Wordpress.com,United States,India,Indonesia,United Kingdom,India,23.93,7.06,6.23,4.82,4.42,Technology,2026-09-01,46.46,Wordpress.com,TRUE,53.54,Technology
+28,Mozilla.com,China,United States,Germany,India,Russia,14.95,12.45,10.99,6.36,5.1,Technology,2026-09-01,49.85,Mozilla.com,FALSE,50.15,Technology
+29,Adobe.com,United States,Brazil,India,Japan,South Korea,23.18,12.97,9.03,6.72,2.77,Creativity,2026-09-01,54.67,Adobe.com,FALSE,45.33,Creativity
+30,Stackoverflow.com,United States,United Kingdom,Germany,India,France,21.94,8.41,7.49,6.31,3.83,Technology,2026-09-01,47.98,Stackoverflow.com,FALSE,52.02,Technology
+31,Dailymotion.com,United States,India,France,Philippines,Germany,15.89,14.27,7.2,5.07,3.98,Streaming,2026-09-01,46.41,Dailymotion.com,FALSE,53.59,Streaming
+32,Outlook.cloud.microsoft,United States,Japan,Canada,United Kingdom,India,41.37,5.44,4.68,4.42,3.93,Business,2026-09-01,59.84,Outlook.cloud.microsoft,FALSE,40.16,Business
+33,Snapchat.com,United States,India,United Kingdom,France,Canada,28.68,12.53,6.72,6.23,4.72,Social Network,2026-09-01,58.88,Snapchat.com,FALSE,41.12,Social Network
+34,Unsplash.com,India,United States,United Kingdom,Indonesia,France,22.11,15.9,3.39,2.99,2.7,Creativity,2026-09-01,47.09,Unsplash.com,FALSE,52.91,Creativity
+35,Gemini.com,United States,Japan,India,Brazil,Indonesia,11.96,7.01,6.87,5.12,4.87,AI,2026-09-01,35.83,Gemini.com,FALSE,64.17,AI
+36,Duolingo.com,United States,Brazil,United Kingdom,India,Germany,24.19,7.24,4.43,4.37,3.96,Education,2026-09-01,44.19,Duolingo.com,FALSE,55.81,Education
+37,Imgur.com,United States,Japan,Canada,Taiwan,Germany,36.81,12.12,5.77,5.03,4.08,Hosting,2026-09-01,63.81,Imgur.com,FALSE,36.19,Hosting
+38,Udemy.com,India,United States,Brazil,Japan,Mexico,22.96,15.38,7.63,3.93,3.34,Education,2026-09-01,53.24,Udemy.com,FALSE,46.76,Education
+39,Deepseek.com,China,Russia,United States,Hong Kong,India,44.49,10.86,5.5,3.01,2.75,AI,2026-09-01,66.61,Deepseek.com,FALSE,33.39,AI
+40,Temu.com,United States,Brazil,Japan,South Korea,United Kingdom,32.35,12.39,4.62,3.67,3.56,E-Commerce,2026-09-01,56.59,Temu.com,FALSE,43.41,E-Commerce
+41,Uber.com,United States,Brazil,United Kingdom,Mexico,India,23.52,18.07,7.15,7.01,4.3,Travel,2026-09-01,60.05,Uber.com,FALSE,39.95,Travel
+42,Tripadvisor.com,United States,United Kingdom,Germany,Poland,Italy,53.83,5.52,2.09,1.84,1.69,Travel,2026-09-01,64.97,Tripadvisor.com,FALSE,35.03,Travel
+43,Spotify.com,United States,Brazil,India,United Kingdom,Mexico,24.59,14.58,4.33,4,3.27,Entertainment,2026-09-01,50.77,Spotify.com,FALSE,49.23,Entertainment
+44,Imdb.com,United States,India,United Kingdom,Canada,Germany,29.04,15.16,7.81,4.7,2.96,Entertainment,2026-09-01,59.67,Imdb.com,FALSE,40.33,Entertainment
+45,Msn.com,United States,Canada,Germany,Japan,France,31.65,6.2,6.01,5.74,4.86,News,2026-09-01,54.46,Msn.com,FALSE,45.54,News
+46,Opera.com,United States,India,Brazil,France,Nigeria,23.04,9.75,6.88,6.03,5.38,Technology,2026-09-01,51.08,Opera.com,FALSE,48.92,Technology
+47,Oracle.com,United States,India,China,Brazil,Mexico,25.31,22.02,2.92,2.8,2.54,Technology,2026-09-01,55.59,Oracle.com,FALSE,44.41,Technology
+48,Hbomax.com,United States,Brazil,Mexico,Spain,Poland,39.68,10.51,5.51,3.57,3.27,Streaming,2026-09-01,62.54,Hbomax.com,FALSE,37.46,Streaming
+49,Aliexpress.com,South Korea,Brazil,United States,France,Spain,11.68,8.44,6.44,6.03,5.55,E-Commerce,2026-09-01,38.14,Aliexpress.com,FALSE,61.86,E-Commerce
+50,Academia.edu,United States,Indonesia,Brazil,Mexico,India,15.47,8.87,6.21,5.39,5.1,Education,2026-09-01,41.04,Academia.edu,FALSE,58.96,Education
+51,Fandom.com,United States,Russia,United Kingdom,Canada,Philippines,41.48,5.08,4.68,3.8,3.14,Entertainment,2026-09-01,58.18,Fandom.com,FALSE,41.82,Entertainment
+52,Mega.nz,United States,India,Mexico,Brazil,Spain,11.66,7.7,6.21,4.23,3.76,Hosting,2026-09-01,33.56,Mega.nz,FALSE,66.44,Hosting
+53,Translate.com,United States,Vietnam,Germany,Indonesia,Turkey,11.25,5.54,5.07,4.39,3.68,Reference,2026-09-01,29.93,Translate.com,FALSE,70.07,Reference
+54,Linkedin.com,United States,India,United Kingdom,Canada,Brazil,30.19,9.94,6.42,4.49,4.27,Social Network,2026-09-01,55.31,Linkedin.com,FALSE,44.69,Social Network
+55,Giphy.com,United States,India,United Kingdom,Vietnam,Canada,28.81,8.03,4.48,3.67,3.61,Entertainment,2026-09-01,48.6,Giphy.com,FALSE,51.4,Entertainment
+56,Pexels.com,India,United States,Brazil,Indonesia,Vietnam,22.6,11.74,5.1,3.38,3.01,Creativity,2026-09-01,45.83,Pexels.com,FALSE,54.17,Creativity
+57,EpicGames.com,United States,India,Brazil,China,Russia,16.57,8.39,5.81,5.6,4.12,Entertainment,2026-09-01,40.49,EpicGames.com,FALSE,59.51,Entertainment
+58,GoDaddy.com,United States,India,United Kingdom,Canada,Brazil,41.38,13.61,4.84,3.49,2.87,Technology,2026-09-01,66.19,GoDaddy.com,FALSE,33.81,Technology
+59,Weather.com,United States,Japan,France,Brazil,Germany,42.75,14.42,8.18,4.03,3.07,Weather,2026-09-01,72.45,Weather.com,FALSE,27.55,Other (small categories)
+60,About.me,United States,India,Indonesia,United Kingdom,Canada,22.92,14.51,7.95,4.43,3.25,Technology,2026-09-01,53.06,About.me,FALSE,46.94,Technology
+61,Xbox.com,United States,Brazil,Mexico,United Kingdom,India,34.44,9.85,9.3,6.51,3.87,Weather,2026-09-01,63.97,Xbox.com,FALSE,36.03,Other (small categories)
+62,Drive.google.com.com,United States,Japan,India,Brazil,Indonesia,20.32,8.14,7.19,6.71,5.24,Hosting,2026-09-01,47.6,Drive.google.com.com,FALSE,52.4,Hosting
+63,Istockphoto.com,United States,India,Brazil,Germany,Japan,18.63,10.07,4.74,4.01,3.68,Entertainment,2026-09-01,41.13,Istockphoto.com,FALSE,58.87,Entertainment
+64,Vimeo.com,United States,United Kingdom,Japan,Brazil,India,38.68,5.23,4.85,4.46,3.83,Streaming,2026-09-01,57.05,Vimeo.com,FALSE,42.95,Streaming
+65,Linktr.ee,United States,Indonesia,Brazil,United Kingdom,India,27.23,13.44,12.4,4.91,3.31,Technology,2026-09-01,61.29,Linktr.ee,FALSE,38.71,Technology
+66,Play.Google.com,India,United States,Indonesia,Japan,Philippines,19.43,8.63,6.64,3.98,3.95,E-Commerce,2026-09-01,42.63,Play.Google.com,FALSE,57.37,E-Commerce
+67,Gravatar.com,United States,India,Vietnam,Indonesia,Brazil,19.2,8.67,4.89,4.38,3.98,Technology,2026-09-01,41.12,Gravatar.com,FALSE,58.88,Technology
+68,Weebly.com,United States,India,Canada,United Kingdom,Italy,42.88,5.24,4.76,4.4,3.15,Hosting,2026-09-01,60.43,Weebly.com,FALSE,39.57,Hosting
+69,Paypal.com,United States,Germany,United Kingdom,Italy,France,46.38,16.09,7.67,5.43,4.95,Finance,2026-09-01,80.52,Paypal.com,FALSE,19.48,Finance
+70,Forbes.com,United States,United Kingdom,India,Canada,Australia,67.17,6.72,5.06,4.29,2.99,News,2026-09-01,86.23,Forbes.com,FALSE,13.77,News
+71,Archieve.org.com,United States,India,Russia,United Kingdom,Brazil,26.03,13.7,6.84,4.17,3.06,Education,2026-09-01,53.8,Archieve.org.com,FALSE,46.2,Education
+72,Shutterstock.com,United States,India,Russia,United Kingdom,Brazil,26.03,13.7,6.84,4.17,3.06,Education,2026-09-01,53.8,Shutterstock.com,FALSE,46.2,Education
+73,Disqus.com,United States,Brazil,Italy,Hungary,United Kingdom,46.34,7.27,6.19,4.84,3.78,Technology,2026-09-01,68.42,Disqus.com,FALSE,31.58,Technology
+74,Ign.com,United States,United Kingdom,Canada,Brazil,Austria,47.38,8.79,6.63,4.98,2.54,Entertainment,2026-09-01,70.32,Ign.com,FALSE,29.68,Entertainment
+75,Messenger.com,Philippines,United States,Vietnam,Poland,Australia,47.05,10.39,7.4,6.97,3.8,Social Network,2026-09-01,75.61,Messenger.com,FALSE,24.39,Social Network
+76,Dropbox.com,United States,Japan,United Kingdom,Australia,Canada,36.53,10.12,5.4,3.26,3.23,Hosting,2026-09-01,58.54,Dropbox.com,FALSE,41.46,Hosting
+77,Mediafire.com,Indonesia,Brazil,Mexico,India,United States,21.55,9,5.99,5.38,4.55,Hosting,2026-09-01,46.47,Mediafire.com,FALSE,53.53,Hosting
+78,Shazam.com,United States,Russia,India,Germany,United Kingdom,15.82,10.89,10.77,3.85,2.98,Entertainment,2026-09-01,44.31,Shazam.com,FALSE,55.69,Entertainment
+79,Goodreads.com,United States,United Kingdom,India,Canada,Australia,43.52,6.92,5.35,5.26,3.99,Reference,2026-09-01,65.04,Goodreads.com,FALSE,34.96,Reference
+80,Deezer.com,France,Brazil,United States,Germany,Mexico,35.8,14.35,6.7,4.91,2.83,Entertainment,2026-09-01,64.59,Deezer.com,FALSE,35.41,Entertainment
+81,IEEE.org,United States,India,China,South Korea,Germany,21.47,13.64,12.9,4.28,2.87,Education,2026-09-01,55.16,IEEE.org,FALSE,44.84,Education
+82,Dw.com,Germany,United States,Ukraine,Turkey,Colombia,21.62,11.47,5.14,3.4,3.32,News,2026-09-01,44.95,Dw.com,FALSE,55.05,News
+83,Airbnb.com,United States,France,Brazil,United Kingdom,Philippines,65.98,2.26,2.09,1.85,1.7,Travel,2026-09-01,73.88,Airbnb.com,FALSE,26.12,Travel
+84,Odoo.com,Mexico,United States,India,Saudi Arabia,Belgium,10.89,6.44,6.35,5.96,5.6,Technology,2026-09-01,35.24,Odoo.com,FALSE,64.76,Technology
+85,Evernote.com,United States,Japan,Brazil,India,South Korea,26.92,9.8,6.96,6.09,4.02,Technology,2026-09-01,53.79,Evernote.com,FALSE,46.21,Technology
+86,Box.com,Japan,United States,United Kingdom,India,Canada,50.95,36.38,1.59,0.85,0.79,Hosting,2026-09-01,90.56,Box.com,FALSE,9.44,Hosting
+87,Gettyimages.com,United States,Philippines,Russia,Indonesia,Pakistan,55.48,2.67,2.31,2.08,2.01,Creativity,2026-09-01,64.55,Gettyimages.com,FALSE,35.45,Creativity
+88,Cisco.com,United States,India,Japan,Canada,United Kingdom,44.78,13.46,3.47,2.73,2.14,Creativity,2026-09-01,66.58,Cisco.com,FALSE,33.42,Creativity
+89,Cloudflare.com,United States,India,China,Brazil,Indonesia,16.51,7.79,6.73,4.58,4.27,Technology,2026-09-01,39.88,Cloudflare.com,FALSE,60.12,Technology
+90,Cnn.com,United States,Canada,United Kingdom,India,Mexico,62.07,8.83,2.48,1.87,1.54,News,2026-10-01,76.79,Cnn.com,FALSE,23.21,News
+91,Reuters.com,United States,United Kingdom,India,Japan,Canada,47.26,7.95,7.69,4.5,4.46,News,2026-10-01,71.86,Reuters.com,FALSE,28.14,News
+92,Bit.ly,United States,Indonesia,Brazil,India,Philippines,24.7,21.59,5.12,4.04,3.77,Technology,2026-10-01,59.22,Bit.ly,FALSE,40.78,Technology
+93,Hotmart.com,Brazil,Mexico,Colombia,United States,Argentina,69.14,5.99,5.48,3.99,2.24,Technology,2026-10-01,86.84,Hotmart.com,FALSE,13.16,Technology
+94,Researchgate.net,United States,India,Indonesia,Philippines,Brazil,18.17,8.45,6.16,4.85,3.56,Education,2026-10-01,41.19,Researchgate.net,FALSE,58.81,Education
+95,Themeforest.net,India,United States,Pakistan,Germany,United Kingdom,16.77,11.28,8.41,3.5,2.75,Technology,2026-10-01,42.71,Themeforest.net,FALSE,57.29,Technology
+96,Ibm.com,United States,India,Japan,United Kingdom,Canada,31.45,21.63,4.97,2.74,2.72,Technology,2026-10-01,63.51,Ibm.com,FALSE,36.49,Technology
+97,Scribd.com,India,Indonesia,United States,Philippines,Brazil,17.89,12.05,7.88,5.51,4.59,Education,2026-10-01,47.92,Scribd.com,FALSE,52.08,Education
+98,Booking.com,United States,Brazil,Germany,United Kingdom,France,12.05,7.73,6.45,6.28,5.62,Travel,2026-10-01,38.13,Booking.com,FALSE,61.87,Travel
+99,Enable-Javascript.com,Thailand,United States,Brazil,India,Germany,34.22,16.01,5.69,5.47,3.34,Technology,2026-10-01,64.73,Enable-Javascript.com,FALSE,35.27,Technology
+100,Bbc.com,United States,United Kingdom,India,Brazil,Canada,19.63,10.19,7.59,7.39,6.29,News,2026-10-01,51.09,Bbc.com,FALSE,48.91,News
+101,Dreamstime.com,United States,India,Brazil,Mexico,Russia,18.97,12.58,6.21,4.39,4.09,Creativity,2026-10-01,46.24,Dreamstime.com,FALSE,53.76,Creativity
+102,Soundcloud.com,United States,United Kingdom,Germany,Vietnam,Ukraine,25.53,5.87,5.11,4.69,3.87,Entertainment,2026-10-01,45.07,Soundcloud.com,FALSE,54.93,Entertainment
+103,Cutt.ly,Indonesia,Thailand,India,United States,Bangladesh,55.23,12.29,9.72,1.88,1.83,Search Engines,2026-10-01,80.95,Cutt.ly,FALSE,19.05,Search Engines
+104,Playstation.com,United States,Japan,United Kingdom,Germany,Brazil,23.22,7.48,6.93,6.76,5.76,Entertainment,2026-10-01,50.15,Playstation.com,FALSE,49.85,Entertainment
+105,Surveymonkey.com,United States,Brazil,United Kingdom,Canada,Japan,40.81,20.61,5.9,3.19,3.17,Technology,2026-10-01,73.68,Surveymonkey.com,FALSE,26.32,Technology
+106,Skype.com,United States,Russia,India,Sri Lanka,Thailand,23.65,7.64,7.5,5.42,3.49,Technology,2026-10-01,47.7,Skype.com,FALSE,52.3,Technology
+107,Zoom.com,United States,Japan,Indonesia,Ukraine,Russia,35.34,8.17,5.84,4.15,3.58,Technology,2026-10-01,57.08,Zoom.com,FALSE,42.92,Technology
+108,Deviantart.com,United States,Brazil,Germany,United Kingdom,India,40.95,5.39,4.26,4.16,3.6,Creativity,2026-10-01,58.36,Deviantart.com,FALSE,41.64,Creativity
+109,Deloitte.com,India,United States,United Kingdom,Japan,Germany,31.58,31.12,5.66,2.54,2.03,Business,2026-10-01,72.93,Deloitte.com,FALSE,27.07,Business
+110,Aljazeera.com,United States,India,Canada,United Kingdom,Australia,27.04,15.16,8.44,8.03,6.54,News,2026-10-01,65.21,Aljazeera.com,FALSE,34.79,News
+111,Nba.com,United States,Philippines,Canada,Taiwan,Australia,61.61,5.18,4.55,3.32,2.74,Entertainment,2026-10-01,77.4,Nba.com,FALSE,22.6,Entertainment
+112,Sciencemag.com,United States,China,United Kingdom,Hong Kong,Germany,30.36,21.85,11.54,6.78,4.47,News,2026-10-01,75,Sciencemag.com,FALSE,25,News
+113,Docs.Google.com,United States,Indonesia,India,Japan,Brazil,22.74,9.06,8.07,6.86,6.57,Business,2026-10-01,53.3,Docs.Google.com,FALSE,46.7,Business
+114,Feedburner.com,United States,India,France,Japan,Spain,38.89,17.27,7.95,5.95,5.34,Technology,2026-10-01,75.4,Feedburner.com,FALSE,24.6,Technology
+115,Slideshare.com,India,Indonesia,Philippines,United States,Mexico,25.18,9.51,7.84,5.58,5.27,Social Network,2026-10-01,53.38,Slideshare.com,FALSE,46.62,Social Network
+116,Who.int,United States,India,Mexico,Philippines,Indonesia,16.54,6.38,4.49,4.39,4.37,Government,2026-10-01,36.17,Who.int,FALSE,63.83,Other (small categories)
+117,3dexperience.3ds.com,United States,France,India,Germany,South Korea,26.41,13.45,7.7,6.51,5.3,Technology,2026-10-01,59.37,3dexperience.3ds.com,FALSE,40.63,Technology
+118,Blog.google.com,United States,India,Germany,United Kingdom,Canada,27.39,9.5,3.92,3.81,2.8,News,2026-10-01,47.42,Blog.google.com,FALSE,52.58,News
+119,Ok.ru,Russia,Belarus,United States,Kazakhstan,Germany,74.37,3.06,2.8,2.15,1.9,Social Network,2026-10-01,84.28,Ok.ru,FALSE,15.72,Social Network
+120,Bluesky.com,United States,Canada,Mexico,India,United Kingdom,62.61,5.97,4.24,4.23,3.68,Technology,2026-10-01,80.73,Bluesky.com,FALSE,19.27,Technology
+121,Developers.google.com,United States,India,Japan,Brazil,Indonesia,15.59,13.6,4.99,4.73,3.89,Technology,2026-10-01,42.8,Developers.google.com,FALSE,57.2,Technology
+122,Wiley.com,United States,Canada,United Kingdom,Australia,China,32.3,6.27,4.63,4.59,4.36,Education,2026-10-01,52.15,Wiley.com,FALSE,47.85,Education
+123,Afternic.com,China,Morocco,United States,Saudi Arabia,Pakistan,42.26,12.21,8.5,4.76,4.27,Hosting,2026-10-01,72,Afternic.com,FALSE,28,Hosting
+124,Namecheap.com,United States,India,Pakistan,United Kingdom,Canada,29.09,8.9,5.74,5.17,3.47,Hosting,2026-10-01,52.37,Namecheap.com,FALSE,47.63,Hosting
+125,Photos.google.com,United States,Japan,India,Brazil,Mexico,23.66,8.88,6.87,6.64,3.35,Creativity,2026-10-01,49.4,Photos.google.com,FALSE,50.6,Creativity
+126,Issuu.com,United States,United Kingdom,Italy,Ukraine,Australia,30.6,8.54,5.81,4.4,3.43,News,2026-10-01,52.78,Issuu.com,FALSE,47.22,News
+127,Bloomberg.com,United States,India,United Kingdom,Canada,Japan,49.74,7,5.9,4.69,4.66,News,2026-10-01,71.99,Bloomberg.com,FALSE,28.01,News
+128,Office.com,United States,United Kingdom,Canada,Australia,Japan,36.53,7.1,5.51,3.97,3.93,Technology,2026-10-01,57.04,Office.com,FALSE,42.96,Technology
+129,Plesk.com,Germany,United States,Spain,Japan,India,8.46,7.21,4.92,4.63,4.6,Hosting,2026-10-01,29.82,Plesk.com,FALSE,70.18,Hosting
+130,Creativecommons.org,United States,India,France,Germany,Brazil,22.13,4.31,3.84,3.75,3.65,Hosting,2026-10-01,37.68,Creativecommons.org,FALSE,62.32,Hosting
+131,Tools.google.com,United States,Japan,India,United Kingdom,Canada,14.64,10.05,5.06,3.88,3.85,Technology,2026-10-01,37.48,Tools.google.com,FALSE,62.52,Technology
+132,Youronlinechoices.com,Italy,United States,Germany,Guatemala,France,25.56,22.64,9.3,6.79,6.73,Technology,2026-10-01,71.02,Youronlinechoices.com,FALSE,28.98,Technology
+133,Ted.com,United States,United Kingdom,Canada,India,Japan,40.4,4.61,4.05,3.48,1.96,Education,2026-10-01,54.5,Ted.com,FALSE,45.5,Education
+134,Sciencedirect.com,United States,India,United Kingdom,Australia,Canada,25.19,7.08,4.37,4.2,3.89,Reference,2026-10-01,44.73,Sciencedirect.com,FALSE,55.27,Reference
+135,Gmail.com,United States,India,Canada,United Kingdom,Poland,48.3,6.9,3.51,3.26,2.48,Technology,2026-10-01,64.45,Gmail.com,FALSE,35.55,Technology
+136,Photobucket.com,United States,United Kingdom,India,Canada,Indonesia,52.09,6.58,3.8,3.28,2.51,Creativity,2026-10-01,68.26,Photobucket.com,FALSE,31.74,Creativity
+137,Wikimedia.org,United States,Germany,India,Russia,France,21.81,6.39,5.74,4.26,3.85,Reference,2026-10-01,42.05,Wikimedia.org,FALSE,57.95,Reference
+138,Myspace.com,United States,United Kingdom,India,Germany,Canada,57.92,4.62,2.94,2.05,2.01,Social Network,2026-10-01,69.54,Myspace.com,FALSE,30.46,Social Network
+139,W3.org,United States,India,Spain,Russia,Germany,22.46,6.58,3.49,3.25,3.17,Technology,2026-10-01,38.95,W3.org,FALSE,61.05,Technology
+140,Office365.com,United States,United Kingdom,Australia,Canada,Brazil,49.9,5.73,5.34,4.52,2.83,Technology,2026-10-01,68.32,Office365.com,FALSE,31.68,Technology
+141,Expireddomains.com,United States,Brazil,India,United Kingdom,Russia,27.56,6.57,6.54,5.02,4.35,Hosting,2026-10-01,50.04,Expireddomains.com,FALSE,49.96,Hosting
+142,Namebright.com,United States,Morocco,India,Saudi Arabia,Algeria,40.51,12,10.79,6.04,5.24,Hosting,2026-10-01,74.58,Namebright.com,FALSE,25.42,Hosting
+143,Myaccount.google.com,United States,India,Japan,Brazil,Philippines,19.57,11.01,6.64,6.13,3.14,Technology,2026-10-01,46.49,Myaccount.google.com,FALSE,53.51,Technology
+144,Buydomains.com,United States,India,United Kingdom,Italy,France,38.97,23.93,7.81,3.04,2.97,Hosting,2026-10-01,76.72,Buydomains.com,FALSE,23.28,Hosting
+145,Typepad.com,United States,United Kingdom,Switzerland,Sweden,Germany,53.27,41.11,2.22,1.18,1.13,Technology,2026-10-01,98.91,Typepad.com,FALSE,1.09,Technology
+146,Nginx.org,United States,India,Canada,Vietnam,Russia,8.68,7.42,4.3,4.2,4.17,Technology,2026-10-01,28.77,Nginx.org,FALSE,71.23,Technology
+147,Tinyurl.com,Indonesia,India,United States,Philippines,Japan,26,23.29,11.94,3.39,2.54,Technology,2026-10-01,67.16,Tinyurl.com,FALSE,32.84,Technology
+148,4shared.com,Thailand,Brazil,India,United States,South Korea,28.4,12,6.8,4.77,3.76,Hosting,2026-10-01,55.73,4shared.com,FALSE,44.27,Hosting
+149,Un.org,United States,India,United Kingdom,Brazil,Mexico,19.32,6.58,4.29,3.47,3.4,Government,2026-10-01,37.06,Un.org,FALSE,62.94,Other (small categories)
+150,Hugedomains.com,United States,India,China,Brazil,Germany,30.32,12.08,4.4,4.08,2.97,Hosting,2026-10-01,53.85,Hugedomains.com,FALSE,46.15,Hosting
+151,Nature.com,United States,China,United Kingdom,India,South Korea,37.59,6.11,5.55,5.23,4.12,Education,2026-10-01,58.6,Nature.com,FALSE,41.4,Education
+152,Trustpilot.com,United States,United Kingdom,Germany,Italy,France,20.92,19.34,8.99,7.19,6.95,Business,2026-10-01,63.39,Trustpilot.com,FALSE,36.61,Business
+153,Storage.googleapis.com,United States,Japan,Russia,Brazil,India,33.74,7.31,6.94,6.87,5.66,Technology,2026-10-01,60.52,Storage.googleapis.com,FALSE,39.48,Technology
+154,Myadcenter.google.com,United States,Brazil,Japan,India,France,31.98,8.94,6.91,6.2,5.25,Technology,2026-10-01,59.28,Myadcenter.google.com,FALSE,40.72,Technology
+155,Books.google.com,United States,Japan,India,Brazil,Italy,28.4,9.14,8.41,4.94,4.18,Education,2026-10-01,55.07,Books.google.com,FALSE,44.93,Education
+156,Theverge.com,United States,United Kingdom,Canada,India,Australia,61.4,7.47,4.77,3.73,2.52,News,2026-10-01,79.89,Theverge.com,FALSE,20.11,News
+157,Wix.com,United States,United Kingdom,Brazil,Japan,India,32.39,7.34,5.83,5.16,4.58,Hosting,2026-10-01,55.3,Wix.com,FALSE,44.7,Hosting
+158,Theguardian.com,United Kingdom,United States,Canada,Australia,India,36.39,23.42,6.06,5.91,2.11,News,2026-10-01,73.89,Theguardian.com,FALSE,26.11,News
+159,Sendspace.com,South Africa,United States,India,Russia,Germany,10.76,10.51,8.04,6.24,6.04,Hosting,2026-10-01,41.59,Sendspace.com,FALSE,58.41,Hosting
+160,List-manage.com,United States,United Kingdom,Canada,Germany,Australia,40.67,10.96,5.3,4.3,4.26,Business,2026-10-01,65.49,List-manage.com,FALSE,34.51,Business
+161,Android.com,United States,India,Japan,Brazil,Russia,16.98,12.79,5.91,5.2,4.48,Technology,2026-10-01,45.36,Android.com,FALSE,54.64,Technology
+162,Icann.org,United States,India,China,Indonesia,Canada,28.36,6.24,3.37,3.09,2.97,Technology,2026-10-01,44.03,Icann.org,FALSE,55.97,Technology
+163,Springer.com,United States,India,Germany,United Kingdom,Australia,22.27,7.2,6.52,4.39,4.34,Education,2026-10-01,44.72,Springer.com,FALSE,55.28,Education
+164,Ovhcloud.com,France,Poland,United States,Spain,Italy,45.15,7.3,5.72,4.46,4.28,Hosting,2026-10-01,66.91,Ovhcloud.com,FALSE,33.09,Hosting
+165,Instructables.com,United States,United Kingdom,Canada,India,Australia,49.45,7.57,6.26,4.08,3.24,Technology,2026-10-01,70.6,Instructables.com,FALSE,29.4,Technology
+166,Namepros.com,United States,India,Saudi Arabia,Singapore,Nigeria,16.08,12.52,8.85,8.2,3.31,Hosting,2026-10-01,48.96,Namepros.com,FALSE,51.04,Hosting
+167,Apache.org,China,United States,India,Germany,South Korea,14.82,13.37,9.03,3.88,3.17,Technology,2026-10-01,44.27,Apache.org,FALSE,55.73,Technology
+168,Code.google.com,United States,India,China,Kazakhstan,Indonesia,15.64,7.9,5.74,5.41,4.46,Hosting,2026-10-01,39.15,Code.google.com,FALSE,60.85,Hosting
+169,Safety.google.com,Thailand,United States,Germany,India,Brazil,19.75,19.55,5.6,3.9,3.11,Search Engines,2026-10-01,51.91,Safety.google.com,FALSE,48.09,Search Engines
+170,Sciencedaily.com,United States,United Kingdom,Canada,India,Australia,59.35,6.33,5.45,5.02,2.23,Education,2026-10-01,78.38,Sciencedaily.com,FALSE,21.62,Education
+171,Hubspot.com,United States,United Kingdom,France,Japan,Brazil,36.68,8,4.71,4.65,3.91,E-Commerce,2026-10-01,57.95,Hubspot.com,FALSE,42.05,E-Commerce
+172,Eventbrite.com,United States,United Kingdom,Canada,Australia,Italy,78.04,6.84,3.91,1.6,1,E-Commerce,2026-10-01,91.39,Eventbrite.com,FALSE,8.61,E-Commerce
+173,Change.org,Brazil,United States,United Kingdom,France,Germany,17.36,16.7,12.74,9.5,5.03,Funding,2026-10-01,61.33,Change.org,FALSE,38.67,Other (small categories)
+174,Calameo.com,France,Italy,United States,Spain,Colombia,44.08,6.63,5.63,4.2,3.48,Publishing,2026-10-01,64.02,Calameo.com,FALSE,35.98,Publishing
+175,Britannica.com,United States,India,United Kingdom,Canada,Australia,50.29,7.94,5.69,5.31,4.52,Reference,2026-10-01,73.75,Britannica.com,FALSE,26.25,Reference
+176,Bandcamp.com,United States,United Kingdom,Germany,Canada,France,30.1,11.87,6.87,4.61,4.46,Entertainment,2026-10-01,57.91,Bandcamp.com,FALSE,42.09,Entertainment
+177,Wired.com,United States,United Kingdom,Canada,India,Australia,65.6,5.21,5.17,2.47,2.27,Technology,2026-10-01,80.72,Wired.com,FALSE,19.28,Technology
+178,Vistaprint.com,United States,China,United Kingdom,Canada,India,86.32,3.54,0.72,0.58,0.44,Publishing,2026-10-01,91.6,Vistaprint.com,FALSE,8.4,Publishing
+179,Engadget.com,United States,United Kingdom,Canada,Singapore,Australia,58.85,6.74,5.01,2.54,2.37,Technology,2026-10-01,75.51,Engadget.com,FALSE,24.49,Technology
+180,Disney.com,United States,Canada,Indonesia,United Kingdom,Brazil,54.39,10.05,3.49,2.94,2.58,Entertainment,2026-10-01,73.45,Disney.com,FALSE,26.55,Entertainment
+181,Arxiv.org,United States,China,India,Germany,United Kingdom,35.21,8.38,7.14,4.98,4.55,Publishing,2026-10-01,60.26,Arxiv.org,FALSE,39.74,Publishing
+182,Cnbc.com,United States,Canada,India,Singapore,United Kingdom,78.14,5.58,2.34,1.66,1.56,News,2026-10-01,89.28,Cnbc.com,FALSE,10.72,News
+183,Dropcatch.com,United States,Indonesia,India,Nigeria,Thailand,13.27,11.26,8.64,7.31,7.01,Technology,2026-10-01,47.49,Dropcatch.com,FALSE,52.51,Technology
+184,Kickstarter.com,United States,United Kingdom,Canada,Germany,Australia,52.49,9.85,5.4,3.85,2.58,Finance,2026-10-01,74.17,Kickstarter.com,FALSE,25.83,Finance
+185,Sagepub.com,United States,Australia,United Kingdom,Canada,India,33.76,7.08,6.1,5.25,4.76,Publishing,2026-10-01,56.95,Sagepub.com,FALSE,43.05,Publishing
+186,Nationalgeographic.com,United States,United Kingdom,Canada,Australia,India,57.63,5.02,3.95,3.33,3.12,Education,2026-10-01,73.05,Nationalgeographic.com,FALSE,26.95,Education
+187,Buzzfeed.com,United States,Japan,United Kingdom,Canada,Austria,57.96,11.4,6.9,4.95,3.63,News,2026-10-01,84.84,Buzzfeed.com,FALSE,15.16,News
+188,Wiktionary.org,United States,Russia,Germany,France,Greece,22.77,8.44,6.45,5.56,4.27,Reference,2026-10-01,47.49,Wiktionary.org,FALSE,52.51,Reference
+189,Gizmodo.com,United States,Canada,United Kingdom,Spain,India,59.99,6.05,4.98,3.2,2.25,Technology,2026-10-01,76.47,Gizmodo.com,FALSE,23.53,Technology
+191,Workspace.google.com,United States,Japan,France,Brazil,Spain,26.22,6.85,6.57,5.13,4.14,Technology,2026-10-01,48.91,Workspace.google.com,FALSE,51.09,Technology
+192,Aws.amazon.com,United States,India,Japan,Brazil,United Kingdom,21.84,12.22,11.28,9.74,8.69,Technology,2026-10-01,63.77,Aws.amazon.com,FALSE,36.23,Technology
+193,Lycos.com,United States,Indonesia,Germany,China,Spain,60.01,8.33,7.95,4.87,3.44,Search Engines,2026-10-01,84.6,Lycos.com,FALSE,15.4,Search Engines
+194,Groups.google.com,United States,Japan,Italy,India,Brazil,25.4,15.15,5.72,5.17,4.01,Technology,2026-10-01,55.45,Groups.google.com,FALSE,44.55,Technology
+195,Tes.com,United Kingdom,Australia,United States,United Arab Emirates,Thailand,51.82,6.1,5.94,5.62,2.92,Education,2026-10-01,72.4,Tes.com,FALSE,27.6,Education
+196,Techcrunch.com,United States,India,United Kingdom,Canada,Germany,58.36,7.54,4.47,3.94,1.31,Technology,2026-10-01,75.62,Techcrunch.com,FALSE,24.38,Technology
+197,Business.google.com,United States,Brazil,Japan,India,Indonesia,16.26,10.32,9.57,8.64,3.75,Business,2026-10-01,48.54,Business.google.com,FALSE,51.46,Business
+198,Wikihow.com,United States,Russia,United Kingdom,India,Canada,34.26,9.28,6.16,6.14,4.45,Reference,2026-10-01,60.29,Wikihow.com,FALSE,39.71,Reference
+199,Statista.com,United States,Germany,United Kingdom,India,Canada,26.16,21.6,6.89,3.9,3.72,Business,2026-10-01,62.27,Statista.com,FALSE,37.73,Business
+200,Netlify.com,United States,India,United Kingdom,France,Canada,17.08,10.91,3.95,3.11,2.96,Technology,2026-10-01,38.01,Netlify.com,FALSE,61.99,Technology
+201,Pixabay.com,India,United States,Indonesia,Brazil,Germany,19.7,11.23,4.81,4.61,3.72,Creativity,2026-10-01,44.07,Pixabay.com,FALSE,55.93,Creativity
+202,Finance.yahoo.com,United States,Canada,United Kingdom,India,Austria,65,6.05,2.43,2.19,2.03,News,2026-10-01,77.7,Finance.yahoo.com,FALSE,22.3,News
+203,Addtoany.com,United States,Spain,France,Singapore,India,34.96,9.57,7.65,7.34,6.59,News,2026-10-01,66.11,Addtoany.com,FALSE,33.89,News
+204,Wsj.com,United States,Canada,United Kingdom,India,Australia,81.68,3.26,1.43,1.24,0.89,News,2026-10-01,88.5,Wsj.com,FALSE,11.5,News
+205,Unesco.org,United States,Mexico,India,France,Philippines,16.19,6.21,6.09,5.61,4.26,Government,2026-10-01,38.36,Unesco.org,FALSE,61.64,Other (small categories)
+206,Cpanel.com,United States,India,Indonesia,Pakistan,United Kingdom,15.57,7.45,4.53,4.15,4.01,Technology,2026-10-01,35.71,Cpanel.com,FALSE,64.29,Technology
+207,Zendesk.com,United States,Japan,Brazil,United Kingdom,France,32.45,13.11,10.13,5.55,3,Technology,2026-10-01,64.24,Zendesk.com,FALSE,35.76,Technology
+208,Firebase.google.com,India,United States,Brazil,Vietnam,South Korea,12.51,10.81,6.01,3.94,3.15,Technology,2026-10-01,36.42,Firebase.google.com,FALSE,63.58,Technology
+209,Video.google.com,India,Turkey,United States,France,Japan,21.67,19.55,13.99,6.07,3.7,Search Engines,2026-10-01,64.98,Video.google.com,FALSE,35.02,Search Engines
+210,Entrepeuner.com,United States,India,Canada,United Kingdom,South Africa,45.69,8.34,4.38,2.57,1.88,Business,2026-10-01,62.86,Entrepeuner.com,FALSE,37.14,Business
+211,France24.com,France,United States,Canada,United Kingdom,Spain,30.96,12.65,5.41,4.72,3.29,News,2026-10-01,57.03,France24.com,FALSE,42.97,News
+212,Mdpi.com,United States,India,Philippines,China,United Kingdom,18.81,5.91,4.24,3.74,3.51,Education,2026-10-01,36.21,Mdpi.com,FALSE,63.79,Education
+213,Salesforce.com,United States,Japan,India,United Kingdom,Australia,42.13,23.49,6.83,3.6,1.94,Technology,2026-10-01,77.99,Salesforce.com,FALSE,22.01,Technology
+214,Timeout.com,United States,United Kingdom,Australia,Singapore,Canada,29.55,25.69,16.08,3.9,2.89,Entertainment,2026-10-01,78.11,Timeout.com,FALSE,21.89,Entertainment
+215,Geo.io,Germany,United States,Switzerland,Austria,Australia,80.13,3.47,2.3,2.09,1.62,Travel,2026-10-01,89.61,Geo.io,FALSE,10.39,Travel
+216,Thefreedictionary.com,United States,United Kingdom,Canada,India,Australia,42.46,6.67,3.77,3.24,2.84,Reference,2026-10-01,58.98,Thefreedictionary.com,FALSE,41.02,Reference
+217,Php.net,Japan,United States,Germany,China,India,14.38,11.8,6.7,4.64,4.12,Technology,2026-10-01,41.64,Php.net,FALSE,58.36,Technology
+218,Pnas.org,United States,China,Canada,United Kingdom,India,33.56,4.96,4.26,4.24,4.07,Education,2026-10-01,51.09,Pnas.org,FALSE,48.91,Education
+219,Calendar.google.com,United States,Japan,United Kingdom,Brazil,Canada,33.64,22.94,3.22,3.2,2.94,Technology,2026-10-01,65.94,Calendar.google.com,FALSE,34.06,Technology
+220,Hbr.org,United States,India,United Kingdom,Canada,Australia,40.16,4.85,4.47,4.31,3.59,Reference,2026-10-01,57.38,Hbr.org,FALSE,42.62,Reference
+221,Gitlab.com,United States,India,France,Germany,United Kingdom,19.33,8.15,6.49,5.47,4.16,Technology,2026-10-01,43.6,Gitlab.com,FALSE,56.4,Technology
+222,Behance.net,India,United States,Brazil,Russia,Vietnam,12.41,7.63,6.03,4.1,4.04,Creativity,2026-10-01,34.21,Behance.net,FALSE,65.79,Creativity
+223,Parallels.com,United States,India,United Kingdom,Thailand,Canada,28.02,7.5,5.66,4.27,3.96,Technology,2026-10-01,49.41,Parallels.com,FALSE,50.59,Technology
+224,Sony.com,United States,Brazil,Japan,United Kingdom,Germany,29.7,5.46,5.43,5.29,4.37,Technology,2026-10-01,50.25,Sony.com,FALSE,49.75,Technology
+225,Blackberry.com,Indonesia,United States,India,Pakistan,United Kingdom,23.01,9.69,5.06,4.89,4.28,Technology,2026-10-01,46.93,Blackberry.com,FALSE,53.07,Technology
+226,Google.com,United States,India,Japan,Brazil,United Kingdom,19.23,8.22,6.53,6.16,3.31,Search Engines,2026-10-01,43.45,Google.com,FALSE,56.55,Search Engines
+227,Intel.com,United States,India,China,Turkey,United Kingdom,27.76,9.73,5.38,3,2.8,Technology,2026-10-01,48.67,Intel.com,FALSE,51.33,Technology
+228,Elseiver.com,United States,China,India,Australia,Canada,27.12,5.51,5.18,3.82,3.79,Education,2026-10-01,45.42,Elseiver.com,FALSE,54.58,Education
+229,Alexa.amazon.com,United States,United Kingdom,Brazil,Australia,Germany,50.46,3.93,3.57,3.45,3.35,AI,2026-10-01,64.76,Alexa.amazon.com,FALSE,35.24,AI
+230,Ads.google.com,United States,Brazil,India,Japan,Indonesia,15.33,9.91,7.8,6.85,4.82,Business,2026-10-01,44.71,Ads.google.com,FALSE,55.29,Business
+231,Newscientist.com,United States,United Kingdom,Australia,Canada,India,33.35,25.47,4.45,4.2,3.52,Education,2026-10-01,70.99,Newscientist.com,FALSE,29.01,Education
+232,Euronews.com,Italy,Germany,United States,Turkey,United Kingdom,12.39,11.48,9.7,9.22,9.08,News,2026-10-01,51.87,Euronews.com,FALSE,48.13,News
+233,Joomla.org,Germany,Russia,Thailand,United States,France,11.11,7.4,6.68,4.31,3.98,Technology,2026-10-01,33.48,Joomla.org,FALSE,66.52,Technology
+234,Appsflyer.com,United States,Brazil,South Korea,France,India,20.01,16.6,9.94,8.24,5.86,Technology,2026-10-01,60.65,Appsflyer.com,FALSE,39.35,Technology
+235,Brave.com,United States,India,Mexico,France,United Kingdom,25.56,15.25,5.89,5.52,4.55,Technology,2026-10-01,56.77,Brave.com,FALSE,43.23,Technology
+236,Duckduckgo.com,United States,Germany,United Kingdom,Canada,France,44.39,9.19,5.32,3.74,3.44,Search Engines,2026-10-01,66.08,Duckduckgo.com,FALSE,33.92,Search Engines
+237,Tagmanager.google.com,United States,Japan,India,Brazil,United Kingdom,13.29,10.48,4.64,4.48,4.04,Technology,2026-10-01,36.93,Tagmanager.google.com,FALSE,63.07,Technology
+238,One.google.com,United States,Brazil,India,Spain,Indonesia,16.44,8.84,7.19,4.11,3.26,AI,2026-10-01,39.84,One.google.com,FALSE,60.16,AI
+239,Itunes.apple.com,United States,India,United Kingdom,Japan,Brazil,22.3,13.21,4.92,4.6,4.43,AI,2026-10-01,49.46,Itunes.apple.com,FALSE,50.54,AI
+240,Maps.google.com,Japan,United States,Turkey,India,France,28.2,8.53,7.01,5.21,4.32,Technology,2026-10-01,53.27,Maps.google.com,FALSE,46.73,Technology
+241,Flickr.com,United States,United Kingdom,Brazil,Germany,Spain,30.82,8.82,4.84,4.68,3.89,Creativity,2026-10-01,53.05,Flickr.com,FALSE,46.95,Creativity
+242,Support.google.com,India,Brazil,United States,Indonesia,Japan,17.2,7.51,7.22,6.94,5.83,Technology,2026-10-01,44.7,Support.google.com,FALSE,55.3,Technology
+243,Chrome.com,Japan,Indonesia,South Korea,Philippines,India,9.86,7.29,6.76,5.99,5.53,Search Engines,2026-10-01,35.43,Chrome.com,FALSE,64.57,Search Engines
+244,Code.jquery.com,United States,India,Japan,China,Brazil,23.65,16.49,9.69,7.46,5.88,Technology,2026-10-01,63.17,Code.jquery.com,FALSE,36.83,Technology
+245,Etsy.com,United States,United Kingdom,Germany,Canada,France,58.28,8.21,5.54,4.05,3.51,E-Commerce,2026-10-01,79.59,Etsy.com,FALSE,20.41,E-Commerce
+246,Policies.google.com,Brazil,Indonesia,United States,India,Turkey,9.86,9.33,6.85,5.25,4.01,Technology,2026-10-01,35.3,Policies.google.com,FALSE,64.7,Technology
+247,Businessinsider.com,United States,United Kingdom,India,Canada,South Africa,63.57,5.88,4.84,4.75,3.84,News,2026-10-01,82.88,Businessinsider.com,FALSE,17.12,News
+248,Support.apple.com,United States,United Kingdom,Japan,Germany,China,32.08,6.69,6.43,3.76,3.4,Technology,2026-10-01,52.36,Support.apple.com,FALSE,47.64,Technology
+249,Accounts.google.com,United States,India,Brazil,Japan,United Kingdom,21.63,9.35,5.7,4.92,3.05,Search Engines,2026-10-01,44.65,Accounts.google.com,FALSE,55.35,Search Engines
+250,Mailchimp.com,United States,United Kingdom,Canada,Australia,Italy,46.28,7.34,5.42,4.05,2.64,Technology,2026-10-01,65.73,Mailchimp.com,FALSE,34.27,Technology
+251,Tumblr.com,United States,United Kingdom,Canada,India,Germany,46.82,6.28,4.04,3.62,3.07,Social Network,2026-10-01,63.83,Tumblr.com,FALSE,36.17,Social Network
+252,Slack.com,United States,Japan,India,United Kingdom,Canada,35.09,20.8,5.25,4.4,2.91,Business,2026-10-01,68.45,Slack.com,FALSE,31.55,Business
+253,Mixcloud.com,United States,United Kingdom,Germany,Netherlands,France,19.98,14.83,6.14,3.24,2.8,Entertainment,2026-10-01,46.99,Mixcloud.com,FALSE,53.01,Entertainment
+254,Addons.mozilla.org,China,Germany,United States,Russia,India,18.95,13.47,11.41,6.42,4.98,Technology,2026-10-01,55.23,Addons.mozilla.org,FALSE,44.77,Technology
+255,Grok.com,United States,India,Brazil,Vietnam,Indonesia,25.27,7.18,4.1,3.79,2.96,AI,2026-10-01,43.3,Grok.com,FALSE,56.7,AI
+256,Jsdelivr.com,United States,China,United Kingdom,India,South Korea,16.3,8.84,8.78,4.63,2.75,Technology,2026-10-01,41.3,Jsdelivr.com,FALSE,58.7,Technology
+257,Meetup.com,United States,United Kingdom,Canada,Australia,Germany,46.56,9.56,5.99,4.95,4.02,Social Network,2026-10-01,71.08,Meetup.com,FALSE,28.92,Social Network
+258,Vox.com,United States,Canada,United Kingdom,United Arab Emirates,Australia,68.42,4.17,3.75,2.28,1.7,News,2026-10-01,80.32,Vox.com,FALSE,19.68,News
+259,Arstechnica.com,United States,Canada,United Kingdom,Australia,Switzerland,65.6,5.26,4.1,2.14,1.93,Technology,2026-10-01,79.03,Arstechnica.com,FALSE,20.97,Technology
+260,Support.mozilla.org,Germany,United States,China,Japan,France,28.16,9.4,7.27,7.07,3.98,Technology,2026-10-01,55.88,Support.mozilla.org,FALSE,44.12,Technology
+261,Steemit.com,United States,India,South Korea,Indonesia,United Kingdom,19.83,10.65,6.72,3.35,3.05,News,2026-10-01,43.6,Steemit.com,FALSE,56.4,News
+262,W3Schools.com,India,United States,United Kingdom,Philippines,Pakistan,21.4,15.81,5.64,3.59,3.35,Technology,2026-10-01,49.79,W3Schools.com,FALSE,50.21,Technology
+263,Moz.com,United States,Pakistan,India,United Kingdom,Canada,25.52,14.81,14.52,2.93,2.62,Technology,2026-10-01,60.4,Moz.com,FALSE,39.6,Technology
+264,Drupal.org,United States,France,India,United Kingdom,Germany,14.03,10.49,6.61,4.49,3.38,Technology,2026-10-01,39,Drupal.org,FALSE,61,Technology
+265,Sourceforge.com,United States,India,Russia,China,Germany,14.12,7.72,7.24,4.74,4.1,Technology,2026-10-01,37.92,Sourceforge.com,FALSE,62.08,Technology
+266,Thenextweb.com,United States,United Kingdom,Italy,France,Germany,16.87,10.72,6.45,6.19,5.86,News,2026-10-01,46.09,Thenextweb.com,FALSE,53.91,News
+267,Trends.google.com,United States,India,United Kingdom,Pakistan,Indonesia,24.02,11.38,4.19,3.29,2.94,Reference,2026-10-01,45.82,Trends.google.com,FALSE,54.18,Reference
+268,Cnet.com,United States,Japan,India,United Kingdom,Canada,48.84,11.93,4.27,3.36,3.27,Technology,2026-10-01,71.67,Cnet.com,FALSE,28.33,Technology
+269,Bootstrapcdn.com,United States,India,Australia,Russia,Indonesia,13.53,9.03,4.64,3.9,3.76,Technology,2026-10-01,34.86,Bootstrapcdn.com,FALSE,65.14,Technology
+270,Support.microsoft.com,United States,Japan,Brazil,India,United Kingdom,18.67,7.62,5.16,4.31,4.19,Technology,2026-10-01,39.95,Support.microsoft.com,FALSE,60.05,Technology
+271,Theatlantic.com,United States,Canada,United Kingdom,Australia,India,76.13,6.44,3.61,2.15,0.92,News,2026-10-01,89.25,Theatlantic.com,FALSE,10.75,News
+272,Siteminder.com,Spain,United Kingdom,Taiwan,Thailand,Hong Kong,12.28,11.33,11.14,8.49,8.29,Travel,2026-10-01,51.53,Siteminder.com,FALSE,48.47,Travel
+273,Fiverr.com,United States,Pakistan,India,Bangladesh,United Kingdom,24.21,14.28,7.21,6.95,5.75,Technology,2026-10-01,58.4,Fiverr.com,FALSE,41.6,Technology
+274,Fortune.com,United States,Canada,United Kingdom,India,Singapore,70.74,5.17,4.7,2.65,1.72,News,2026-10-01,84.98,Fortune.com,FALSE,15.02,News
+275,Cbsnews.com,United States,Canada,United Kingdom,India,Australia,87.26,3.6,1.48,0.91,0.8,News,2026-10-01,94.05,Cbsnews.com,FALSE,5.95,News
+276,Tandfonline.com,United States,United Kingdom,Australia,India,Canada,24.99,6.75,6.74,5.74,4.64,Education,2026-10-01,48.86,Tandfonline.com,FALSE,51.14,Education
+277,Cargo.site.com,United States,United Kingdom,Australia,Germany,Netherlands,35.19,11.93,6.25,4.74,3.71,Creativity,2026-10-01,61.82,Cargo.site.com,FALSE,38.18,Creativity
+278,Patreon.com,United States,United Kingdom,Germany,Canada,Japan,40.38,6.21,4.04,3.84,3.66,Social Network,2026-10-01,58.13,Patreon.com,FALSE,41.87,Social Network
+279,Trello.com,Brazil,United States,Japan,United Kingdom,Germany,19.3,17.21,6.68,5.26,3.38,Technology,2026-10-01,51.83,Trello.com,FALSE,48.17,Technology
+280,Helpx.adobe.com,United States,Brazil,Japan,India,Germany,18.31,9.96,9.4,6.12,2.93,Technology,2026-10-01,46.72,Helpx.adobe.com,FALSE,53.28,Technology
+281,Dribble.com,India,United States,Indonesia,United Kingdom,Pakistan,16.22,12.54,5.01,4.16,4,Creativity,2026-10-01,41.93,Dribble.com,FALSE,58.07,Creativity
+282,Codepen.io,United States,India,Russia,China,South Korea,16.13,7.91,5.59,3.63,3.22,Technology,2026-10-01,36.48,Codepen.io,FALSE,63.52,Technology
+283,Ft.com,United Kingdom,United States,Singapore,Canada,India,36.16,23.32,3.48,3.36,2.94,News,2026-10-01,69.26,Ft.com,FALSE,30.74,News
+284,500px.com,United States,India,Germany,Italy,Russia,16.4,7.37,4.63,4.05,3.86,Creativity,2026-10-01,36.31,500px.com,FALSE,63.69,Creativity
+285,Qz.com,United States,India,Canada,United Kingdom,Australia,52.54,4.54,4.3,2.56,1.96,News,2026-10-01,65.9,Qz.com,FALSE,34.1,News
+286,Podcasts.apple.com,United States,United Kingdom,United Arab Emirates,Germany,Canada,45.59,7.9,3.41,3.3,3.19,Streaming,2026-10-01,63.39,Podcasts.apple.com,FALSE,36.61,Streaming
+287,Gartner.com,United States,India,Taiwan,United Kingdom,Japan,35.63,9.1,4.62,4.38,2.45,Technology,2026-10-01,56.18,Gartner.com,FALSE,43.82,Technology
+288,Digg.com,United States,Singapore,Canada,United Kingdom,Germany,49.28,5.81,5.56,4.42,3.92,News,2026-10-01,68.99,Digg.com,FALSE,31.01,News
+289,Npmjs.com,United States,India,China,Germany,Russia,13.82,12.22,10.01,4.44,3.44,Technology,2026-10-01,43.93,Npmjs.com,FALSE,56.07,Technology
+290,Chat.google.com,Japan,United States,India,Brazil,Vietnam,33.96,22.49,5.53,3.58,3.03,Technology,2026-10-01,68.59,Chat.google.com,FALSE,31.41,Technology
+291,Upwork.com,United States,Pakistan,India,Philippines,Bangladesh,20.56,12.12,10.6,6.79,3.88,Technology,2026-10-01,53.95,Upwork.com,FALSE,46.05,Technology
+292,Music.apple.com,United States,Japan,India,Russia,United Kingdom,45.95,3.91,3.62,3.38,3.37,Entertainment,2026-10-01,60.23,Music.apple.com,FALSE,39.77,Entertainment
+293,News.google.com,United States,India,France,Japan,Germany,29.82,10.16,7.27,6.34,4.51,News,2026-10-01,58.1,News.google.com,FALSE,41.9,News
+294,Mix.com,United States,India,Australia,Canada,United Kingdom,33.61,24.04,7.49,4.45,4.39,Technology,2026-10-01,73.98,Mix.com,FALSE,26.02,Technology
+295,Foursquare.com,United States,India,Thailand,Pakistan,Malaysia,17.14,10.89,10.42,8.22,6.09,Social Network,2026-10-01,52.76,Foursquare.com,FALSE,47.24,Social Network
+296,Tiny.cc.com,Indonesia,Malaysia,India,United States,Philippines,21.66,9.61,6.17,6.01,5.41,Technology,2026-10-01,48.86,Tiny.cc.com,FALSE,51.14,Technology
+297,Developers.facebook.com,United States,India,Brazil,Philippines,Mexico,12.2,10.99,9,3.43,3.28,Technology,2026-10-01,38.9,Developers.facebook.com,FALSE,61.1,Technology
+298,F5.com,United States,India,China,Indonesia,Japan,20.54,10.01,8.06,4.74,4.6,Technology,2026-10-01,47.95,F5.com,FALSE,52.05,Technology
+299,Expedia.com,United States,Canada,United Kingdom,Puerto Rico,Mexico,90.53,1.55,0.87,0.55,0.52,Travel,2026-10-01,94.02,Expedia.com,FALSE,5.98,Travel
+300,Money.cnn.com,Japan,Germany,United Kingdom,United States,India,27.48,23.3,23.08,15.24,4.76,Finance,2026-10-01,93.86,Money.cnn.com,FALSE,6.14,Finance
+301,Pastebin.com,United States,Indonesia,Brazil,India,Russia,22.65,6.73,5.97,5.56,4.68,Hosting,2026-10-01,45.59,Pastebin.com,FALSE,54.41,Hosting
+302,Ifft.com,United States,United Kingdom,Sri Lanka,Thailand,Japan,28.51,6.55,4.57,3.83,3.66,Technology,2026-10-01,47.12,Ifft.com,FALSE,52.88,Technology
+303,Yandex.com,Russia,Indonesia,China,United States,India,26,20.09,12.74,5.79,3.09,Search Engines,2026-10-01,67.71,Yandex.com,FALSE,32.29,Search Engines
+304,Dev.mysql.com,India,United States,China,Vietnam,Mexico,24.08,9.92,5.65,3.62,3.02,Technology,2026-10-01,46.29,Dev.mysql.com,FALSE,53.71,Technology
+305,Use.fontawosome.com,Japan,United States,India,Russia,Australia,53.18,12.28,8.38,5.59,4.47,Technology,2026-10-01,83.9,Use.fontawosome.com,FALSE,16.1,Technology
+306,Developer.android.com,India,United States,South Korea,Germany,Russia,17.97,14.97,3.63,3.21,3.15,Technology,2026-10-01,42.93,Developer.android.com,FALSE,57.07,Technology
+307,Speakerdeck.com,Japan,India,United States,Germany,Mexico,59.94,9.12,6.07,2.49,2.1,Technology,2026-10-01,79.72,Speakerdeck.com,FALSE,20.28,Technology
+308,Calendly.com,United States,United Kingdom,Canada,France,India,55.75,4.92,4.69,4.01,3.49,Technology,2026-10-01,72.86,Calendly.com,FALSE,27.14,Technology
+309,Last.fm,United States,Brazil,Germany,Mexico,United Kingdom,23.8,9.75,5.04,4.86,4.72,Entertainment,2026-10-01,48.17,Last.fm,FALSE,51.83,Entertainment
+310,Businesswire.com,United States,India,United Kingdom,Canada,France,54.12,5.91,3.75,3.57,2.49,Business,2026-10-01,69.84,Businesswire.com,FALSE,30.16,Business
+311,Doi.org,United States,Japan,Indonesia,Philippines,India,18.29,13.45,10.51,5.39,4.79,Education,2026-10-01,52.43,Doi.org,FALSE,47.57,Education
+312,Azure.microsoft.com,United States,India,Brazil,United Kingdom,Japan,22.71,9.84,7.49,3.35,3.16,Technology,2026-10-01,46.55,Azure.microsoft.com,FALSE,53.45,Technology
+313,Ubuntu.com,United States,India,Germany,China,Spain,16.39,8.15,5.1,4.31,3.45,Technology,2026-10-01,37.4,Ubuntu.com,FALSE,62.6,Technology
+314,Makeuseof.com,United States,United Kingdom,India,Canada,Australia,51.75,7.42,5.4,5.12,3,Technology,2026-10-01,72.69,Makeuseof.com,FALSE,27.31,Technology
+315,Bluehost.com,United States,India,United Kingdom,Canada,Pakistan,54.83,7.36,5.6,4.07,2.71,Hosting,2026-10-01,74.57,Bluehost.com,FALSE,25.43,Hosting
+316,Profile.google.com,United States,France,Brazil,India,Germany,21.06,14.66,10,8.34,5.26,Technology,2026-10-01,59.32,Profile.google.com,FALSE,40.68,Technology
+317,Is.gd,Indonesia,United States,Japan,Mexico,Jordan,18.72,10.49,7.64,6.95,6,Technology,2026-10-01,49.8,Is.gd,FALSE,50.2,Technology
+318,Openstreetmap.org,United States,Germany,United Kingdom,France,Italy,18.94,11.27,4.67,4.35,4.16,Maps,2026-10-01,43.39,Openstreetmap.org,FALSE,56.61,Other (small categories)
+319,Buffer.com,United States,United Kingdom,India,France,Canada,35.33,9.14,7.03,4.7,3.27,Business,2026-10-01,59.47,Buffer.com,FALSE,40.53,Business
+320,Link.springer.com,United States,India,Germany,Australia,United Kingdom,22.55,7.13,6.41,4.45,4.43,Education,2026-10-01,44.97,Link.springer.com,FALSE,55.03,Education
+321,Ra.co,United Kingdom,United States,Spain,Germany,Canada,26.87,22.69,8.29,6.68,4.86,Entertainment,2026-10-01,69.39,Ra.co,FALSE,30.61,Entertainment
+322,Golang.org,United States,Russia,China,India,Vietnam,20.42,14.09,9.82,8.06,6.63,Technology,2026-10-01,59.02,Golang.org,FALSE,40.98,Technology
+323,Boardgamegeek.com,United States,Canada,United Kingdom,Germany,Spain,38.65,7.16,6.22,5.07,3.85,Entertainment,2026-10-01,60.95,Boardgamegeek.com,FALSE,39.05,Entertainment
+324,Marketingplatform.google.com,United States,India,Japan,United Kingdom,Spain,16.33,8.43,8.21,3.22,3.1,Business,2026-10-01,39.29,Marketingplatform.google.com,FALSE,60.71,Business
+325,Ow.ly,Colombia,India,United States,South Africa,Nigeria,48.67,7.95,6.18,6.07,4.77,Hosting,2026-10-01,73.64,Ow.ly,FALSE,26.36,Hosting
+326,Chromium.org,United States,India,Pakistan,China,Philippines,20.74,8.45,5.39,4.4,3.81,Technology,2026-10-01,42.79,Chromium.org,FALSE,57.21,Technology
+327,Greenpeace.org,Indonesia,Spain,United States,Brazil,Netherlands,10.54,9.51,6.77,5.82,3.79,Charity,2026-10-01,36.43,Greenpeace.org,FALSE,63.57,Other (small categories)
+328,Sketchfab.com,United States,India,Thailand,Indonesia,Russia,16.07,9.1,3.8,3.75,3.56,Creativity,2026-10-01,36.28,Sketchfab.com,FALSE,63.72,Creativity
+329,Searchengineland.com,United States,India,New Zealand,United Kingdom,Iraq,19.54,8.44,4.78,4.27,3.04,Business,2026-10-01,40.07,Searchengineland.com,FALSE,59.93,Business
+330,Awin.com,United Kingdom,United States,Germany,France,China,18.27,16.88,11.45,7.21,7.14,Business,2026-10-01,60.95,Awin.com,FALSE,39.05,Business
+331,Coursera.org,United States,India,Mexico,United Kingdom,Colombia,22.44,16.95,4.14,3.55,3.29,Education,2026-10-01,50.37,Coursera.org,FALSE,49.63,Education
+332,Adage.com,United States,United Kingdom,India,Canada,Australia,61.19,3.29,3.25,3.17,1.92,Business,2026-10-01,72.82,Adage.com,FALSE,27.18,Business
+333,Develepor.chrome.com,United States,India,Brazil,Germany,Thailand,17.69,9.66,3.59,3.41,3.17,Technology,2026-10-01,37.52,Develepor.chrome.com,FALSE,62.48,Technology
+334,Spreaker.com,United States,India,Italy,Mexico,Spain,19.38,10.96,10.79,9.55,4.63,Creativity,2026-10-01,55.31,Spreaker.com,FALSE,44.69,Creativity
+335,Filezilla-project.org,United States,Germany,India,South Korea,France,14.41,7.36,5.37,3.86,3.8,Technology,2026-10-01,34.8,Filezilla-project.org,FALSE,65.2,Technology
+336,Flipboard.com,United States,India,Canada,France,Germany,63.58,7.11,4.25,3.91,3.66,Technology,2026-10-01,82.51,Flipboard.com,FALSE,17.49,Technology
+337,Pcworld.com,United States,Canada,United Kingdom,India,Australia,54.35,4.89,4.51,2.98,2.7,Technology,2026-10-01,69.43,Pcworld.com,FALSE,30.57,Technology
+338,Pitchfork.com,United States,United Kingdom,Canada,Australia,France,54.38,10.67,6.83,2.79,1.91,Entertainment,2026-10-01,76.58,Pitchfork.com,FALSE,23.42,Entertainment
+339,Weforum.org,United States,United Kingdom,India,Canada,Australia,25.27,6.91,5.43,3.62,3,Business,2026-10-01,44.23,Weforum.org,FALSE,55.77,Business
+340,9to5mac.com,United States,United Kingdom,Canada,India,Singapore,53.77,10.35,3.19,2.43,2.25,Technology,2026-10-01,71.99,9to5mac.com,FALSE,28.01,Technology
+341,Copyblogger.com,India,United Kingdom,United Arab Emirates,United States,Canada,14.65,14.65,13.04,12.94,4.56,Business,2026-10-01,59.84,Copyblogger.com,FALSE,40.16,Business
+342,Fonts.google.com,United States,India,Brazil,Indonesia,Italy,13.67,8.57,5.48,3.99,3.14,Technology,2026-10-01,34.85,Fonts.google.com,FALSE,65.15,Technology
+343,Siteground.com,United States,United Kingdom,Italy,Canada,Spain,35.64,7.26,6.98,5.15,4.04,Hosting,2026-10-01,59.07,Siteground.com,FALSE,40.93,Hosting
+344,Creativemarket.com,United States,India,Indonesia,United Kingdom,Mexico,28.9,7.4,6.81,3.86,3.49,Creativity,2026-10-01,50.46,Creativemarket.com,FALSE,49.54,Creativity
+345,Acm.org,United States,India,Germany,South Korea,United Kingdom,30.6,7.28,4.41,3.68,3.67,Technology,2026-10-01,49.64,Acm.org,FALSE,50.36,Technology
+346,Accenture.com,India,Brazil,United States,Japan,Philippines,44.92,20.59,7.55,3.01,2.6,Business,2026-10-01,78.67,Accenture.com,FALSE,21.33,Business
+347,Git-scm.com,United States,India,China,Russia,Germany,13.7,10.55,5.5,4.84,4.46,Technology,2026-10-01,39.05,Git-scm.com,FALSE,60.95,Technology
+348,Schema.org,United States,India,Japan,Mexico,United Kingdom,15.84,12.52,8.41,4.24,4.15,Technology,2026-10-01,45.16,Schema.org,FALSE,54.84,Technology
+349,Nodejs.org,United States,India,China,Netherlands,South Korea,12.37,10.44,7.47,6.16,3.95,Technology,2026-10-01,40.39,Nodejs.org,FALSE,59.61,Technology
+350,Hollywoodreporter.com,United States,United Kingdom,Canada,Australia,India,71.88,6.88,5.41,1.99,1.87,News,2026-10-01,88.03,Hollywoodreporter.com,FALSE,11.97,News
+351,Producthunt.com,United States,India,United Kingdom,France,Germany,51.98,8.99,4.03,2.6,1.81,Technology,2026-10-01,69.41,Producthunt.com,FALSE,30.59,Technology
+352,Rakutenadvertising.com,United States,China,Brazil,Canada,United Kingdom,15.21,13.79,12.22,10.86,8,Technology,2026-10-01,60.08,Rakutenadvertising.com,FALSE,39.92,Technology
+353,Diigo.com,India,United States,Pakistan,France,Australia,71.38,12.09,6.18,3.08,1.41,Technology,2026-10-01,94.14,Diigo.com,FALSE,5.86,Technology
+354,Codecanyon.net,India,United States,Bangladesh,Pakistan,Spain,28.89,8.38,6.9,6.61,3.66,Technology,2026-10-01,54.44,Codecanyon.net,FALSE,45.56,Technology
+355,Rockpapershotgun.com,United States,United Kingdom,Canada,Australia,Netherlands,41.78,9.95,4.07,3.11,2.62,Entertainment,2026-10-01,61.53,Rockpapershotgun.com,FALSE,38.47,Entertainment
+356,Business.facebook.com,United States,Philippines,Brazil,Mexico,Thailand,13.57,9.35,5.5,4.92,4.83,Business,2026-10-01,38.17,Business.facebook.com,FALSE,61.83,Business
+357,Material.io,United States,India,South Korea,Russia,China,12.88,8.73,5.18,3.84,3.32,Technology,2026-10-01,33.95,Material.io,FALSE,66.05,Technology
+358,Neilpatel.com,United States,India,Brazil,Georgia,Indonesia,12.39,11.98,5.82,5.52,5.02,Technology,2026-10-01,40.73,Neilpatel.com,FALSE,59.27,Technology
+359,Design.google,United States,India,United Kingdom,Egypt,South Korea,13.33,9.04,4.9,4.64,4.37,Creativity,2026-10-01,36.28,Design.google,FALSE,63.72,Creativity
+360,Slashgear.com,United States,Canada,United Kingdom,Australia,South Africa,72.78,4.59,3.06,2.71,1.3,Technology,2026-10-01,84.44,Slashgear.com,FALSE,15.56,Technology
+361,Python.org,United States,India,China,Russia,United Kingdom,16.03,11.72,4.58,4.24,3.94,Technology,2026-10-01,40.51,Python.org,FALSE,59.49,Technology
+362,Storify.me,Singapore,United States,Australia,India,Vietnam,36.14,20.07,10.4,10.1,8.95,E-Commerce,2026-10-01,85.66,Storify.me,FALSE,14.34,E-Commerce
+363,Elegantthemes.com,United States,France,United Kingdom,Germany,Canada,25.63,6.03,5.14,4.49,3.65,Technology,2026-10-01,44.94,Elegantthemes.com,FALSE,55.06,Technology
+364,Pwc.com,United States,India,Japan,United Kingdom,Canada,33.53,16.39,5.77,3.09,3,Business,2026-10-01,61.78,Pwc.com,FALSE,38.22,Business
+365,Activecampaign.com,United States,Brazil,Switzerland,Spain,United Kingdom,36.88,4.23,4.08,3.9,3.76,Technology,2026-10-01,52.85,Activecampaign.com,FALSE,47.15,Technology
+366,Magnific.com,India,Brazil,United States,Russia,Indonesia,13.53,9.47,9.07,4.53,4.18,AI,2026-10-01,40.78,Magnific.com,FALSE,59.22,AI
+367,Ravelry.com,United States,Germany,Canada,United Kingdom,Australia,49.55,8.43,7.77,7.49,4.96,Creativity,2026-10-01,78.2,Ravelry.com,FALSE,21.8,Creativity
+368,Apnews.com,United States,Canada,United Kingdom,Australia,India,86.23,3.66,1,0.78,0.58,News,2026-10-01,92.25,Apnews.com,FALSE,7.75,News
+369,Smugmug.com,United States,Brazil,United Kingdom,Canada,India,70.63,6.41,3.42,2.28,1.97,Creativity,2026-10-01,84.71,Smugmug.com,FALSE,15.29,Creativity
+370,Zazzle.com,United States,China,Brazil,Canada,United Kingdom,79.2,2.68,1.35,1.14,0.88,E-Commerce,2026-10-01,85.25,Zazzle.com,FALSE,14.75,E-Commerce
+371,Scoop.it,India,France,Pakistan,United States,Spain,63.31,5.3,2.86,2.8,2.57,Technology,2026-10-01,76.84,Scoop.it,FALSE,23.16,Technology
+372,Bit.do,United States,India,Canada,Brazil,Romania,66.35,20.56,2.55,2.14,2.11,Technology,2026-10-01,93.71,Bit.do,FALSE,6.29,Technology
+373,Eclipse.org,India,United States,Germany,Netherlands,Brazil,13.07,9.78,7.98,5.11,3.42,Technology,2026-10-01,39.36,Eclipse.org,FALSE,60.64,Technology
+374,Economist.com,United States,United Kingdom,Canada,India,France,41.05,12.39,5.75,4.37,3.01,News,2026-10-01,66.57,Economist.com,FALSE,33.43,News
+375,Hbo.com,United States,Norway,United Kingdom,India,Turkey,42.75,3.68,3.1,2.48,2.33,Streaming,2026-10-01,54.34,Hbo.com,FALSE,45.66,Streaming
+376,Jetbrains.com,United States,India,China,Germany,Russia,12.88,8.04,7.1,6.6,5.13,Technology,2026-10-01,39.75,Jetbrains.com,FALSE,60.25,Technology
+377,Flaticon.com,India,United States,Brazil,Indonesia,Russia,13.56,8.07,5.68,5.37,4.99,Technology,2026-10-01,37.67,Flaticon.com,FALSE,62.33,Technology
+378,Strava.com,United States,United Kingdom,France,Germany,Spain,20.92,8.12,7.67,5.84,4.38,Sports,2026-10-01,46.93,Strava.com,FALSE,53.07,Sports
+379,Kiva.org,United States,Australia,Canada,New Zealand,Germany,60.28,5.71,5.12,4.8,2.65,Technology,2026-10-01,78.56,Kiva.org,FALSE,21.44,Technology
+380,Boredpanda.com,United States,United Kingdom,Canada,Australia,Germany,52.19,10.99,7.75,3.6,3.23,Entertainment,2026-10-01,77.76,Boredpanda.com,FALSE,22.24,Entertainment
+381,Justgiving.com,United Kingdom,United States,Ireland,Canada,Thailand,83.03,6.22,2.94,0.58,0.53,Charity,2026-10-01,93.3,Justgiving.com,FALSE,6.7,Other (small categories)
+382,Zdnet.com,United States,Japan,United Kingdom,Canada,Australia,43.96,15.25,4.44,3.39,2.49,Technology,2026-10-01,69.53,Zdnet.com,FALSE,30.47,Technology
+383,Sproutsocial.com,United States,United Kingdom,Mexico,Australia,Canada,56.74,9.69,2.77,2.66,2.61,Technology,2026-10-01,74.47,Sproutsocial.com,FALSE,25.53,Technology
+384,Rebrand.ly,Indonesia,United States,Mexico,Brazil,Turkey,92.34,1.09,0.99,0.82,0.6,Technology,2026-10-01,95.84,Rebrand.ly,FALSE,4.16,Technology
+385,Ranker.com,United States,United Kingdom,Canada,India,Australia,53.46,9.37,6.34,3.04,2.63,Entertainment,2026-10-01,74.84,Ranker.com,FALSE,25.16,Entertainment
+386,Waze.com,United States,Brazil,France,Malaysia,Israel,21.37,12.53,5.06,4.75,3.75,Technology,2026-10-01,47.46,Waze.com,FALSE,52.54,Technology
+387,Marketwatch.com,United States,Canada,United Kingdom,India,Germany,69.17,6.1,3.27,2.48,1.57,Finance,2026-10-01,82.59,Marketwatch.com,FALSE,17.41,Finance
+388,Livescience.com,United States,Canada,United Kingdom,Australia,India,64,5.59,5.38,3.2,2.89,Education,2026-10-01,81.06,Livescience.com,FALSE,18.94,Education
+389,Video.ibm.com,United States,India,Japan,Canada,Germany,33.88,13.13,12.83,4.79,4.05,Technology,2026-10-01,68.68,Video.ibm.com,FALSE,31.32,Technology
+390,Lulu.com,United States,United Kingdom,Canada,France,South Africa,45.29,5.3,4.54,4.49,2.65,Publishing,2026-10-01,62.27,Lulu.com,FALSE,37.73,Publishing
+391,Socialmediatoday.com,United States,United Kingdom,India,Canada,Netherlands,21.61,6.18,5.85,4.25,3.53,News,2026-10-01,41.42,Socialmediatoday.com,FALSE,58.58,News
+392,Rollingstone.com,United States,United Kingdom,Canada,Australia,India,58.28,7.84,6.81,4.26,1.5,Entertainment,2026-10-01,78.69,Rollingstone.com,FALSE,21.31,Entertainment
+393,Journals.sagepub.com,United States,Australia,United Kingdom,Canada,India,31.51,7.52,6.19,5.46,4.63,Education,2026-10-01,55.31,Journals.sagepub.com,FALSE,44.69,Education
+394,Xinhuanet.com,China,United States,Mexico,Hong Kong,Malaysia,80.52,3.27,2.03,1.93,0.98,News,2026-10-01,88.73,Xinhuanet.com,FALSE,11.27,News
+395,Affiliate-Program.Amazon.com,United States,India,Colombia,United Kingdom,Pakistan,59.93,2.94,2.8,2.52,2.47,Business,2026-10-01,70.66,Affiliate-Program.Amazon.com,FALSE,29.34,Business
+396,Politico.com,United States,Canada,Australia,United Kingdom,Netherlands,80.61,5.07,2.16,1.79,0.83,News,2026-10-01,90.46,Politico.com,FALSE,9.54,News
+397,Laughingsquid.com,United States,Australia,Canada,United Kingdom,India,45.91,8.43,7.33,4.18,2.81,Creativity,2026-10-01,68.66,Laughingsquid.com,FALSE,31.34,Creativity
+398,Accesss.redhat.com,United States,Japan,India,South Korea,Germany,18.91,14.49,9.51,7.39,2.69,Technology,2026-10-01,52.99,Accesss.redhat.com,FALSE,47.01,Technology
+399,Dashlane.com,United States,France,United Kingdom,Germany,Canada,42.7,16.52,4.96,4.03,3.13,Technology,2026-10-01,71.34,Dashlane.com,FALSE,28.66,Technology
+400,Artsandculture.google.com,United States,Italy,Brazil,France,Spain,15.36,10.48,7.96,7.55,6.51,Creativity,2026-10-01,47.86,Artsandculture.google.com,FALSE,52.14,Creativity
+401,Launchpad.net,United States,India,Germany,Russia,United Kingdom,14.37,5.39,5.19,5.07,3.84,Technology,2026-10-01,33.86,Launchpad.net,FALSE,66.14,Technology
+402,Edx.org,United States,India,Canada,United Kingdom,Pakistan,24.45,8.97,5.06,4.61,2.67,Education,2026-10-01,45.76,Edx.org,FALSE,54.24,Education
+403,Smashwords.com,United States,United Kingdom,Canada,Australia,India,48.39,10.68,6.07,4.34,3.93,Publishing,2026-10-01,73.41,Smashwords.com,FALSE,26.59,Publishing
+404,Brookings.edu,United States,China,India,United Kingdom,Canada,60.09,2.81,2.67,2.42,2.09,Education,2026-10-01,70.08,Brookings.edu,FALSE,29.92,Education
+405,Popsci.com,United States,Canada,United Kingdom,India,Australia,67.47,5.48,2.44,1.42,1.3,Education,2026-10-01,78.11,Popsci.com,FALSE,21.89,Education
+406,Blog.playstation.com,United States,United Kingdom,Saudi Arabia,Canada,India,18.84,15.26,5.03,3.92,3.7,Entertainment,2026-10-01,46.75,Blog.playstation.com,FALSE,53.25,Entertainment
+407,Academic.oup.com,United States,United Kingdom,Canada,Australia,India,31.74,7.67,4.5,4.12,4.09,Education,2026-10-01,52.12,Academic.oup.com,FALSE,47.88,Education
+408,Wetransfer.com,United States,India,Italy,Spain,United Kingdom,7.88,7.45,6,5.86,5.76,Hosting,2026-10-01,32.95,Wetransfer.com,FALSE,67.05,Hosting
+409,Obsproject.com,United States,India,Indonesia,Russia,South Korea,14.78,6.59,4.6,4.43,3.4,Technology,2026-10-01,33.8,Obsproject.com,FALSE,66.2,Technology
+410,Blogs.microsoft.com,United States,India,Russia,Canada,Netherlands,30.07,8.92,6.88,4.82,4.7,Technology,2026-10-01,55.39,Blogs.microsoft.com,FALSE,44.61,Technology
+411,Hostgator.com,United States,United Kingdom,Philippines,Canada,Egypt,50.47,4.4,4.05,3.83,3.22,Hosting,2026-10-01,65.97,Hostgator.com,FALSE,34.03,Hosting
+412,Digiday.com,United States,United Kingdom,Canada,India,Singapore,39.72,5.46,3.62,3.28,2.32,Technology,2026-10-01,54.4,Digiday.com,FALSE,45.6,Technology
+413,Gimp.org,United States,Germany,Japan,France,India,20.08,6.14,4.91,4.63,4.22,Technology,2026-10-01,39.98,Gimp.org,FALSE,60.02,Technology
+414,Coinbase.com,United States,United Kingdom,Canada,Germany,India,67.06,5.68,2.94,2.79,2.05,Finance,2026-10-01,80.52,Coinbase.com,FALSE,19.48,Finance
+415,Gnu.org,United States,India,Germany,China,Russia,15.47,4.58,4.2,4.13,3.37,Technology,2026-10-01,31.75,Gnu.org,FALSE,68.25,Technology
+416,Getresponse.com,United States,Poland,Spain,Germany,United Kingdom,23.49,16.57,9.73,6.84,3.44,Business,2026-10-01,60.07,Getresponse.com,FALSE,39.93,Business
+417,Dev.to,United States,India,United Kingdom,Germany,India,18.12,14.05,4.69,3.43,2.82,Technology,2026-10-01,43.11,Dev.to,TRUE,56.89,Technology
+418,Sellfy.com,United States,Spain,Taiwan,India,Bangladesh,16.03,10.78,5.11,4.63,4.48,Creativity,2026-10-01,41.03,Sellfy.com,FALSE,58.97,Creativity
+419,Prnt.sc,Turkey,United States,India,Brazil,Indonesia,13.41,11.07,6.69,6.69,6.37,Technology,2026-10-01,44.23,Prnt.sc,FALSE,55.77,Technology
+420,Help.ubuntu.com,United States,India,Canada,United Kingdom,Australia,10.47,7.37,6.76,4.55,4.53,Technology,2026-10-01,33.68,Help.ubuntu.com,FALSE,66.32,Technology
+421,Notion.com,United States,South Korea,Japan,United Kingdom,India,17.44,10.99,9.82,4.07,4.01,Technology,2026-10-01,46.33,Notion.com,FALSE,53.67,Technology
+422,Vmware.com,United States,China,India,Taiwan,Brazil,13.68,11.09,8.97,3,2.66,Technology,2026-10-01,39.4,Vmware.com,FALSE,60.6,Technology
+423,Kraken.com,United States,United Kingdom,France,Germany,Canada,34.17,11.98,6.56,6.08,5.68,Finance,2026-10-01,64.47,Kraken.com,FALSE,35.53,Finance
+424,Vine.co,United States,United Kingdom,India,Canada,Japan,33.39,9.92,6.33,4.57,3.72,Social Network,2026-10-01,57.93,Vine.co,FALSE,42.07,Social Network
+425,Plos.org,United States,United Kingdom,Canada,Australia,India,26.58,5.49,4.35,4.03,3.15,Education,2026-10-01,43.6,Plos.org,FALSE,56.4,Education
+426,Discogs.com,United States,Germany,United Kingdom,France,Spain,27.49,8.87,8.66,4.7,3.71,Entertainment,2026-10-01,53.43,Discogs.com,FALSE,46.57,Entertainment
+427,Redhat.com,United States,India,Japan,Germany,South Korea,26.47,11.16,5.41,3.47,3.43,Technology,2026-10-01,49.94,Redhat.com,FALSE,50.06,Technology
+428,Issues.chromuim.org,United States,India,South Korea,Saudi Arabia,Germany,26.83,11.86,5.7,5.63,4.74,Technology,2026-10-01,54.76,Issues.chromuim.org,FALSE,45.24,Technology
+429,Earth.google.com,United States,Japan,Brazil,India,United Kingdom,21.79,5.66,4.81,4.67,4.03,Technology,2026-10-01,40.96,Earth.google.com,FALSE,59.04,Technology
+430,T.ly,Thailand,Turkey,Indonesia,India,United States,40.56,27.53,17.48,1.56,1.51,Technology,2026-10-01,88.64,T.ly,FALSE,11.36,Technology
+431,Billboard.com,United States,Canada,United Kingdom,Australia,India,67.51,4.54,4.2,1.7,1.54,Entertainment,2026-10-01,79.49,Billboard.com,FALSE,20.51,Entertainment
+432,Onlinelibrary.wiley.com,United States,United Kingdom,Australia,India,China,26.31,5.49,5.37,4.63,4.36,Education,2026-10-01,46.16,Onlinelibrary.wiley.com,FALSE,53.84,Education
+433,Techsmith.com,United States,India,Canada,United Kingdom,Germany,42.71,8.16,2.82,2.49,2.37,Technology,2026-10-01,58.55,Techsmith.com,FALSE,41.45,Technology
+434,Redbubble.com,United States,United Kingdom,Australia,Canada,Germany,54.78,9.05,5.06,4.68,3.67,E-Commerce,2026-10-01,77.24,Redbubble.com,FALSE,22.76,E-Commerce
+435,Khanacademy.org,United States,Philippines,India,Brazil,Mexico,53.07,7.87,4.92,3.05,2.71,Education,2026-10-01,71.62,Khanacademy.org,FALSE,28.38,Education
+436,Androidauthority.com,United States,India,United Kingdom,Canada,Australia,43.81,16.79,6.24,3.78,2.37,Technology,2026-10-01,72.99,Androidauthority.com,FALSE,27.01,Technology
+437,Accessify.com,Indonesia,United States,Nigeria,Australia,South Africa,28.33,8.71,6.59,4.02,3.69,Technology,2026-10-01,51.34,Accessify.com,FALSE,48.66,Technology
+438,Tensorflow.org,United States,India,South Korea,Germany,Canada,17.45,9.95,3.97,3.95,3.01,Technology,2026-10-01,38.33,Tensorflow.org,FALSE,61.67,Technology
+439,Penguinrandomhouse.com,United States,Canada,United Kingdom,India,Philippines,70.91,2.98,2.33,1.62,1.17,Publishing,2026-10-01,79.01,Penguinrandomhouse.com,FALSE,20.99,Publishing
+440,Prnewswire.com,United States,India,Canada,United Kingdom,France,62.17,5.21,3.18,2.45,1.69,News,2026-10-01,74.7,Prnewswire.com,FALSE,25.3,News
+441,Reverbnation.com,United States,Indonesia,India,United Kingdom,Canada,37.32,5.89,5.25,3.62,3.08,Entertainment,2026-10-01,55.16,Reverbnation.com,FALSE,44.84,Entertainment
+442,Fao.org,United States,India,Italy,Mexico,Philippines,10.76,5.67,5.14,4.97,4.21,Government,2026-10-01,30.75,Fao.org,FALSE,69.25,Other (small categories)
+443,Sophos.com,United States,Germany,United Kingdom,Japan,South Africa,25.8,11.42,8.7,4.84,4.61,Technology,2026-10-01,55.37,Sophos.com,FALSE,44.63,Technology
+444,Automaticc.com,United States,India,Indonesia,Germany,Australia,19.82,13.32,12.04,4.94,4.81,Technology,2026-10-01,54.93,Automaticc.com,FALSE,45.07,Technology
+445,Podbean.com,United States,United Kingdom,Canada,Germany,Australia,45.93,8.57,3.69,3.39,3.17,Streaming,2026-10-01,64.75,Podbean.com,FALSE,35.25,Streaming
+446,Sublimetext.com,United States,China,India,Russia,Brazil,15.32,14.23,7.42,3.56,3.55,Technology,2026-10-01,44.08,Sublimetext.com,FALSE,55.92,Technology
+447,Thelancet.com,United States,United Kingdom,Australia,Canada,India,25.88,7.93,6.01,3.49,3.17,Health,2026-10-01,46.48,Thelancet.com,FALSE,53.52,Health
+448,Tunein.com,United States,United Kingdom,Colombia,Brazil,Mexico,44.25,5.4,4.11,3.18,3.06,Entertainment,2026-10-01,60,Tunein.com,FALSE,40,Entertainment
+449,Coinmarketcap.com,United States,Germany,Singapore,Russia,Brazil,23.3,5.14,3.87,3.83,3.83,Finance,2026-10-01,39.97,Coinmarketcap.com,FALSE,60.03,Finance
+450,Amnesty.org,United States,United Kingdom,Mexico,India,Spain,21.3,5.36,4.79,4.59,4.38,Charity,2026-10-01,40.42,Amnesty.org,FALSE,59.58,Other (small categories)
+451,Validator.w3.org,United States,Japan,Spain,Russia,Canada,19.26,5.15,4.79,4.36,4.27,Technology,2026-10-01,37.83,Validator.w3.org,FALSE,62.17,Technology
+452,Problogger.com,United States,India,United Kingdom,Nigeria,Australia,22.62,16.06,7.31,7.19,3.43,Education,2026-10-01,56.61,Problogger.com,FALSE,43.39,Education
+453,Worldbank.org,United States,India,Indonesia,United Kingdom,Philippines,26.2,7.14,3.51,3.19,3.1,Government,2026-10-01,43.14,Worldbank.org,FALSE,56.86,Other (small categories)
+454,Songkick.com,United States,United Kingdom,Germany,France,Spain,28.46,15,8.22,6.23,3.84,Entertainment,2026-10-01,61.75,Songkick.com,FALSE,38.25,Entertainment
+455,Lifehack.org,United States,Canada,United Kingdom,India,Philippines,41.48,5.7,5.64,4.01,3.86,Education,2026-10-01,60.69,Lifehack.org,FALSE,39.31,Education
+456,Eff.org,United States,Canada,Russia,Germany,United Kingdom,42.17,4.15,3.19,3.05,2.96,Technology,2026-10-01,55.52,Eff.org,FALSE,44.48,Technology
+457,Gofundme.com,United States,United Kingdom,Germany,Canada,Australia,61.76,8.7,6.95,5.79,2.95,Finance,2026-10-01,86.15,Gofundme.com,FALSE,13.85,Finance
+458,Metmuseum.org,United States,United Kingdom,Canada,Australia,India,58.7,3.9,2.79,1.82,1.81,Education,2026-10-01,69.02,Metmuseum.org,FALSE,30.98,Education
+459,Pixlr.com,United States,India,Russia,United Kingdom,Mexico,23.79,6.24,4.84,4.59,4.52,Technology,2026-10-01,43.98,Pixlr.com,FALSE,56.02,Technology
+460,Udacity.com,United States,India,Ethiopia,Egypt,Nigeria,24.71,13.78,5.06,3.75,3.53,Education,2026-10-01,50.83,Udacity.com,FALSE,49.17,Education
+461,Audacityteam.org,United States,India,United Kingdom,Germany,Indonesia,19.89,6.61,4.21,3.94,3.61,Technology,2026-10-01,38.26,Audacityteam.org,FALSE,61.74,Technology
+462,Symfony.com,Germany,France,Netherlands,Vietnam,United States,11.54,11.32,11.16,8.35,6.42,Technology,2026-10-01,48.79,Symfony.com,FALSE,51.21,Technology
+463,Mtv.com,Bangladesh,India,United States,Mexico,Brazil,12.95,11.9,10.04,7.88,6.28,Streaming,2026-10-01,49.05,Mtv.com,FALSE,50.95,Streaming
+464,Bitcointalk.org,United States,Russia,Puerto Rico,United Kingdom,Israel,21.73,8.26,6.03,4.16,4.09,Finance,2026-10-01,44.27,Bitcointalk.org,FALSE,55.73,Finance
+465,Oecd.org,United States,France,India,Australia,Indonesia,14.8,4.11,4.1,3.66,3.61,Government,2026-10-01,30.28,Oecd.org,FALSE,69.72,Other (small categories)
+466,Rasberrypi.org,United Kingdom,United States,India,Indonesia,Mexico,18.33,16.95,4.64,3.46,2.92,Technology,2026-10-01,46.3,Rasberrypi.org,FALSE,53.7,Technology
+467,Warriorforum.com,United States,India,United Kingdom,Mexico,Australia,16.53,12.88,7.11,6.88,6.17,Social Network,2026-10-01,49.57,Warriorforum.com,FALSE,50.43,Social Network
+468,Code.visualstudio.com,United States,India,China,Germany,United Kingdom,17.59,11.55,5.34,4.66,3.79,Technology,2026-10-01,42.93,Code.visualstudio.com,FALSE,57.07,Technology
+469,Netbeans.apache.org,Colombia,Philippines,Mexico,United States,Peru,9.22,8.96,8.71,7.39,6.22,Technology,2026-10-01,40.5,Netbeans.apache.org,FALSE,59.5,Technology
+470,Blockchain.com,United States,Russia,India,Brazil,Philippines,15.35,5.57,4.35,4.03,3.69,Finance,2026-10-01,32.99,Blockchain.com,FALSE,67.01,Finance
+471,Untappd.com,United States,Netherlands,United Kingdom,Canada,Russia,54.6,6.89,6.29,4.3,2.42,Social Network,2026-10-01,74.5,Untappd.com,FALSE,25.5,Social Network
+472,Espn.com,United States,Canada,United Kingdom,Germany,Uzbekistan,85.03,3.21,0.91,0.68,0.64,Entertainment,2026-10-01,90.47,Espn.com,FALSE,9.53,Entertainment
+473,Bitpay.com,United States,India,United Kingdom,Nigeria,Canada,25.04,7.82,6.52,5.05,4.07,Finance,2026-10-01,48.5,Bitpay.com,FALSE,51.5,Finance
+474,Buymeacoffee.com,United States,United Kingdom,India,Germany,France,26.23,7.17,6.47,3.86,2.79,Technology,2026-10-01,46.52,Buymeacoffee.com,FALSE,53.48,Technology
+475,Deepl.com,Germany,Japan,France,Spain,United Kingdom,15.16,11.54,7.8,4.67,4.51,AI,2026-10-01,43.68,Deepl.com,FALSE,56.32,AI
+476,Scientificamerican.com,United States,Canada,United Kingdom,India,Australia,55.12,4.95,3.49,3.17,1.78,Education,2026-10-01,68.51,Scientificamerican.com,FALSE,31.49,Education
+477,Audible.com,United States,Mexico,Canada,United Kingdom,Venezuela,84.04,2.69,0.76,0.75,0.58,Technology,2026-10-01,88.82,Audible.com,FALSE,11.18,Technology
+478,Bitbucket.org,United States,India,Germany,United Kingdom,Canada,20.49,17.75,4.16,3.64,2.98,Technology,2026-10-01,49.02,Bitbucket.org,FALSE,50.98,Technology
+479,Programmablesearchengine.google.com,India,United States,Indonesia,Germany,France,23.4,14.6,7.14,6.68,6,Technology,2026-10-01,57.82,Programmablesearchengine.google.com,FALSE,42.18,Technology
+480,Fonts.adobe.com,United States,Brazil,Japan,India,United Kingdom,27.12,6.27,5.59,5.28,4.07,Technology,2026-10-01,48.33,Fonts.adobe.com,FALSE,51.67,Technology
+481,Linkvertise.com,Philippines,United States,Indonesia,Brazil,Mexico,13.66,12.09,9.96,6.66,3.92,Technology,2026-10-01,46.29,Linkvertise.com,FALSE,53.71,Technology
+482,Moma.org,United States,China,United Kingdom,Canada,France,57.94,3.48,3.03,2.54,2.23,Education,2026-10-01,69.22,Moma.org,FALSE,30.78,Education
+483,Bigthink.com,United States,India,United Kingdom,Canada,Australia,40.11,5.36,5.34,4.31,2.8,Education,2026-10-01,57.92,Bigthink.com,FALSE,42.08,Education
+484,Bandsintown.com,United States,United Kingdom,Canada,Germany,Spain,51.05,6.34,3.83,3.63,2.59,Entertainment,2026-10-01,67.44,Bandsintown.com,FALSE,32.56,Entertainment
+485,Addthis.com,United Kingdom,United States,Israel,Mexico,Indonesia,23.71,22.32,19.79,17.06,12.79,Technology,2026-10-01,95.67,Addthis.com,FALSE,4.33,Technology
+486,Upi.com,United States,Canada,Australia,United Kingdom,India,67.41,3.58,2.58,2.51,1.92,News,2026-10-01,78,Upi.com,FALSE,22,News
+487,Themify.me,United States,Germany,India,South Korea,Indonesia,31.92,6.36,5.48,4.73,4.35,Creativity,2026-10-01,52.84,Themify.me,FALSE,47.16,Creativity
+488,Myfitnesspal.com,United States,United Kingdom,Canada,Australia,India,60.33,6.56,4.95,4.79,1.41,Health,2026-10-01,78.04,Myfitnesspal.com,FALSE,21.96,Health
+489,Ietf.org,United States,Russia,Norway,Thailand,Germany,16.28,6.79,5.07,4.72,4.2,Technology,2026-10-01,37.06,Ietf.org,FALSE,62.94,Technology
+490,Ko-fi.com,United States,United Kingdom,Germany,Canada,India,36.82,5.93,4.71,2.91,2.78,Entertainment,2026-10-01,53.15,Ko-fi.com,FALSE,46.85,Entertainment
+491,Unity.com,United States,India,South Korea,Russia,Germany,16.52,6.09,5.01,4.74,4.04,Technology,2026-10-01,36.4,Unity.com,FALSE,63.6,Technology
+492,Salesloft.com,United States,United Kingdom,Canada,Australia,Germany,68.48,8.97,5.41,2.35,2.19,Technology,2026-10-01,87.4,Salesloft.com,FALSE,12.6,Technology
+493,Geek.com,United States,Canada,United Kingdom,Brazil,India,55.71,15.06,7.21,6.91,4.37,Technology,2026-10-01,89.26,Geek.com,FALSE,10.74,Technology
+494,Meet.google.com,India,Brazil,United States,Peru,Japan,24.22,17.87,10.31,5.17,4.29,Technology,2026-10-01,61.86,Meet.google.com,FALSE,38.14,Technology
+495,Webroot.com,United States,Canada,Japan,United Kingdom,Turkey,84.1,3.39,1.3,1.01,1,Technology,2026-10-01,90.8,Webroot.com,FALSE,9.2,Technology
+496,Thoughtcatalog.com,United States,United Kingdom,Canada,Australia,India,47.58,8.22,4.42,2.85,2.39,Entertainment,2026-10-01,65.46,Thoughtcatalog.com,FALSE,34.54,Entertainment
+497,Seroundtable.com,United States,Netherlands,India,United Kingdom,Pakistan,17.93,10.64,8.55,5.24,3.64,Technology,2026-10-01,46,Seroundtable.com,FALSE,54,Technology
+498,Checkpoint.com,United States,India,Nicaragua,Russia,Japan,21.11,8.6,7.16,4.85,4.62,Technology,2026-10-01,46.34,Checkpoint.com,FALSE,53.66,Technology
+499,Jotform.com,United States,United Kingdom,Australia,Canada,South Africa,53.08,5.66,4.53,3.87,3.36,Technology,2026-10-01,70.5,Jotform.com,FALSE,29.5,Technology
+500,Capterra.com,United States,United Kingdom,Canada,Germany,India,45.4,7.18,5.55,2.73,2.6,Technology,2026-10-01,63.46,Capterra.com,FALSE,36.54,Technology
+501,Stock.adobe.com,United States,India,Japan,Indonesia,Brazil,20.61,9.06,7.32,7.24,5.61,Technology,2026-10-01,49.84,Stock.adobe.com,FALSE,50.16,Technology
+502,Jstor.org,United States,United Kingdom,Australia,India,Canada,43.28,7.76,4.26,4.22,4.05,Reference,2026-10-01,63.57,Jstor.org,FALSE,36.43,Reference
+503,Foodnetwork.com,United States,Canada,Australia,Philippines,South Africa,88.78,6.27,0.81,0.48,0.28,Entertainment,2026-10-01,96.62,Foodnetwork.com,FALSE,3.38,Entertainment
+504,Skillshare.com,United States,India,United Kingdom,Canada,Mexico,32.04,9.03,4.56,3.15,2.39,Education,2026-10-01,51.17,Skillshare.com,FALSE,48.83,Education
+505,Stripe.com,United States,United Kingdom,France,Germany,India,33.68,8.24,5.27,3.51,3.44,Finance,2026-10-01,54.14,Stripe.com,FALSE,45.86,Finance
+506,Clicktotweet.com,United States,United Kingdom,India,Canada,Netherlands,20.49,18.79,18.49,6.97,4.83,Technology,2026-10-01,69.57,Clicktotweet.com,FALSE,30.43,Technology
+507,Docker.com,United States,India,Germany,China,Russia,15.89,10.88,5.59,5.53,3.93,Technology,2026-10-01,41.82,Docker.com,FALSE,58.18,Technology
+508,Humblebundle.com,United States,Germany,United Kingdom,Canada,China,45.2,8.83,7.04,4.14,3.16,Entertainment,2026-10-01,68.37,Humblebundle.com,FALSE,31.63,Entertainment
+509,Payhip.com,United States,India,United Kingdom,Germany,France,38.48,6.68,5.56,3.01,2.75,Creativity,2026-10-01,56.48,Payhip.com,FALSE,43.52,Creativity
+510,Thingiverse.com,United States,Germany,Russia,United Kingdom,Canada,31.87,7.38,5.54,5.38,4.4,Technology,2026-10-01,54.57,Thingiverse.com,FALSE,45.43,Technology
+511,Inkscape.org,United States,India,Germany,China,United Kingdom,18.38,7.57,4.27,3.79,3.32,Technology,2026-10-01,37.33,Inkscape.org,FALSE,62.67,Technology
+512,Css-tricks.com,United States,United Kingdom,Canada,India,Germany,18.91,6.47,5.73,4.77,3.89,Technology,2026-10-01,39.77,Css-tricks.com,FALSE,60.23,Technology
+513,Jamanetwork.com,United States,Canada,Australia,United Kingdom,India,52,4.13,3.85,3.31,2.2,Education,2026-10-01,65.49,Jamanetwork.com,FALSE,34.51,Education
+514,Wattpad.com,United States,Indonesia,India,Brazil,Mexico,13.69,9.62,9.43,8.56,7.05,Entertainment,2026-10-01,48.35,Wattpad.com,FALSE,51.65,Entertainment
+515,Bmj.com,United States,United Kingdom,Australia,Canada,India,25.19,16.23,7.4,4.33,3.18,Health,2026-10-01,56.33,Bmj.com,FALSE,43.67,Health
+516,Louvre.fr,France,United States,Spain,Germany,United Kingdom,44.11,12.09,3.47,2.78,2.76,Travel,2026-10-01,65.21,Louvre.fr,FALSE,34.79,Travel
+517,Squarespace.com,United States,United Kingdom,Canada,Australia,France,56.05,9.67,6.48,6.41,1.49,Hosting,2026-10-01,80.1,Squarespace.com,FALSE,19.9,Hosting
+518,Imore.com,United States,United Kingdom,Canada,Mexico,Australia,23.49,16.15,5.69,3,2.87,Technology,2026-10-01,51.2,Imore.com,FALSE,48.8,Technology
+519,United.com,United States,Canada,Japan,Mexico,Brazil,90.3,1.38,1.16,0.65,0.62,Travel,2026-10-01,94.11,United.com,FALSE,5.89,Travel
+520,On24.com,United States,United Kingdom,Canada,Japan,India,55.84,5.16,4.18,3.03,2.65,Technology,2026-10-01,70.86,On24.com,FALSE,29.14,Technology
+521,Nejm.org,United States,Australia,United Kingdom,Canada,Japan,45.22,3.93,3.67,3.54,2.77,Health,2026-10-01,59.13,Nejm.org,FALSE,40.87,Health
+522,Franchising.com,United States,Australia,Canada,United Kingdom,Israel,69.47,4.78,4.51,4.37,4.02,Business,2026-10-01,87.15,Franchising.com,FALSE,12.85,Business
+523,Keep.google.com,United States,Japan,India,Brazil,United Kingdom,20.88,9.28,5.66,4.95,3.52,Business,2026-10-01,44.29,Keep.google.com,FALSE,55.71,Business
+524,Hostinger.com,India,Brazil,United States,Pakistan,Indonesia,18.98,12.76,9.41,5.02,4.24,Hosting,2026-10-01,50.41,Hostinger.com,FALSE,49.59,Hosting
+525,Blog.hubspot.com,United States,United Kingdom,India,Canada,France,25.6,9.59,6.65,4.42,4.34,Business,2026-10-01,50.6,Blog.hubspot.com,FALSE,49.4,Business
+526,Pond5.com,United States,India,United Kingdom,Ukraine,Indonesia,21.12,10.8,6.28,3.93,3.85,Business,2026-10-01,45.98,Pond5.com,FALSE,54.02,Business
+527,Hosting.com,United States,India,Bangladesh,Kenya,United Kingdom,19.85,14.96,8.06,6.27,6.13,Hosting,2026-10-01,55.27,Hosting.com,FALSE,44.73,Hosting
+528,Gleam.io,United States,Germany,United Kingdom,France,Bolivia,38.08,3.81,3.24,2.69,2.43,Business,2026-10-01,50.25,Gleam.io,FALSE,49.75,Business
+529,Space.com,United States,United Kingdom,Canada,India,Australia,56.89,7.01,4.77,4.56,2.48,Education,2026-10-01,75.71,Space.com,FALSE,24.29,Education
+530,Gitter.im,United States,India,Indonesia,Germany,Canada,24.87,20.07,10.49,9.24,8.08,Technology,2026-10-01,72.75,Gitter.im,FALSE,27.25,Technology
+531,Kotaku.com,United States,Canada,United Kingdom,Australia,India,57.65,6.85,5.51,2.13,1.55,Entertainment,2026-10-01,73.69,Kotaku.com,FALSE,26.31,Entertainment
+532,Agoda.com,South Korea,India,Japan,Taiwan,Indonesia,15.55,15.38,14.4,6.51,5.9,Travel,2026-10-01,57.74,Agoda.com,FALSE,42.26,Travel
+533,Chronicles.com,United States,Canada,Costa Rica,India,United Kingdom,80.27,2.99,2.27,1.15,1.08,Education,2026-10-01,87.76,Chronicles.com,FALSE,12.24,Education
+534,Amazecommerce.com,United States,India,Guatemala,Pakistan,United Kingdom,43.36,25.16,15.6,6.15,4.81,Business,2026-10-01,95.08,Amazecommerce.com,FALSE,4.92,Business
+535,Data.worldbank.org,United States,India,Indonesia,United Kingdom,Australia,29.2,5.57,3.7,3.58,3.3,Government,2026-10-01,45.35,Data.worldbank.org,FALSE,54.65,Other (small categories)
+536,Globalsign.com,Japan,Brazil,Russia,United States,India,34.49,5.6,5.46,5.34,4.53,Technology,2026-10-01,55.42,Globalsign.com,FALSE,44.58,Technology
+537,Animoto.com,United States,Indonesia,India,United Kingdom,Canada,26.95,9.56,7.76,4.48,3.83,Creativity,2026-10-01,52.58,Animoto.com,FALSE,47.42,Creativity
+538,Rottentomatoes.com,United States,United Kingdom,Canada,India,Australia,45.39,9.94,7.92,5.05,4.75,Entertainment,2026-10-01,73.05,Rottentomatoes.com,FALSE,26.95,Entertainment
+539,Cell.com,United States,China,United Kingdom,Japan,Germany,30.2,8.57,4.75,4.29,3.66,Education,2026-10-01,51.47,Cell.com,FALSE,48.53,Education
+540,Geniuslink.com,United States,Australia,United Kingdom,India,Canada,46.41,11.86,10.8,5.71,2.89,Technology,2026-10-01,77.67,Geniuslink.com,FALSE,22.33,Technology
+541,Smashingmagazine.com,United States,Indonesia,Canada,Australia,United Kingdom,18.69,8.29,6.55,5.76,5.42,News,2026-10-01,44.71,Smashingmagazine.com,FALSE,55.29,News
+542,7-zip.org,United States,China,India,Russia,France,13.64,8.73,8.72,5.12,4.29,Technology,2026-10-01,40.5,7-zip.org,FALSE,59.5,Technology
+543,Realvnc.com,United States,India,China,Vietnam,Spain,19.31,7.66,7.32,4.97,2.85,Technology,2026-10-01,42.11,Realvnc.com,FALSE,57.89,Technology
+544,Autodesk.com,United States,India,Japan,Brazil,Mexico,26.85,5.71,4.35,3.63,3.62,Technology,2026-10-01,44.16,Autodesk.com,FALSE,55.84,Technology
+545,Popularmechanics.com,United States,Canada,United Kingdom,Australia,New Zealand,80.75,4.6,2.95,1.2,0.68,Technology,2026-10-01,90.18,Popularmechanics.com,FALSE,9.82,Technology
+546,Synology.com,United States,Germany,Taiwan,China,South Korea,16.31,10.53,7.89,7.19,5.35,Technology,2026-10-01,47.27,Synology.com,FALSE,52.73,Technology
+547,Stocktwits.com,United States,Canada,Italy,Germany,United Kingdom,62.77,11.82,4.62,3.41,2.52,Finance,2026-10-01,85.14,Stocktwits.com,FALSE,14.86,Finance
+548,Envato.com,India,United States,Indonesia,Mexico,Brazil,13.71,12.37,5.97,3.56,3.56,Creativity,2026-10-01,39.17,Envato.com,FALSE,60.83,Creativity
+549,Airtable.com,United States,United Kingdom,France,Canada,Philippines,51.62,5.07,3.83,3.42,2.8,Technology,2026-10-01,66.74,Airtable.com,FALSE,33.26,Technology
+550,Ticketmaster.com,United States,Canada,United Kingdom,Mexico,Australia,80.96,5.48,2.57,2.24,1.86,Entertainment,2026-10-01,93.11,Ticketmaster.com,FALSE,6.89,Entertainment
+551,Owc.mit.edu,United States,India,Pakistan,United Kingdom,Canada,31.5,12,4.82,4.43,2.63,Education,2026-10-01,55.38,Owc.mit.edu,FALSE,44.62,Education
+552,Whc.unesco.org,United States,India,France,United Kingdom,Canada,21.71,7.39,4.97,3.88,3.72,Reference,2026-10-01,41.67,Whc.unesco.org,FALSE,58.33,Reference
+553,Purl.org,Germany,Japan,United States,Peru,Indonesia,20.72,16.41,15.89,13.36,10.56,Technology,2026-10-01,76.94,Purl.org,FALSE,23.06,Technology
+554,Dafont.com,United States,Brazil,India,Mexico,Indonesia,14.53,9.83,7.08,6.91,6.52,Creativity,2026-10-01,44.87,Dafont.com,FALSE,55.13,Creativity
+555,Lmgtfy.com,United States,India,Canada,Germany,United Kingdom,23.15,9.93,8.26,7.71,5.63,Technology,2026-10-01,54.68,Lmgtfy.com,FALSE,45.32,Technology
+556,Olympics.com,India,Japan,United States,Brazil,France,22.66,15.64,11.52,7.45,4.86,Sports,2026-10-01,62.13,Olympics.com,FALSE,37.87,Sports
+557,Learn.microsoft.com,United States,Japan,India,Brazil,United Kingdom,19.52,6.97,5.56,4.7,4.34,Technology,2026-10-01,41.09,Learn.microsoft.com,FALSE,58.91,Technology
+558,Overcast.fm,United States,Turkey,United Kingdom,France,Australia,65.37,5.54,4.18,4.13,3.41,Technology,2026-10-01,82.63,Overcast.fm,FALSE,17.37,Technology
+559,Allmusic.com,United States,Venezuela,United Kingdom,Canada,Spain,39.29,8.66,5.02,4.05,2.74,Entertainment,2026-10-01,59.76,Allmusic.com,FALSE,40.24,Entertainment
+560,Cdbaby.com,United States,Mexico,Spain,Canada,United Kingdom,46.05,6.33,5.61,4.51,4,Business,2026-10-01,66.5,Cdbaby.com,FALSE,33.5,Business
+561,Vsco.co,United States,Canada,Brazil,Argentina,Colombia,33.42,15.3,11.03,5.77,5.41,Creativity,2026-10-01,70.93,Vsco.co,FALSE,29.07,Creativity
+562,Nvidia.com,United States,India,Germany,China,Russia,27.26,7.28,4.33,4.24,4.21,Technology,2026-10-01,47.32,Nvidia.com,FALSE,52.68,Technology
+563,Abebooks.com,United States,Canada,United Kingdom,Germany,Australia,63.97,3.82,3.56,2.94,2.51,E-Commerce,2026-10-01,76.8,Abebooks.com,FALSE,23.2,E-Commerce
+564,Spectrum.ieee.org,United States,China,India,Canada,Australia,29.84,7.7,4.17,3.85,3.23,Technology,2026-10-01,48.79,Spectrum.ieee.org,FALSE,51.21,Technology
+565,Snip.ly,United States,Brazil,Australia,Israel,South Africa,48.12,17.69,16.47,5.25,4.44,Technology,2026-10-01,91.97,Snip.ly,FALSE,8.03,Technology
+566,Pixiv.net,Japan,South Korea,United States,Taiwan,China,83.67,3.47,2.5,1.72,1.19,Creativity,2026-10-01,92.55,Pixiv.net,FALSE,7.45,Creativity
+567,Buzzsprout.com,United States,United Kingdom,Canada,Australia,Philippines,61.3,8.72,4.27,2.77,1.11,Technology,2026-10-01,78.17,Buzzsprout.com,FALSE,21.83,Technology
+568,Orcid.org,United States,China,India,Turkey,Brazil,15.77,7.04,6.6,3.75,3.63,Education,2026-10-01,36.79,Orcid.org,FALSE,63.21,Education
+569,Feedspot.com,United States,India,Canada,United Kingdom,Germany,26.69,14.35,5.15,4.43,3.57,Technology,2026-10-01,54.19,Feedspot.com,FALSE,45.81,Technology
+570,Arvr.google.com,United States,India,Brazil,Japan,Mexico,17.55,12.58,10.31,6.87,5.44,Technology,2026-10-01,52.75,Arvr.google.com,FALSE,47.25,Technology
+571,Ericsson.com,India,United States,Sweden,Canada,Hungary,12.63,12.57,10.9,3.91,3.64,Business,2026-10-01,43.65,Ericsson.com,FALSE,56.35,Business
+572,Easy.tools,Poland,Mexico,Spain,Germany,United States,67.82,6.4,2.65,2.23,2.12,Creativity,2026-10-01,81.22,Easy.tools,FALSE,18.78,Creativity
+573,Roblox.com,United States,Philippines,Brazil,United Kingdom,Thailand,33.89,6.95,5.4,4.75,3.53,Entertainment,2026-10-01,54.52,Roblox.com,FALSE,45.48,Entertainment
+574,Craigslist.org,United States,Canada,Mexico,United Kingdom,Indonesia,94.1,3.87,0.2,0.16,0.14,E-Commerce,2026-10-01,98.47,Craigslist.org,FALSE,1.53,E-Commerce
+575,Nytimes.com,United States,United Kingdom,Canada,Australia,India,65.05,7.24,6.12,3.31,2.06,News,2026-10-01,83.78,Nytimes.com,FALSE,16.22,News
+576,Cricbuzz.com,India,Bangladesh,Pakistan,United States,Sri Lanka,90.58,3.49,1.53,0.81,0.64,Sports,2026-10-01,97.05,Cricbuzz.com,FALSE,2.95,Sports
+577,Stackexchange.com,United States,United Kingdom,India,Canada,Germany,49.41,7.02,5.4,4.58,3.42,Technology,2026-10-01,69.83,Stackexchange.com,FALSE,30.17,Technology
+578,Popads.net,India,Indonesia,Brazil,Romania,Bolivia,16.12,14.64,12.28,7.57,5.47,Technology,2026-10-01,56.08,Popads.net,FALSE,43.92,Technology
+579,Nih.gov,United States,India,Canada,United Kingdom,Australia,42.69,6.72,4.79,4.7,4.42,Health,2026-10-01,63.32,Nih.gov,FALSE,36.68,Health
+580,Indeed.com,United States,Japan,India,Canada,United Kingdom,38.91,7.43,6.66,6.58,6.36,Business,2026-10-01,65.94,Indeed.com,FALSE,34.06,Business
+581,Onlinevideoconverter.to,United States,Japan,Germany,Philippines,Thailand,25,10.32,6.77,5.59,5.41,Technology,2026-10-01,53.09,Onlinevideoconverter.to,FALSE,46.91,Technology
+582,Alibabacloud.com,China,United States,Indonesia,Malaysia,Singapore,18.25,9.93,9.26,4.14,3.21,Hosting,2026-10-01,44.79,Alibabacloud.com,FALSE,55.21,Hosting
+583,Cricinfo.com,India,Pakistan,United States,Bangladesh,Australia,72.94,5.86,4.13,3.74,3.55,Sports,2026-10-01,90.22,Cricinfo.com,FALSE,9.78,Sports
+584,Speedtest.net,India,United States,Indonesia,Philippines,Brazil,12.88,11.26,5.07,4.74,4.73,Technology,2026-10-01,38.68,Speedtest.net,FALSE,61.32,Technology
+585,Softonic.com,India,United States,Philippines,Mexico,Vietnam,28.9,8.33,4.94,2.83,2.79,Technology,2026-10-01,47.79,Softonic.com,FALSE,52.21,Technology
+586,Vice.com,United States,United Kingdom,Canada,Australia,Germany,48.63,7.82,4.56,4,3.58,News,2026-10-01,68.59,Vice.com,FALSE,31.41,News
+587,Okta.com,United States,Australia,Japan,India,Canada,71.47,5.29,3.47,3.09,2.92,Technology,2026-10-01,86.24,Okta.com,FALSE,13.76,Technology
+588,Instructure.com,United States,Philippines,Australia,Norway,Sweden,84.96,2.3,1.64,1.1,0.82,Education,2026-10-01,90.82,Instructure.com,FALSE,9.18,Education
+589,Foxnews.com,United States,Canada,United Kingdom,Dominican Republic,Australia,88.46,3.15,1.01,1,0.97,News,2026-10-01,94.59,Foxnews.com,FALSE,5.41,News
+590,Dailymail.com,United Kingdom,United States,Australia,Ireland,Canada,54.93,19.2,4.79,2.93,1.74,News,2026-10-01,83.59,Dailymail.com,FALSE,16.41,News
+591,Zoho.com,United States,India,Brazil,United Arab Emirates,Colombia,26.21,15.19,5.5,4.72,3.42,Technology,2026-10-01,55.04,Zoho.com,FALSE,44.96,Technology
+592,Atlassian.com,United States,India,Germany,Brazil,United Kingdom,31.77,9.34,5.44,5.02,4.38,Technology,2026-10-01,55.95,Atlassian.com,FALSE,44.05,Technology
+593,9gag.com,Germany,United States,Netherlands,France,Switzerland,14.86,7.84,7.8,5.29,3.92,Social Network,2026-10-01,39.71,9gag.com,FALSE,60.29,Social Network
+594,Ilovepdf.com,India,Brazil,Indonesia,Colombia,Mexico,19.64,8.55,8.08,4.54,4.46,Technology,2026-10-01,45.27,Ilovepdf.com,FALSE,54.73,Technology
+595,Washingtonpost.com,United States,Canada,United Kingdom,Australia,India,82.97,4.22,1.95,1.55,0.78,News,2026-10-01,91.47,Washingtonpost.com,FALSE,8.53,News
+596,Americanexpress.com,United States,Canada,Japan,United Kingdom,Australia,71.52,4.13,3.99,3.65,2.96,Finance,2026-10-01,86.25,Americanexpress.com,FALSE,13.75,Finance
+597,Livejournal.com,Russia,United States,Germany,Ukraine,Canada,61.77,11.82,4.26,2.17,1.63,Social Network,2026-10-01,81.65,Livejournal.com,FALSE,18.35,Social Network
+598,Smallpdf.com,India,Indonesia,Russia,United States,Vietnam,21.68,12.99,8.93,5.75,5.61,Technology,2026-10-01,54.96,Smallpdf.com,FALSE,45.04,Technology
+599,Reverso.net,France,Italy,Russia,United States,Ukraine,22.41,14.29,6.93,5.47,4.91,Reference,2026-10-01,54.01,Reverso.net,FALSE,45.99,Reference
+600,Ouo.io,Indonesia,United States,Mexico,Germany,Turkey,11.07,7.04,6.41,5.86,5.62,Technology,2026-10-01,36,Ouo.io,FALSE,64,Technology
+601,Genius.com,United States,Philippines,Russia,United Kingdom,India,33.1,7.07,7.03,5.47,4.75,Entertainment,2026-10-01,57.42,Genius.com,FALSE,42.58,Entertainment
+602,Fedex.com,United States,Canada,Mexico,United Kingdom,Japan,80.62,3.22,2.94,1.69,0.97,Business,2026-10-01,89.44,Fedex.com,FALSE,10.56,Business
+603,Op.gg,South Korea,United States,Japan,Brazil,Taiwan,21.99,12.73,6.11,6.09,4.93,Entertainment,2026-10-01,51.85,Op.gg,FALSE,48.15,Entertainment
+604,Healthline.com,United States,India,United Kingdom,Canada,Australia,47.23,10.42,9.09,6.94,5.52,Health,2026-10-01,79.2,Healthline.com,FALSE,20.8,Health
+605,Aol.com,United States,United Kingdom,Germany,France,Japan,83.2,6.14,3.82,1.98,1.04,Technology,2026-10-01,96.18,Aol.com,FALSE,3.82,Technology
+606,Outbrain.com,Germany,United States,Italy,France,Spain,29.39,17.82,11.15,10.21,5.85,Business,2026-10-01,74.42,Outbrain.com,FALSE,25.58,Business
+607,Taboola.com,United States,Germany,India,France,Brazil,35.68,13.06,8.38,6.24,4.82,Business,2026-10-01,68.18,Taboola.com,FALSE,31.82,Business
+608,Trip.com,Japan,South Korea,Malaysia,Thailand,Hong Kong,10.63,9.43,7.46,7.21,6.42,Travel,2026-10-01,41.15,Trip.com,FALSE,58.85,Travel
+609,Theepochtimes.com,United States,Canada,Australia,Guatemala,New Zealand,87.51,6.42,0.96,0.69,0.51,News,2026-10-01,96.09,Theepochtimes.com,FALSE,3.91,News
+610,Ladbible.com,United Kingdom,United States,Australia,Canada,Ireland,45.41,20.45,5.01,4.63,2.86,News,2026-10-01,78.36,Ladbible.com,FALSE,21.64,News
+611,Accuweather.com,United States,Brazil,India,Argentina,Turkey,39.83,5.14,4.09,3.96,2.99,Weather,2026-10-01,56.01,Accuweather.com,FALSE,43.99,Other (small categories)
+612,Tencent.com,China,United States,Hong Kong,Taiwan,Russia,84.06,3.47,2.23,1.11,0.89,Technology,2026-10-01,91.76,Tencent.com,FALSE,8.24,Technology
+613,Feedly.com,United States,Germany,Japan,Spain,France,41.01,6.73,6.5,4.2,3.85,Technology,2026-10-01,62.29,Feedly.com,FALSE,37.71,Technology
+614,Mcafee.com,United States,Japan,India,Brazil,United Kingdom,30.84,11.98,6.87,6.73,4.42,Technology,2026-10-01,60.84,Mcafee.com,FALSE,39.16,Technology
+615,Myanimelist.net,United States,Indonesia,India,United Kingdom,Canada,27.13,9.65,4.72,4.44,4.12,Entertainment,2026-10-01,50.06,Myanimelist.net,FALSE,49.94,Entertainment
+616,Investing.com,Turkey,India,Italy,United States,Spain,11.95,9.91,8.44,6.84,6.2,Finance,2026-10-01,43.34,Investing.com,FALSE,56.66,Finance
+617,Gamespot.com,United States,United Kingdom,Canada,Germany,Indonesia,49.95,7.8,5.48,2.74,2.39,Entertainment,2026-10-01,68.36,Gamespot.com,FALSE,31.64,Entertainment
+618,Zippyshare.day,United States,Poland,Pakistan,India,Spain,38.63,12.77,9.68,6.68,5.46,Hosting,2026-10-01,73.22,Zippyshare.day,FALSE,26.78,Hosting
+619,Geeksforgeeks.org,India,United States,United Kingdom,Pakistan,Germany,51.41,14.58,3.48,2.02,1.84,Education,2026-10-01,73.33,Geeksforgeeks.org,FALSE,26.67,Education
+620,Glassdoor.com,United States,Malaysia,Philippines,South Africa,Indonesia,77.61,2.16,1.58,1.39,1.16,Business,2026-10-01,83.9,Glassdoor.com,FALSE,16.1,Business
+621,Uptodown.com,India,Indonesia,Brazil,Philippines,Mexico,20.2,7.06,5.36,4.68,3.65,Technology,2026-10-01,40.95,Uptodown.com,FALSE,59.05,Technology
+622,Grammarly.com,United States,India,Philippines,Canada,United Kingdom,49.93,6.29,5.03,4.68,4.3,Education,2026-10-01,70.23,Grammarly.com,FALSE,29.77,Education
+623,Friv.com,Brazil,Colombia,Mexico,Peru,Indonesia,13.05,8.65,7.2,6.07,5.73,Entertainment,2026-10-01,40.7,Friv.com,FALSE,59.3,Entertainment
+624,Cambridge.org,United States,Vietnam,Taiwan,India,United Kingdom,13.43,11.99,8.69,6.06,5.91,Education,2026-10-01,46.08,Cambridge.org,FALSE,53.92,Education
+625,Icloud.com,United States,Japan,Brazil,United Kingdom,Germany,32.42,6.25,5.93,5.38,3.77,Technology,2026-10-01,53.75,Icloud.com,FALSE,46.25,Technology
+626,Citi.com,United States,India,Canada,United Kingdom,Singapore,96.73,0.56,0.33,0.3,0.27,Finance,2026-10-01,98.19,Citi.com,FALSE,1.81,Finance
+627,Webex.com,United States,India,Italy,Germany,Japan,26.93,13.32,11.41,4.12,3.96,Technology,2026-10-01,59.74,Webex.com,FALSE,40.26,Technology
+628,Wordreference.com,United States,Spain,France,Italy,Mexico,18.1,16.41,13.14,11.21,4.7,Reference,2026-10-01,63.56,Wordreference.com,FALSE,36.44,Reference
+629,Adp.com,United States,Canada,Brazil,France,India,84.49,4.69,4.33,1.04,1,Business,2026-10-01,95.55,Adp.com,FALSE,4.45,Business
+630,Ndtv.com,India,United States,United Kingdom,Canada,United Arab Emirates,84.26,8.01,1.47,1.16,1.05,News,2026-10-01,95.95,Ndtv.com,FALSE,4.05,News
+631,Mercari.com,Japan,United States,Taiwan,Hong Kong,South Korea,67.35,25.03,1.78,0.74,0.72,E-Commerce,2026-10-01,95.62,Mercari.com,FALSE,4.38,E-Commerce
+632,Thesaurus.com,United States,United Kingdom,Canada,Australia,India,54.12,8.29,7.62,5.86,1.9,Reference,2026-10-01,77.79,Thesaurus.com,FALSE,22.21,Reference
+633,Banggood.com,United States,Germany,France,Italy,Hungary,14.79,9.5,6.03,5.68,5.31,E-Commerce,2026-10-01,41.31,Banggood.com,FALSE,58.69,E-Commerce
+634,Tradingview.com,India,United States,Turkey,Vietnam,Indonesia,21.13,15.85,3.46,3.19,3.08,Finance,2026-10-01,46.71,Tradingview.com,FALSE,53.29,Finance
+635,Ecosia.org,Germany,France,United States,United Kingdom,Netherlands,21.29,16.94,13.34,11.31,6.26,Search Engines,2026-10-01,69.14,Ecosia.org,FALSE,30.86,Search Engines
+636,Quizlet.com,United States,Canada,United Kingdom,Vietnam,Russia,64.29,3.98,3.31,2.1,2.07,Education,2026-10-01,75.75,Quizlet.com,FALSE,24.25,Education
+637,Mgid.com,Brazil,United States,Italy,India,Germany,23.25,14.12,11.57,7.32,5.9,Business,2026-10-01,62.16,Mgid.com,FALSE,37.84,Business
+638,Downdetector.com,United States,Russia,United Kingdom,Germany,India,67.56,2.66,1.68,1.42,1.3,Technology,2026-10-01,74.62,Downdetector.com,FALSE,25.38,Technology
+639,Webmd.com,United States,India,Canada,United Kingdom,Australia,70.53,5.85,4.96,4.82,2.14,Health,2026-10-01,88.3,Webmd.com,FALSE,11.7,Health
+640,Ultimate-guitar.com,United States,Philippines,Indonesia,United Kingdom,India,24.97,13.81,12.34,5.56,4.44,Entertainment,2026-10-01,61.12,Ultimate-guitar.com,FALSE,38.88,Entertainment
+641,Tutorialspoint.com,India,United States,Pakistan,United Kingdom,Philippines,36.53,12.5,3.53,2.92,2.55,Education,2026-10-01,58.03,Tutorialspoint.com,FALSE,41.97,Education
+642,Norton.com,United States,Japan,Germany,United Kingdom,Australia,49.26,12.12,7.76,5.75,2.77,Technology,2026-10-01,77.66,Norton.com,FALSE,22.34,Technology
+643,Artstation.com,United States,India,China,Russia,France,19.82,6.37,4.85,4.74,4.41,Creativity,2026-10-01,40.19,Artstation.com,FALSE,59.81,Creativity
+644,Asana.com,United States,Japan,United Kingdom,Brazil,Germany,36.49,8.3,4.57,3.33,3.14,Technology,2026-10-01,55.83,Asana.com,FALSE,44.17,Technology
+645,Popcash.net,United States,India,Brazil,France,Germany,15.84,11.11,8.49,7.79,4.77,Business,2026-10-01,48,Popcash.net,FALSE,52,Business
+646,Hotels.com,United States,United Kingdom,Turkey,France,Canada,49.06,8.84,8.41,4.97,2.96,Travel,2026-10-01,74.24,Hotels.com,FALSE,25.76,Travel
+647,Crunchyroll.com,United States,Brazil,India,Germany,Mexico,33.28,8.6,6.3,4.76,4.51,Streaming,2026-10-01,57.45,Crunchyroll.com,FALSE,42.55,Streaming
+648,Workday.wd5.myworkdayjobs.com,United States,Canada,India,United Kingdom,Costa Rica,47.61,12.1,10.73,6.53,4.03,Business,2026-10-01,81,Workday.wd5.myworkdayjobs.com,FALSE,19,Business
+649,Nexusmods.com,United States,China,Russia,Germany,Brazil,26.39,11.47,8.34,5.05,3.41,Entertainment,2026-10-01,54.66,Nexusmods.com,FALSE,45.34,Entertainment
+650,Internetdownloadmanager.com,Indonesia,China,India,Pakistan,Egypt,14.72,9.46,7.68,7.34,6.07,Technology,2026-10-01,45.27,Internetdownloadmanager.com,FALSE,54.73,Technology
+651,Apple.com,United States,India,Japan,United Kingdom,Brazil,34.67,5.87,5.16,4.99,3.7,Technology,2026-10-01,54.39,Apple.com,FALSE,45.61,Technology
+652,Vk.ru,Russia,United States,Belarus,Thailand,Germany,83.91,2.61,1.86,1.71,1.55,Search Engines,2026-10-01,91.64,Vk.ru,FALSE,8.36,Search Engines
+653,Ikea.com,United States,Germany,United Kingdom,Italy,France,13.18,10.42,7.42,6.67,6.61,E-Commerce,2026-10-01,44.3,Ikea.com,FALSE,55.7,E-Commerce
+654,Intuit.com,United States,Canada,United Kingdom,Australia,South Africa,76.38,8.59,4.66,1.73,1.5,Finance,2026-10-01,92.86,Intuit.com,FALSE,7.14,Finance
+655,Asos.com,United Kingdom,United States,France,Germany,Italy,33.78,19.34,7.76,7.28,4.53,E-Commerce,2026-10-01,72.69,Asos.com,FALSE,27.31,E-Commerce
+656,Asus.com,United States,India,Germany,Taiwan,China,13.69,8.49,4.58,4.56,4.44,Technology,2026-10-01,35.76,Asus.com,FALSE,64.24,Technology
+657,Wowhead.com,United States,Germany,Russia,Canada,United Kingdom,34.21,10.38,5.78,5.66,4.97,Entertainment,2026-10-01,61,Wowhead.com,FALSE,39,Entertainment
+658,Nike.com,United States,United Kingdom,South Korea,France,Mexico,44.41,6.06,4.45,3.69,3.69,E-Commerce,2026-10-01,62.3,Nike.com,FALSE,37.7,E-Commerce
+659,Leagueoflegends.com,United States,South Korea,Germany,Vietnam,Turkey,22.76,7.03,5.1,4.77,4.44,Entertainment,2026-10-01,44.1,Leagueoflegends.com,FALSE,55.9,Entertainment
+660,Chess.com,United States,India,United Kingdom,Brazil,Canada,24.36,12.48,5.02,3.98,3.69,Entertainment,2026-10-01,49.53,Chess.com,FALSE,50.47,Entertainment
+661,Ea.com,United States,Brazil,United Kingdom,Germany,Mexico,20.48,9.63,8.07,5.35,3.94,Entertainment,2026-10-01,47.47,Ea.com,FALSE,52.53,Entertainment
+662,Blackboard.com,United States,Peru,Mexico,Philippines,Spain,38.82,19.11,8.65,7.66,2.93,Education,2026-10-01,77.17,Blackboard.com,FALSE,22.83,Education
+663,Minecraft.net,United States,Brazil,Mexico,Germany,United Kingdom,28.29,10.53,4.52,4.18,4.14,Entertainment,2026-10-01,51.66,Minecraft.net,FALSE,48.34,Entertainment
+664,Wish.com,United States,United Kingdom,Germany,Italy,India,33.68,6.64,4.9,4.63,3.99,E-Commerce,2026-10-01,53.84,Wish.com,FALSE,46.16,E-Commerce
+665,Rakuten.com,Japan,United States,France,Taiwan,South Korea,77.45,18.86,0.71,0.5,0.3,E-Commerce,2026-10-01,97.82,Rakuten.com,FALSE,2.18,E-Commerce
+666,Merriam-webster.com,United States,United Kingdom,Canada,India,Australia,61.54,8.18,5.43,4.36,3.43,Reference,2026-10-01,82.94,Merriam-webster.com,FALSE,17.06,Reference
+667,Servicenow.com,United States,India,Australia,Japan,Germany,41.69,15.56,3.71,3.3,3.25,Technology,2026-10-01,67.51,Servicenow.com,FALSE,32.49,Technology
+668,Urbandictionary.com,United States,United Kingdom,Canada,Australia,India,51.81,10.01,6.4,3.69,2.21,Reference,2026-10-01,74.12,Urbandictionary.com,FALSE,25.88,Reference
+669,Rapidgator.net,Japan,United States,Germany,China,France,39.75,10.93,8.77,3.28,3.13,Hosting,2026-10-01,65.86,Rapidgator.net,FALSE,34.14,Hosting
+670,Iqoption.com,Brazil,Nigeria,Colombia,India,Thailand,36.2,9.17,8.8,8.43,8.33,Finance,2026-10-01,70.93,Iqoption.com,FALSE,29.07,Finance
+671,Sputniknews.com,Russia,United States,United Kingdom,India,Turkey,63.53,13.15,4.14,3.58,3.29,News,2026-10-01,87.69,Sputniknews.com,FALSE,12.31,News
+672,Investopedia.com,United States,India,Canada,United Kingdom,Philippines,54.31,8.62,4.51,4.25,2.26,Finance,2026-10-01,73.95,Investopedia.com,FALSE,26.05,Finance
+673,Techradar.com,United States,United Kingdom,Canada,Australia,India,40.21,19.86,4.76,4.7,4.08,Technology,2026-10-01,73.61,Techradar.com,FALSE,26.39,Technology
+674,Gsmarena.com,India,Indonesia,Pakistan,Philippines,Bangladesh,29.06,11.37,9.16,5.03,4.2,Technology,2026-10-01,58.82,Gsmarena.com,FALSE,41.18,Technology
+675,Marriott.com,United States,India,Canada,Japan,United Kingdom,63.61,5.22,5.06,2.83,2.6,Travel,2026-10-01,79.32,Marriott.com,FALSE,20.68,Travel
+676,Npr.org,United States,Canada,United Kingdom,Australia,Germany,89.21,2.37,1.31,0.58,0.47,Entertainment,2026-10-01,93.94,Npr.org,FALSE,6.06,Entertainment
+677,Lenovo.com,United States,India,Japan,Brazil,China,21.87,15.31,5.68,4.31,3.8,Technology,2026-10-01,50.97,Lenovo.com,FALSE,49.03,Technology
+678,Semanticscholar.org,United States,Indonesia,India,United Kingdom,Philippines,21.83,9.65,6.39,3.53,2.99,Education,2026-10-01,44.39,Semanticscholar.org,FALSE,55.61,Education
+679,Apkpure.com,Indonesia,India,Russia,Pakistan,Brazil,16.61,8.06,5.55,4.77,4.23,Technology,2026-10-01,39.22,Apkpure.com,FALSE,60.78,Technology
+680,Motorsport.com,Italy,France,Netherlands,Spain,Argentina,16.63,12.51,11.03,10.07,9.41,Sports,2026-10-01,59.65,Motorsport.com,FALSE,40.35,Sports
+681,Concursolutions.com,United States,Japan,United Kingdom,Canada,India,51.76,20.04,3.07,2.65,2.62,Technology,2026-10-01,80.14,Concursolutions.com,FALSE,19.86,Technology
+682,Fast.com,India,United States,Brazil,Bangladesh,Pakistan,19.81,5.7,5.63,5.27,5.13,Technology,2026-10-01,41.54,Fast.com,FALSE,58.46,Technology
+683,Binance.com,South Korea,Brazil,India,Turkey,Ukraine,8.88,6.9,6.7,5.2,4.75,Finance,2026-10-01,32.43,Binance.com,FALSE,67.57,Finance
+684,Delta.com,United States,Canada,United Kingdom,Mexico,Japan,92.53,1.07,0.72,0.5,0.49,Travel,2026-10-01,95.31,Delta.com,FALSE,4.69,Travel
+685,Utorrent.com,Russia,India,Brazil,United States,Ukraine,17.66,11.66,7.13,5.55,4.82,Hosting,2026-10-01,46.82,Utorrent.com,FALSE,53.18,Hosting
+686,Superuser.com,United States,United Kingdom,India,Germany,Canada,30.36,6.98,5.09,4.53,4.05,Technology,2026-10-01,51.01,Superuser.com,FALSE,48.99,Technology
+687,Lifewire.com,United States,India,United Kingdom,Canada,Australia,68.99,4.08,3.02,2.09,1.45,Technology,2026-10-01,79.63,Lifewire.com,FALSE,20.37,Technology
+688,Teamviewer.com,United States,Germany,Brazil,India,Vietnam,17.55,6.53,5.89,5.46,3.6,Technology,2026-10-01,39.03,Teamviewer.com,FALSE,60.97,Technology
+689,Xe.com,United States,India,United Kingdom,Canada,France,11.9,8.55,7.92,6.55,4.37,Finance,2026-10-01,39.29,Xe.com,FALSE,60.71,Finance
+690,Cryptobrowser.site,India,Spain,United States,Poland,Ukraine,12.18,11.98,11.72,9.79,6.27,Hosting,2026-10-01,51.94,Cryptobrowser.site,FALSE,48.06,Hosting
+691,Timeanddate.com,United States,India,Australia,United Kingdom,Canada,39.44,13.45,7.78,7.25,5.06,Reference,2026-10-01,72.98,Timeanddate.com,FALSE,27.02,Reference
+692,Qualstrics.com,United States,United Kingdom,Canada,Brazil,Germany,63.7,4.5,3.87,2.35,1.85,Business,2026-10-01,76.27,Qualstrics.com,FALSE,23.73,Business
+693,Goal.com,Indonesia,Japan,Italy,United States,Turkey,18.87,8.19,8.03,6.9,5.98,Business,2026-10-01,47.97,Goal.com,FALSE,52.03,Business
+694,Bleacherreport.com,United States,Canada,United Kingdom,Australia,Philippines,81.86,6.05,1.9,0.98,0.64,Sports,2026-10-01,91.43,Bleacherreport.com,FALSE,8.57,Sports
+695,Gyazo.com,United States,Japan,United Kingdom,Germany,Spain,32.95,16.14,7.78,4.44,4.27,Technology,2026-10-01,65.58,Gyazo.com,FALSE,34.42,Technology
+696,Ccleaner.com,United States,Germany,Brazil,India,France,17.7,5.52,4.74,4.73,4.26,Technology,2026-10-01,36.95,Ccleaner.com,FALSE,63.05,Technology
+697,Square-enix-games.com,United States,United Kingdom,Germany,France,Spain,42.7,8.12,5.44,3.67,3.06,Entertainment,2026-10-01,62.99,Square-enix-games.com,FALSE,37.01,Entertainment
+698,Getbootstrap.com,India,United States,Mexico,Indonesia,Pakistan,14.03,8.88,4.79,4.14,3.8,Technology,2026-10-01,35.64,Getbootstrap.com,FALSE,64.36,Technology
+699,Uniqlo.com,Japan,United States,South Korea,United Kingdom,Canada,33.49,13.01,9.53,5.99,4.33,E-Commerce,2026-10-01,66.35,Uniqlo.com,FALSE,33.65,E-Commerce
+700,17track.net,United States,Germany,Canada,United Kingdom,France,57.81,4.7,4.03,3.9,3.4,Business,2026-10-01,73.84,17track.net,FALSE,26.16,Business
+701,Kayak.com,United States,Canada,Israel,Taiwan,Ecuador,76.82,6.9,0.99,0.94,0.58,Travel,2026-10-01,86.23,Kayak.com,FALSE,13.77,Travel
+702,Zara.com,United States,Spain,United Kingdom,Turkey,France,14.41,8.37,7.06,5.54,5.45,E-Commerce,2026-10-01,40.83,Zara.com,FALSE,59.17,E-Commerce
+703,Gtarcade.com,United States,Saudi Arabia,Hong Kong,Germany,Brazil,21.63,9.8,8.92,7.57,4.09,Entertainment,2026-10-01,52.01,Gtarcade.com,FALSE,47.99,Entertainment
+704,Howtogeek.com,United States,United Kingdom,India,Canada,Australia,57.66,6.97,4.73,4.7,2.42,Technology,2026-10-01,76.48,Howtogeek.com,FALSE,23.52,Technology
+705,Blizzard.com,United States,Germany,United Kingdom,Canada,Russia,35.96,8.37,4.64,4.64,4.33,Entertainment,2026-10-01,57.94,Blizzard.com,FALSE,42.06,Entertainment
+706,Dawn.com,Pakistan,India,United States,Canada,United Kingdom,50.86,15.47,12.14,5.66,4.04,News,2026-10-01,88.17,Dawn.com,FALSE,11.83,News
+707,Docusign.com,United States,Australia,Canada,Brazil,United Kingdom,64.97,5.05,4.77,4.5,3.73,E-Commerce,2026-10-01,83.02,Docusign.com,FALSE,16.98,E-Commerce
+708,Jooble.org,Poland,Germany,Italy,France,United States,9.68,9.68,9.34,6.97,6.07,Business,2026-10-01,41.74,Jooble.org,FALSE,58.26,Business
+709,Pngtree.com,India,Indonesia,United States,Brazil,Russia,11.77,11.6,8.51,6,4.04,Creativity,2026-10-01,41.92,Pngtree.com,FALSE,58.08,Creativity
+710,Motor1.com,Italy,United States,Germany,Spain,France,28.88,20.49,12.39,5.57,4.73,News,2026-10-01,72.06,Motor1.com,FALSE,27.94,News
+711,Nbcnews.com,United States,Canada,United Kingdom,Australia,India,85.12,4.23,1.89,1.48,0.51,News,2026-10-01,93.23,Nbcnews.com,FALSE,6.77,News
+712,Chegg.com,United States,India,Canada,Philippines,Australia,61.05,8.71,3.79,2.54,1.33,Education,2026-10-01,77.42,Chegg.com,FALSE,22.58,Education
+713,Telegraph.co.uk,United Kingdom,United States,Australia,Canada,Ireland,68.29,12.72,2.78,2.49,1.56,News,2026-10-01,87.84,Telegraph.co.uk,FALSE,12.16,News
+714,Ccm.net,Spain,Mexico,United States,Colombia,Brazil,7.96,7.78,7.26,6.69,5.82,Technology,2026-10-01,35.51,Ccm.net,FALSE,64.49,Technology
+715,Shein.com,United States,Brazil,Japan,Saudi Arabia,Canada,32.64,13.72,5.3,4.64,4.55,E-Commerce,2026-10-01,60.85,Shein.com,FALSE,39.15,E-Commerce
+716,Mayoclinic.org,United States,Canada,India,United Kingdom,Australia,56.34,6,5.36,4.03,3.8,Health,2026-10-01,75.53,Mayoclinic.org,FALSE,24.47,Health
+717,Wondershare.com,United States,India,Japan,Brazil,United Kingdom,19.03,18.22,3.75,3.1,3,Technology,2026-10-01,47.1,Wondershare.com,FALSE,52.9,Technology
+718,Aa.com,United States,Mexico,Brazil,Canada,China,90.72,0.95,0.88,0.85,0.63,Travel,2026-10-01,94.03,Aa.com,FALSE,5.97,Travel
+719,Constantcontact.com,United States,Canada,United Kingdom,Australia,Philippines,88.82,3.82,1.24,0.44,0.37,Business,2026-10-01,94.69,Constantcontact.com,FALSE,5.31,Business
+720,Pcgamer.com,United States,United Kingdom,Canada,Australia,Netherlands,53.48,10.3,6.74,3.34,1.65,Entertainment,2026-10-01,75.51,Pcgamer.com,FALSE,24.49,Entertainment
+721,Iqiyi.com,China,United States,Taiwan,Hong Kong,Malaysia,93.68,1,1,0.64,0.52,Streaming,2026-10-01,96.84,Iqiyi.com,FALSE,3.16,Streaming
+722,Curseforge.com,United States,Russia,Brazil,Germany,Philippines,25.39,5.76,4.78,4.42,4.29,Entertainment,2026-10-01,44.64,Curseforge.com,FALSE,55.36,Entertainment
+723,Dictionary.com,United States,United Kingdom,Canada,Philippines,India,60.9,4.77,4.41,3.63,3.49,Reference,2026-10-01,77.2,Dictionary.com,FALSE,22.8,Reference
+724,Livescore.com,Nigeria,United Kingdom,South Africa,United States,Thailand,28.62,6.19,4.45,4.25,3.7,Sports,2026-10-01,47.21,Livescore.com,FALSE,52.79,Sports
+725,Xda-developers.com,United States,India,United Kingdom,Canada,Australia,35.32,13.41,6.01,5.22,4.58,Technology,2026-10-01,64.54,Xda-developers.com,FALSE,35.46,Technology
+726,Hootsuite.com,United States,United Kingdom,Czech Republic,Germany,Norway,21.35,9.48,4.91,4.27,3.83,Business,2026-10-01,43.84,Hootsuite.com,FALSE,56.16,Business
+727,Nexon.com,South Korea,United States,Taiwan,China,Japan,70.1,9.64,6.48,3.45,3.03,Entertainment,2026-10-01,92.7,Nexon.com,FALSE,7.3,Entertainment
+728,Biblegateway.com,United States,Canada,United Kingdom,Philippines,Mexico,59.01,3.99,3.78,3.55,3.54,Reference,2026-10-01,73.87,Biblegateway.com,FALSE,26.13,Reference
+729,Disk.yandex.com,Russia,Kazakhstan,Vietnam,United States,Turkey,24,6.64,5.74,5.62,4.4,Technology,2026-10-01,46.4,Disk.yandex.com,FALSE,53.6,Technology
+730,Basecamp.com,United States,India,Philippines,United Kingdom,Canada,53.93,5.26,5.05,4.74,4.42,Business,2026-10-01,73.4,Basecamp.com,FALSE,26.6,Business
+731,Expressvpn.com,United States,United Kingdom,Germany,India,France,32.47,6.34,3.35,3.18,3,Technology,2026-10-01,48.34,Expressvpn.com,FALSE,51.66,Technology
+732,Crunchbase.com,United States,India,United Kingdom,Canada,Germany,42.15,10.74,4.35,2.91,1.86,Business,2026-10-01,62.01,Crunchbase.com,FALSE,37.99,Business
+733,Neobux.com,China,United States,Russia,India,Italy,16.35,11.61,6.44,6.12,5.5,Business,2026-10-01,46.02,Neobux.com,FALSE,53.98,Business
+734,Socialblade.com,India,United States,Brazil,Indonesia,United Kingdom,19.59,14.48,6.13,4.99,3.86,Technology,2026-10-01,49.05,Socialblade.com,FALSE,50.95,Technology
+735,Depositphotos.com,United States,Mexico,Brazil,Turkey,Ukraine,12.11,6.43,6.16,5.87,5.47,Creativity,2026-10-01,36.04,Depositphotos.com,FALSE,63.96,Creativity
+736,Ctfile.com,China,Taiwan,United States,Hong Kong,Singapore,76.36,9.46,2.73,2.54,2.34,Technology,2026-10-01,93.43,Ctfile.com,FALSE,6.57,Technology
+737,Farfetch.com,United States,Italy,Japan,United Kingdom,China,27.4,6.52,6.09,5.96,3.99,E-Commerce,2026-10-01,49.96,Farfetch.com,FALSE,50.04,E-Commerce
+738,Fanfiction.net,United States,United Kingdom,Brazil,Canada,Kazakhstan,47.36,7.63,3.25,3.12,3.02,Entertainment,2026-10-01,64.38,Fanfiction.net,FALSE,35.62,Entertainment
+739,Battle.net,United States,Germany,South Korea,Russia,United Kingdom,29.4,7.29,5.7,5.29,4.11,Entertainment,2026-10-01,51.79,Battle.net,FALSE,48.21,Entertainment
+740,Tesla.com,United States,Canada,Germany,Australia,United Kingdom,43.6,5.58,5.05,4.19,4.05,E-Commerce,2026-10-01,62.47,Tesla.com,FALSE,37.53,E-Commerce
+741,Metro.co.uk,United Kingdom,United States,Ireland,Canada,Australia,75.38,9.21,1.67,1.37,1.04,News,2026-10-01,88.67,Metro.co.uk,FALSE,11.33,News
+742,Gopro.com,United States,United Kingdom,Germany,Japan,France,29.77,6.9,4.76,4.2,3.94,E-Commerce,2026-10-01,49.57,Gopro.com,FALSE,50.43,E-Commerce
+743,Nasa.gov,United States,India,United Kingdom,Canada,Germany,47.67,7.64,4.2,2.95,2.51,Education,2026-10-01,64.97,Nasa.gov,FALSE,35.03,Education
+744,Ups.com,United States,Canada,Germany,Italy,United Kingdom,80.04,3.71,2.64,1.75,1.47,Business,2026-10-01,89.61,Ups.com,FALSE,10.39,Business
+745,Gumroad.com,United States,India,United Kingdom,Germany,Canada,29.15,9.9,5.48,4.49,2.99,Technology,2026-10-01,52.01,Gumroad.com,FALSE,47.99,Technology
+746,Starwars.com,United States,United Kingdom,Canada,Australia,Germany,40.04,8.14,3.74,2.44,2.31,Entertainment,2026-10-01,56.67,Starwars.com,FALSE,43.33,Entertainment
+747,Hm.com,United States,United Kingdom,India,Germany,Poland,16.52,9.34,6.88,6.85,5.65,E-Commerce,2026-10-01,45.24,Hm.com,FALSE,54.76,E-Commerce
+748,Logitech.com,United States,United Kingdom,Germany,China,Canada,24.54,7.39,6.52,5.4,4.02,E-Commerce,2026-10-01,47.87,Logitech.com,FALSE,52.13,E-Commerce
+749,Nintendo.com,United States,Japan,United Kingdom,Germany,Canada,31.46,21.47,5.12,4.87,4.6,Entertainment,2026-10-01,67.52,Nintendo.com,FALSE,32.48,Entertainment
+750,Substack.com,United States,United Kingdom,Canada,India,Australia,54.6,8.57,4.69,3.85,2.56,Publishing,2026-10-01,74.27,Substack.com,FALSE,25.73,Publishing
+751,Figma.com,United States,India,Russia,United Kingdom,China,17.2,10.76,7.06,3.6,3.47,Technology,2026-10-01,42.09,Figma.com,FALSE,57.91,Technology
+752,Openai.com,United States,India,Japan,Brazil,United Kingdom,21.98,8.31,5.15,4.64,3.73,AI,2026-10-01,43.81,Openai.com,FALSE,56.19,AI
+753,Bing.com,United States,Japan,China,United Kingdom,Germany,36.78,10.05,6.91,6.82,4.51,Search Engines,2026-10-01,65.07,Bing.com,FALSE,34.93,Search Engines
+754,Outlook.live.com,United States,United Kingdom,Brazil,Canada,France,20.22,9.11,8.05,6.3,5.93,Technology,2026-10-01,49.61,Outlook.live.com,FALSE,50.39,Technology
+755,Samsung.com,India,Brazil,Italy,United States,South Korea,34.24,8.94,8.13,8.09,5.31,E-Commerce,2026-10-01,64.71,Samsung.com,FALSE,35.29,E-Commerce
+756,Music.youtube.com,United States,India,Brazil,Indonesia,Ukraine,17.8,6.75,6.68,5.3,3.58,Entertainment,2026-10-01,40.11,Music.youtube.com,FALSE,59.89,Entertainment
+757,Threads.com,United States,Taiwan,Brazil,Vietnam,Indonesia,18.58,14.32,12.7,10.18,7.2,Social Network,2026-10-01,62.98,Threads.com,FALSE,37.02,Social Network
+758,People.com,United States,Canada,United Kingdom,Australia,Ireland,78.22,8.17,3.39,1.91,0.69,News,2026-10-01,92.38,People.com,FALSE,7.62,News
+759,Corp.narvar.com,United States,United Kingdom,India,Canada,Poland,68.16,14.43,7.16,6.74,1.53,Technology,2026-10-01,98.02,Corp.narvar.com,FALSE,1.98,Technology
+760,Gap.com,United States,Canada,United Kingdom,India,Mexico,97.44,0.49,0.25,0.14,0.11,E-Commerce,2026-10-01,98.43,Gap.com,FALSE,1.57,E-Commerce
+761,Duo.com,United States,United Kingdom,Turkey,Canada,India,58.48,3.03,2.79,2.79,2.26,Technology,2026-10-01,69.35,Duo.com,FALSE,30.65,Technology
+762,Cloud.microsoft.com,United States,Japan,United Kingdom,Canada,Turkey,34.84,6.59,5.34,4.11,3.94,Technology,2026-10-01,54.82,Cloud.microsoft.com,FALSE,45.18,Technology
+763,Perplexity.ai,United States,India,Russia,Germany,France,23.93,7.73,5.13,5.09,4.06,AI,2026-10-01,45.94,Perplexity.ai,FALSE,54.06,AI
+764,Claude.ai,United States,India,United Kingdom,Indonesia,France,22.89,9.05,4.27,4.16,3.46,AI,2026-10-01,43.83,Claude.ai,FALSE,56.17,AI
+765,Capcut.com,Brazil,Indonesia,United States,India,Vietnam,13.59,10.79,9.39,9.08,3.85,Creativity,2026-10-01,46.7,Capcut.com,FALSE,53.3,Creativity
+766,Dell.com,United States,Brazil,Japan,India,United Kingdom,32.52,7.77,7.24,7.05,4.64,Technology,2026-10-01,59.22,Dell.com,FALSE,40.78,Technology
+767,Redbull.com,United States,Spain,United Kingdom,Germany,France,16.28,7.27,6.94,6.55,5.07,Business,2026-10-01,42.11,Redbull.com,FALSE,57.89,Business
+768,Typeform.com,United States,United Kingdom,France,Brazil,India,32.76,11.6,6.78,5.63,3.52,Technology,2026-10-01,60.29,Typeform.com,FALSE,39.71,Technology
+769,Jimdo.com,Japan,Germany,Switzerland,France,Italy,43.78,23.94,6.51,5.06,3.27,Hosting,2026-10-01,82.56,Jimdo.com,FALSE,17.44,Hosting
+770,Independent.co.uk,United Kingdom,United States,Australia,Canada,Ireland,50.7,24.85,4.16,3.14,1.66,News,2026-10-01,84.51,Independent.co.uk,FALSE,15.49,News
+771,Time.com,United States,United Kingdom,Canada,India,Australia,61.5,5.5,4.27,4.25,2.55,News,2026-10-01,78.07,Time.com,FALSE,21.93,News
+772,Huffpost.com,United States,Canada,Australia,United Kingdom,Ireland,86.04,4.76,1.39,1.08,0.59,News,2026-10-01,93.86,Huffpost.com,FALSE,6.14,News
+773,Newsweek.com,United States,Canada,United Kingdom,Australia,Ireland,83.36,4.3,2.25,1.33,0.59,News,2026-10-01,91.83,Newsweek.com,FALSE,8.17,News
+774,Mashable.com,United States,India,United Kingdom,Canada,Australia,60.72,7.13,5.71,4.76,2.07,Technology,2026-10-01,80.39,Mashable.com,FALSE,19.61,Technology
+775,Thetimes.com,United Kingdom,United States,Spain,Ireland,Australia,54.17,18.51,2.87,2.77,2.77,News,2026-10-01,81.09,Thetimes.com,FALSE,18.91,News
+776,Huawei.com,China,Georgia,Russia,Mexico,Indonesia,39.17,5.11,4.44,3.54,3.34,Technology,2026-10-01,55.6,Huawei.com,FALSE,44.4,Technology
+777,Prezi.com,Mexico,United States,Colombia,Peru,Spain,13.56,13.35,5.75,4.06,3.57,Technology,2026-10-01,40.29,Prezi.com,FALSE,59.71,Technology
+778,Webnode.com,Czech Republic,Slovakia,Brazil,Hungary,United Kingdom,15.63,6.2,6.02,5.13,4.59,Technology,2026-10-01,37.57,Webnode.com,FALSE,62.43,Technology
+779,Store.steampowered.com,United States,Japan,Russia,Brazil,Germany,16.36,15.81,6.42,4.84,4.42,Entertainment,2026-10-01,47.85,Store.steampowered.com,FALSE,52.15,Entertainment
+780,Dotnet.microsoft.com,United States,China,Brazil,Japan,Russia,15.11,7.12,6.08,4.8,4.57,Technology,2026-10-01,37.68,Dotnet.microsoft.com,FALSE,62.32,Technology
+781,Hp.com,United States,India,Japan,United Kingdom,Brazil,26.89,10.84,5.17,4.8,4.53,Technology,2026-10-01,52.23,Hp.com,FALSE,47.77,Technology
+782,Clickbank.com,United States,Brazil,India,United Arab Emirates,France,49.93,10.73,7.72,3.38,2.8,E-Commerce,2026-10-01,74.56,Clickbank.com,FALSE,25.44,E-Commerce
+783,Sedo.com,United States,Germany,India,France,Saudi Arabia,19.9,12.5,6.84,3.68,3.54,Hosting,2026-10-01,46.46,Sedo.com,FALSE,53.54,Hosting
+784,Variety.com,United States,United Kingdom,Canada,India,Germany,53.95,10.04,4.96,3.1,2.48,Entertainment,2026-10-01,74.53,Variety.com,FALSE,25.47,Entertainment
+785,Strikingly.com,India,United States,Japan,China,Pakistan,20.86,10.75,6.37,4.67,4.2,Creativity,2026-10-01,46.85,Strikingly.com,FALSE,53.15,Creativity
+786,Howstuffworks.com,United States,United Kingdom,India,Canada,Australia,51.94,6.47,4.45,4.31,3.97,Education,2026-10-01,71.14,Howstuffworks.com,FALSE,28.86,Education
+787,Viglink.com,United States,United Kingdom,Canada,Poland,Germany,68.24,5.62,2.99,2.44,2.4,Technology,2026-10-01,81.69,Viglink.com,FALSE,18.31,Technology
+788,Allaboutcookies.org,United States,Thailand,United Kingdom,Germany,Egypt,25.77,5.74,4.23,3.4,2.86,Technology,2026-10-01,42,Allaboutcookies.org,FALSE,58,Technology
+789,Wallpapers.com,United States,India,Brazil,Germany,Mexico,16,14.35,6.7,3.81,3.52,Technology,2026-10-01,44.38,Wallpapers.com,FALSE,55.62,Technology
+790,Imgbb.com,United States,India,Indonesia,Germany,Russia,16.01,6.59,5.7,4.02,4.01,Technology,2026-10-01,36.33,Imgbb.com,FALSE,63.67,Technology
+791,Justjared.com,United States,Canada,United Kingdom,Germany,France,62.49,6.12,4.05,3.1,2.6,Entertainment,2026-10-01,78.36,Justjared.com,FALSE,21.64,Entertainment
+792,Nokia.com,India,United States,Finland,Austria,Poland,17.67,15.23,10.02,7.47,7.16,Technology,2026-10-01,57.55,Nokia.com,FALSE,42.45,Technology
+793,Dynadot.com,United States,India,China,Canada,Morocco,20.53,7.32,6.43,3.22,3.08,Hosting,2026-10-01,40.58,Dynadot.com,FALSE,59.42,Hosting
+794,Indiegogo.com,United States,United Kingdom,India,Germany,Pakistan,30.26,9.54,4.45,4.1,3.68,Funding,2026-10-01,52.03,Indiegogo.com,FALSE,47.97,Other (small categories)
+795,Thougtco.com,United States,United Kingdom,India,Canada,Philippines,46.53,5.3,4.71,3.73,3.42,Education,2026-10-01,63.69,Thougtco.com,FALSE,36.31,Education
+796,Bigcommerce.com,United States,United Kingdom,Canada,Australia,Guatemala,61.74,8.54,3.05,2.49,1.97,Business,2026-10-01,77.79,Bigcommerce.com,FALSE,22.21,Business
+797,Collinsdictioanary.com,United States,United Kingdom,India,Canada,Australia,28.37,9.37,6.42,4.88,2.66,Reference,2026-10-01,51.7,Collinsdictioanary.com,FALSE,48.3,Reference
+798,Study.com,United States,India,Philippines,Canada,United Kingdom,54.21,7.08,6.5,2.49,2.44,Education,2026-10-01,72.72,Study.com,FALSE,27.28,Education
+799,My.clevelandclinic.org,United States,India,Canada,United Kingdom,Australia,59.6,8.83,5.89,5.59,3.62,Health,2026-10-01,83.53,My.clevelandclinic.org,FALSE,16.47,Health
+800,Vocabulary.com,United States,India,Bangladesh,United Kingdom,Canada,45.83,9.76,3.55,3.07,2,Education,2026-10-01,64.21,Vocabulary.com,FALSE,35.79,Education
+801,Bab.la,Sweden,Poland,Germany,United States,Brazil,9.37,8.63,5.95,4.75,4.7,Reference,2026-10-01,33.4,Bab.la,FALSE,66.6,Reference
+802,Justanswer.com,United States,Canada,United Kingdom,Australia,South Africa,76.37,4.96,3.48,2.94,1.1,Business,2026-10-01,88.85,Justanswer.com,FALSE,11.15,Business
+804,Glosbe.com,Poland,United States,Russia,Greece,Hungary,9,7.18,5.81,5.4,4.66,Reference,2026-10-01,32.05,Glosbe.com,FALSE,67.95,Reference
+805,Medicalnewstoday.com,United States,India,United Kingdom,Canada,Australia,42.9,12.18,7.62,6.45,4.39,Health,2026-10-01,73.54,Medicalnewstoday.com,FALSE,26.46,Health
+806,Grokipedia.com,United States,India,United Kingdom,Canada,Germany,40.85,6.04,4.81,4.51,3.02,Reference,2026-10-01,59.23,Grokipedia.com,FALSE,40.77,Reference
+807,Lemon8-app.com,Japan,Thailand,Indonesia,United States,Malaysia,46.87,24.88,10.4,8,1.94,Social Network,2026-10-01,92.09,Lemon8-app.com,FALSE,7.91,Social Network
+808,Ubereats.com,United States,Canada,France,United Kingdom,Taiwan,33.02,8.37,7.93,7.29,5.59,E-Commerce,2026-10-01,62.2,Ubereats.com,FALSE,37.8,E-Commerce
+809,Screenrant.com,United States,United Kingdom,Canada,Australia,India,60.73,9.89,5.45,3.96,3.96,Streaming,2026-10-01,83.99,Screenrant.com,FALSE,16.01,Streaming
+810,Alamy.com,United States,United Kingdom,India,Germany,Canada,33.03,9.68,9.66,4.01,2.66,Creativity,2026-10-01,59.04,Alamy.com,FALSE,40.96,Creativity
+811,Kiddle.co,United States,United Kingdom,Canada,Pakistan,Australia,61.42,3.82,2.35,1.86,1.82,Education,2026-10-01,71.27,Kiddle.co,FALSE,28.73,Education
+812,Oxfordlearnersdictionaries.com,Vietnam,Iraq,United States,Russia,India,25.35,8.33,7.13,5.28,5.25,Reference,2026-10-01,51.34,Oxfordlearnersdictionaries.com,FALSE,48.66,Reference
+813,Ldoceonline.com,United States,China,Japan,Vietnam,Ukraine,11.85,7.63,6.31,5.31,5.08,Reference,2026-10-01,36.18,Ldoceonline.com,FALSE,63.82,Reference
+814,Justwatch.com,United States,India,Turkey,United Kingdom,Germany,18.35,11.08,6.73,5.28,4.85,Entertainment,2026-10-01,46.29,Justwatch.com,FALSE,53.71,Entertainment
+815,Wanderlog.com,United States,Singapore,United Kingdom,Australia,Canada,38.68,7.54,5.36,4.82,4.71,Travel,2026-10-01,61.11,Wanderlog.com,FALSE,38.89,Travel
+816,Oed.com,United States,United Kingdom,Canada,Australia,Germany,35.1,13.52,3.92,2.74,2.21,Reference,2026-10-01,57.49,Oed.com,FALSE,42.51,Reference
+817,Restaurantguru.com,France,Germany,United States,Spain,Belgium,18.21,13.97,11.09,8.29,4.8,Business,2026-10-01,56.36,Restaurantguru.com,FALSE,43.64,Business
+818,Ebsco.com,United States,United Kingdom,Canada,Australia,Germany,50.56,4.57,4.13,3.9,2.33,Publishing,2026-10-01,65.49,Ebsco.com,FALSE,34.51,Publishing
+819,Langeek.co,Indonesia,United States,Vietnam,Thailand,Ukraine,14.46,5.22,3.38,3.37,3.21,Education,2026-10-01,29.64,Langeek.co,FALSE,70.36,Education
+820,Allrecipes.com,United States,Canada,United Kingdom,Australia,South Africa,81.94,9.59,2.35,1.37,0.43,Reference,2026-10-01,95.68,Allrecipes.com,FALSE,4.32,Reference
+821,Brainly.com,United States,India,United Kingdom,Canada,Philippines,77.24,1.77,1.49,1.31,1.13,Education,2026-10-01,82.94,Brainly.com,FALSE,17.06,Education
+822,Wikiwand.com,United States,Japan,Germany,United Kingdom,France,26.46,12.17,4.7,4.32,3.61,Reference,2026-10-01,51.26,Wikiwand.com,FALSE,48.74,Reference
+823,Answers.com,United States,United Kingdom,India,Canada,Indonesia,48.45,5.78,4.29,2.66,1.68,Education,2026-10-01,62.86,Answers.com,FALSE,37.14,Education
+824,Sofascore.com,Brazil,United States,Turkey,Nigeria,Italy,9.02,8.03,7.96,4.8,3.99,Sports,2026-10-01,33.8,Sofascore.com,FALSE,66.2,Sports
+825,Wisdomlib.org,United States,India,United Kingdom,Canada,Australia,23.76,20.72,3.48,2.62,2.46,Reference,2026-10-01,53.04,Wisdomlib.org,FALSE,46.96,Reference
+826,Hinative.com,Japan,United States,Taiwan,South Korea,Vietnam,20.92,14.37,5.13,4.61,4.45,Education,2026-10-01,49.48,Hinative.com,FALSE,50.52,Education
+827,Vecteezy.com,United States,India,Brazil,Indonesia,Mexico,17.19,12.24,6.06,4.22,3.95,Creativity,2026-10-01,43.66,Vecteezy.com,FALSE,56.34,Creativity
+828,Etymonline.com,United States,United Kingdom,Canada,Australia,China,47.34,4.88,3.53,2.99,1.91,Reference,2026-10-01,60.65,Etymonline.com,FALSE,39.35,Reference
+829,Studocu.com,Philippines,United States,Peru,Mexico,India,11.68,10.51,8.13,7.75,6.52,Education,2026-10-01,44.59,Studocu.com,FALSE,55.41,Education
+830,Sportskeeda.com,United States,India,United Kingdom,Canada,Philippines,32.13,21.38,5.92,3.73,2.75,Sports,2026-10-01,65.91,Sportskeeda.com,FALSE,34.09,Sports
+831,Tvtropes.org,United States,United Kingdom,Philippines,Canada,Australia,56.99,6.91,4.93,4.15,2.08,Entertainment,2026-10-01,75.06,Tvtropes.org,FALSE,24.94,Entertainment
+832,Cookpad.com,Japan,Indonesia,Argentina,Spain,Brazil,50.06,15.9,8.09,4.07,2.09,Reference,2026-10-01,80.21,Cookpad.com,FALSE,19.79,Reference
+833,Maptons.com,Thailand,Indonesia,United States,Brazil,Mexico,5.51,5.17,4.97,4.67,4.24,Reference,2026-10-01,24.56,Maptons.com,FALSE,75.44,Reference
+834,Famousbirthdays.com,United States,United Kingdom,Canada,India,Australia,46.05,8.89,4.99,3.53,2.52,Entertainment,2026-10-01,65.98,Famousbirthdays.com,FALSE,34.02,Entertainment
+835,Pons.com,Germany,Poland,Switzerland,Austria,Italy,43.08,7.6,6.63,4.36,3.57,Reference,2026-10-01,65.24,Pons.com,FALSE,34.76,Reference
+836,Mubi.com,United States,United Kingdom,Mexico,Italy,Brazil,14.32,7.87,7.36,7.06,6.22,Entertainment,2026-10-01,42.83,Mubi.com,FALSE,57.17,Entertainment
+837,Gamerant.com,United States,United Kingdom,Canada,Philippines,India,48.41,6.14,4.78,4.75,3.01,Entertainment,2026-10-01,67.09,Gamerant.com,FALSE,32.91,Entertainment
+838,Letras.com,Mexico,Colombia,Argentina,Peru,United States,24.06,11.64,10.87,7.94,7.16,Entertainment,2026-10-01,61.67,Letras.com,FALSE,38.33,Entertainment
+839,Powerthesaurus.org,United States,United Kingdom,Canada,Australia,Philippines,53.51,5.31,4.37,3.99,3.58,Reference,2026-10-01,70.76,Powerthesaurus.org,FALSE,29.24,Reference
+840,Libretexts.org,United States,Philippines,Canada,India,Mexico,49.07,7.31,5,3.88,2.56,Education,2026-10-01,67.82,Libretexts.org,FALSE,32.18,Education
+841,Pbs.org,United States,Indonesia,India,United Kingdom,Canada,27,6.07,4.98,4.97,3.65,Reference,2026-10-01,46.67,Pbs.org,FALSE,53.33,Reference
+842,Definitions.net,United States,India,Greece,Germany,Spain,17.32,6.36,5.19,5.09,4.78,Reference,2026-10-01,38.74,Definitions.net,FALSE,61.26,Reference
+843,Wikidata.org,United States,India,United Kingdom,Canada,Australia,33.29,9.53,5.53,4.64,2.97,Publishing,2026-10-01,55.96,Wikidata.org,FALSE,44.04,Publishing
+844,Vocal.media,United States,United Kingdom,Canada,India,Australia,57.45,9.26,6.02,5.47,4.14,Entertainment,2026-10-01,82.34,Vocal.media,FALSE,17.66,Entertainment
+845,Collider.com,United States,Canada,United Kingdom,India,Australia,56.39,6.46,6.36,4.49,3.62,Entertainment,2026-10-01,77.32,Collider.com,FALSE,22.68,Entertainment
+846,365scores.com,Egypt,Mexico,Saudi Arabia,Brazil,Colombia,11.4,10.67,10.48,9.41,7.77,Sports,2026-10-01,49.73,365scores.com,FALSE,50.27,Sports
+847,Cosmopolitan.com,United States,United Kingdom,Italy,Taiwan,Canada,37.36,12.84,8.15,5.98,4.8,News,2026-10-01,69.13,Cosmopolitan.com,FALSE,30.87,News
+848,Pcmag.com,United States,United Kingdom,Australia,Canada,India,50.07,12.02,6.89,5.42,2.76,Technology,2026-10-01,77.16,Pcmag.com,FALSE,22.84,Technology
+849,Getyourguide.com,United States,Italy,Spain,Germany,United Kingdom,13.9,10.41,8.61,7.44,6.8,Travel,2026-10-01,47.16,Getyourguide.com,FALSE,52.84,Travel
+850,Wise.com,United States,United Kingdom,Brazil,Japan,Germany,16.07,7.12,6.03,4.99,4.6,Finance,2026-10-01,38.81,Wise.com,FALSE,61.19,Finance
+851,Worldwebonline.com,India,United States,Indonesia,South Africa,Vietnam,7.01,6.86,5.3,3.82,3.68,Reference,2026-10-01,26.67,Worldwebonline.com,FALSE,73.33,Reference
+852,Opentable.com,United States,Canada,United Kingdom,Australia,India,89.24,3.71,2.18,1.12,0.66,Business,2026-10-01,96.91,Opentable.com,FALSE,3.09,Business
+853,Onelook.com,United States,United Kingdom,Canada,Australia,India,53.23,7.18,5.1,3.33,3.16,Reference,2026-10-01,72,Onelook.com,FALSE,28,Reference
+854,Aiscore.com,Turkey,Thailand,Indonesia,Philippines,United Kingdom,21.83,9.62,8.66,5.92,4.36,Sports,2026-10-01,50.39,Aiscore.com,FALSE,49.61,Sports
+855,Rome2rio.com,United States,India,France,United Kingdom,Spain,17.36,7.22,7.16,7.1,6.87,Travel,2026-10-01,45.71,Rome2rio.com,FALSE,54.29,Travel
+856,En-academic.com,United States,Canada,Russia,India,Indonesia,13.66,6.97,6.82,6.58,5.7,Sports,2026-10-01,39.73,En-academic.com,FALSE,60.27,Sports
+857,Seriouseats.com,United States,Canada,United Kingdom,Australia,Germany,69.78,10.16,4.87,3.5,0.8,Reference,2026-10-01,89.11,Seriouseats.com,FALSE,10.89,Reference
+858,Vaia.com,United States,Taiwan,United Kingdom,Germany,Spain,60.64,6.17,4.29,2.3,1.96,Education,2026-10-01,75.36,Vaia.com,FALSE,24.64,Education
+859,Lingvanex.com,United States,Russia,Indonesia,India,China,9.47,6.59,6.02,4.95,3.2,Technology,2026-10-01,30.23,Lingvanex.com,FALSE,69.77,Technology
+860,Moovitapp.com,Brazil,Italy,Turkey,Spain,Colombia,19.71,6.51,6.01,5.31,4.52,Travel,2026-10-01,42.06,Moovitapp.com,FALSE,57.94,Travel
+861,Goodhousekeeping.com,United States,United Kingdom,Canada,Australia,India,74.69,10.85,5.41,1.26,1.07,Publishing,2026-10-01,93.28,Goodhousekeeping.com,FALSE,6.72,Publishing
+862,Msdmanuals.com,Italy,Brazil,France,Japan,Germany,14.01,10.73,9.98,7.51,6.21,Health,2026-10-01,48.44,Msdmanuals.com,FALSE,51.56,Health
+863,Wikivoyage.org,United States,Russia,Germany,India,Italy,14.08,7.58,7.43,3.57,3.41,Travel,2026-10-01,36.07,Wikivoyage.org,FALSE,63.93,Travel
+864,Musixmatch.com,United States,Mexico,Indonesia,Italy,India,16.98,8.3,7.83,6.17,5.55,Entertainment,2026-10-01,44.83,Musixmatch.com,FALSE,55.17,Entertainment
+865,Omnicalculator.com,United States,India,United Kingdom,Canada,Brazil,35.91,6.44,6.3,4.5,3.89,Reference,2026-10-01,57.04,Omnicalculator.com,FALSE,42.96,Reference
+866,Alchetron.com,United States,United Kingdom,Germany,Canada,India,37.02,5.48,4.38,3.78,2.85,Reference,2026-10-01,53.51,Alchetron.com,FALSE,46.49,Reference
+867,Elle.com,United States,Japan,Taiwan,Italy,Spain,27.83,17.3,11.69,9.5,6.79,Entertainment,2026-10-01,73.11,Elle.com,FALSE,26.89,Entertainment
+868,Spanishdict.com,United States,United Kingdom,Spain,Australia,Philippines,69.83,4.54,2.49,1.61,1.51,Entertainment,2026-10-01,79.98,Spanishdict.com,FALSE,20.02,Entertainment
+869,Health.com,United States,India,United Kingdom,Canada,South Africa,69.74,6.03,3.48,3.46,2.53,Health,2026-10-01,85.24,Health.com,FALSE,14.76,Health
+870,Linguee.com,United States,Germany,Canada,United Kingdom,Mexico,16.4,8.59,6.59,4.68,3.27,Reference,2026-10-01,39.53,Linguee.com,FALSE,60.47,Reference
+871,Birdeye.com,United States,Canada,Australia,Philippines,India,84.5,4.18,3.19,1.77,0.99,Technology,2026-10-01,94.63,Birdeye.com,FALSE,5.37,Technology
+872,Azlyrics.com,United States,Indonesia,Philippines,United Kingdom,India,34.49,10.55,8.26,5.29,4.99,Entertainment,2026-10-01,63.58,Azlyrics.com,FALSE,36.42,Entertainment
+873,Sportingnews.com,Japan,United States,Brazil,Canada,Thailand,34.88,33.75,6.2,4.21,2.7,Sports,2026-10-01,81.74,Sportingnews.com,FALSE,18.26,Sports
+874,Accio.com,South Korea,United States,China,Germany,India,34.92,10.25,5.23,3.12,2.77,Creativity,2026-10-01,56.29,Accio.com,FALSE,43.71,Creativity
+875,Worldatlas.com,United States,Australia,Canada,India,United Kingdom,75.01,3.99,3.94,2.94,1.7,Reference,2026-10-01,87.58,Worldatlas.com,FALSE,12.42,Reference
+876,Mindtrip.ai,United States,India,Thailand,United Kingdom,Brazil,30.65,7.52,5.96,5.21,4.69,AI,2026-10-01,54.03,Mindtrip.ai,FALSE,45.97,AI
+877,Express.co.uk,United Kingdom,United States,Ireland,Canada,New Zealand,70.64,9.9,2.53,2.06,1.77,News,2026-10-01,86.9,Express.co.uk,FALSE,13.1,News
+878,Alltrails.com,United States,Canada,United Kingdom,Australia,France,56.64,8.05,6.68,4.2,3.71,Travel,2026-10-01,79.28,Alltrails.com,FALSE,20.72,Travel
+879,Wordsmyth.net,United States,United Kingdom,Australia,Canada,India,30.19,4.81,4.32,3.9,3.72,Reference,2026-10-01,46.94,Wordsmyth.net,FALSE,53.06,Reference
+880,Viator.com,United States,United Kingdom,Canada,Australia,Italy,56.04,6.83,5.57,4.03,2.38,Travel,2026-10-01,74.85,Viator.com,FALSE,25.15,Travel
+881,Almaany.com,Saudi Arabia,Egypt,Indonesia,Jordan,Algeria,19.69,15.48,10.01,7.02,5.55,Reference,2026-10-01,57.75,Almaany.com,FALSE,42.25,Reference
+882,Mapy.com,Czech Republic,Poland,Slovakia,Germany,Italy,70.05,6.41,4.91,3.17,2.11,Reference,2026-10-01,86.65,Mapy.com,FALSE,13.35,Reference
+883,Atly.com,United States,United Kingdom,Australia,New Zealand,Canada,70.12,3.26,2.84,2.62,1.9,Travel,2026-10-01,80.74,Atly.com,FALSE,19.26,Travel
+884,Tomsguide.com,United States,United Kingdom,Canada,Australia,India,75.17,5.66,4.75,2.04,0.96,Technology,2026-10-01,88.58,Tomsguide.com,FALSE,11.42,Technology
+885,Infoplease.com,United States,United Kingdom,India,Canada,Philippines,29.24,5.74,5.67,3.37,2.48,Reference,2026-10-01,46.5,Infoplease.com,FALSE,53.5,Reference
+886,Mapcarta.com,United States,France,Germany,Spain,United Kingdom,13.97,7.83,7.66,5.03,4.13,Reference,2026-10-01,38.62,Mapcarta.com,FALSE,61.38,Reference
+887,Linguix.com,United States,India,Canada,Australia,Indonesia,7.67,4.96,4.1,3.46,3.38,Technology,2026-10-01,23.57,Linguix.com,FALSE,76.43,Technology
+888,Travelocity.com,United States,Canada,Puerto Rico,United Kingdom,India,89.9,0.71,0.48,0.44,0.39,Travel,2026-10-01,91.92,Travelocity.com,FALSE,8.08,Travel
+889,A-Z-Animals.com,United States,Canada,Australia,India,United Kingdom,65.26,3.86,3.65,3.47,3.27,Education,2026-10-01,79.51,A-Z-Animals.com,FALSE,20.49,Education
+890,Flashscore.com,Indonesia,United States,Tunisia,Nigeria,United Kingdom,10.06,8.43,7.71,6.43,4.28,Sports,2026-10-01,36.91,Flashscore.com,FALSE,63.09,Sports
+891,Theconversation.com,United States,Australia,United Kingdom,Canada,France,31.09,20.13,11.13,6.32,4.59,News,2026-10-01,73.26,Theconversation.com,FALSE,26.74,News
+892,Vogue.com,United States,United Kingdom,Canada,Australia,India,60.59,7.13,5.59,4.08,1.36,Entertainment,2026-10-01,78.75,Vogue.com,FALSE,21.25,Entertainment
+893,Ew.com,United States,Canada,United Kingdom,Australia,India,78.5,5.62,3.56,1.42,1.05,Entertainment,2026-10-01,90.15,Ew.com,FALSE,9.85,Entertainment
+894,Klook.com,Taiwan,Japan,South Korea,Hong Kong,Singapore,21.75,12.48,9.49,8.91,8.11,Travel,2026-10-01,60.74,Klook.com,FALSE,39.26,Travel
+895,Droracle.ai,United States,Canada,Pakistan,United Kingdom,India,55.48,6.69,4.54,4.28,2.84,AI,2026-10-01,73.83,Droracle.ai,FALSE,26.17,AI
+896,Quillbot.com,United States,Philippines,India,Canada,Brazil,21.79,13.72,9.68,3.85,3.71,Education,2026-10-01,52.75,Quillbot.com,FALSE,47.25,Education
+897,Zoominfo.com,United States,India,Canada,Australia,United Kingdom,59.41,9.22,7.7,2.92,1.9,Business,2026-10-01,81.15,Zoominfo.com,FALSE,18.85,Business
+898,Worldometers.info,United States,India,United Kingdom,Canada,Australia,20.1,11.07,6.86,3.69,3.66,Reference,2026-10-01,45.38,Worldometers.info,FALSE,54.62,Reference
+899,Caranddriver.com,United States,Spain,Canada,United Kingdom,Venezuela,65.93,11.54,7.19,0.93,0.8,News,2026-10-01,86.39,Caranddriver.com,FALSE,13.61,News
+900,Wikimapia.org,Russia,Ukraine,India,United States,Brazil,22.29,7.91,5.89,4.93,3.84,Reference,2026-10-01,44.86,Wikimapia.org,FALSE,55.14,Reference
+901,Fotmob.com,United States,United Kingdom,Indonesia,India,Norway,18.16,12.01,5.76,5.37,3.8,Sports,2026-10-01,45.1,Fotmob.com,FALSE,54.9,Sports
+902,Lawinsider.com,United States,India,Philippines,Singapore,South Africa,22.6,4.85,3.3,2.55,2.36,Reference,2026-10-01,35.66,Lawinsider.com,FALSE,64.34,Reference
+903,Tenor.com,United States,India,United Kingdom,Mexico,Brazil,32.36,11.24,3.75,3.67,3,Entertainment,2026-10-01,54.02,Tenor.com,FALSE,45.98,Entertainment
+904,Cuemath.com,United States,India,New Zealand,Philippines,United Kingdom,35.92,29.42,3.04,2.82,2.47,Education,2026-10-01,73.67,Cuemath.com,FALSE,26.33,Education
+905,Gymglish.com,Tunisia,France,Germany,Italy,Singapore,11.83,9.41,4.44,3.94,3.15,Education,2026-10-01,32.77,Gymglish.com,FALSE,67.23,Education
+906,Transfermarkt.com,Indonesia,Turkey,Romania,Netherlands,Greece,7.25,5.31,4.02,3.71,3.53,Sports,2026-10-01,23.82,Transfermarkt.com,FALSE,76.18,Sports
+907,Livhospital.com,Turkey,United States,France,United Kingdom,Canada,32.79,22.64,7.69,7.51,4.49,Health,2026-10-01,75.12,Livhospital.com,FALSE,24.88,Health
+908,Gotquestions.org,United States,Philippines,South Africa,Canada,United Kingdom,58.08,3.18,2.99,2.94,2.68,Reference,2026-10-01,69.87,Gotquestions.org,FALSE,30.13,Reference
+909,Arcgis.com,United States,Canada,United Kingdom,Colombia,Australia,59.62,5.88,3.68,2.41,2.13,Technology,2026-10-01,73.72,Arcgis.com,FALSE,26.28,Technology
+910,Movieweb.com,United States,Canada,United Kingdom,Australia,India,69.09,6.03,5.6,2.89,1.59,Entertainment,2026-10-01,85.2,Movieweb.com,FALSE,14.8,Entertainment
+911,Inchcalculator.com,United States,United Kingdom,India,Canada,Australia,49.18,8.28,6.33,5.29,2.6,Reference,2026-10-01,71.68,Inchcalculator.com,FALSE,28.32,Reference
+912,Psychologytoday.com,United States,Canada,United Kingdom,Australia,India,67.69,7.08,6.43,3.56,1.75,Health,2026-10-01,86.51,Psychologytoday.com,FALSE,13.49,Health
+913,Si.edu,United States,Canada,United Kingdom,India,Australia,70.02,2.88,2.23,1.91,1.28,Education,2026-10-01,78.32,Si.edu,FALSE,21.68,Education
+914,Traveloka.com,Indonesia,Vietnam,Thailand,Malaysia,Japan,64.7,12.31,6.64,3.62,2.34,Travel,2026-10-01,89.61,Traveloka.com,FALSE,10.39,Travel
+915,Houzz.com,United States,Canada,India,Australia,United Kingdom,78.47,6.87,1.54,1.49,1.32,Creativity,2026-10-01,89.69,Houzz.com,FALSE,10.31,Creativity
+916,Masterclass.com,United States,Canada,United Kingdom,India,Australia,46.01,7.23,7.19,3.55,2.79,Entertainment,2026-10-01,66.77,Masterclass.com,FALSE,33.23,Entertainment
+917,Menshealth.com,United States,United Kingdom,Canada,India,Italy,53.13,7.72,4.97,3.98,3.47,Health,2026-10-01,73.27,Menshealth.com,FALSE,26.73,Health
+918,Lyricstranslate.com,Turkey,United States,Germany,Japan,Italy,17.5,16.51,6.08,4.94,4.06,Entertainment,2026-10-01,49.09,Lyricstranslate.com,FALSE,50.91,Entertainment
+919,Besoccer.com,Spain,Ethiopia,Colombia,Mexico,Nigeria,29.23,17.61,10.91,3.15,2.85,Sports,2026-10-01,63.75,Besoccer.com,FALSE,36.25,Sports
+920,Lumenlearning.com,United States,Philippines,India,Canada,Australia,58.81,4.65,3.75,2.42,2.17,Education,2026-10-01,71.8,Lumenlearning.com,FALSE,28.2,Education
+921,Apollohospitals.com,India,China,Russia,United States,Greece,38.28,11.41,3.67,2.71,2.6,Health,2026-10-01,58.67,Apollohospitals.com,FALSE,41.33,Health
+922,Dhgate.com,United States,United Kingdom,France,Canada,Spain,46.44,10.91,4.99,4.73,3.55,E-Commerce,2026-10-01,70.62,Dhgate.com,FALSE,29.38,E-Commerce
+923,Fresha.com,United Kingdom,Australia,United States,Canada,Italy,20.18,16.63,15.29,9.15,2.94,Business,2026-10-01,64.19,Fresha.com,FALSE,35.81,Business
+924,Kidshealth.org,United States,India,Mexico,Canada,United Kingdom,35.07,6.36,6.06,3.94,3.46,Health,2026-10-01,54.89,Kidshealth.org,FALSE,45.11,Health
+925,Mlb.com,United States,Canada,Dominican Republic,Japan,Taiwan,76.2,6.16,2.82,2.81,2.72,Sports,2026-10-01,90.71,Mlb.com,FALSE,9.29,Sports
+926,Babycenter.com,United States,Brazil,United Kingdom,India,Canada,48.85,16.2,6.14,3.96,3.28,Health,2026-10-01,78.43,Babycenter.com,FALSE,21.57,Health
+927,Wordnik.com,United States,United Kingdom,Pakistan,India,Canada,22.06,6.89,5.79,5.49,4.68,Reference,2026-10-01,44.91,Wordnik.com,FALSE,55.09,Reference
+928,Metacritic.com,United States,United Kingdom,Canada,Germany,Brazil,32.84,5.92,5.68,4.54,3.09,Entertainment,2026-10-01,52.07,Metacritic.com,FALSE,47.93,Entertainment
+929,Aptoide.com,India,Indonesia,Brazil,Mexico,United States,17.49,5.98,5.55,4.1,3.56,Technology,2026-10-01,36.68,Aptoide.com,FALSE,63.32,Technology
+930,Recipetineats.com,Australia,United States,United Kingdom,Canada,Germany,41.23,27.09,8.62,7.35,4.91,Reference,2026-10-01,89.2,Recipetineats.com,FALSE,10.8,Reference
+931,Unitconverters.net,United States,China,United Kingdom,India,Canada,22.4,12.79,5.7,5.63,4.92,Education,2026-10-01,51.44,Unitconverters.net,FALSE,48.56,Education
+932,Wowenshealthmag.com,United States,United Kingdom,Canada,Japan,Taiwan,54.99,9.9,5.32,5.31,5.06,Health,2026-10-01,80.58,Wowenshealthmag.com,FALSE,19.42,Health
+933,Tribuna.com,Ukraine,Germany,Italy,Poland,France,64.7,4.92,3.39,3.05,2.46,Sports,2026-10-01,78.52,Tribuna.com,FALSE,21.48,Sports
+934,Vectorstock.com,United States,India,Indonesia,Philippines,Russia,22.6,12.31,4.65,4.03,3.36,Creativity,2026-10-01,46.95,Vectorstock.com,FALSE,53.05,Creativity
+935,Rocketreach.co,United States,India,United Kingdom,Canada,Australia,34.11,14.88,5.82,3.85,2.9,Business,2026-10-01,61.56,Rocketreach.co,FALSE,38.44,Business
+936,Smule.com,India,Bangladesh,United States,Indonesia,Malaysia,46.36,7.89,7.32,5.29,2.73,Entertainment,2026-10-01,69.59,Smule.com,FALSE,30.41,Entertainment
+937,Cancer.gov,United States,Mexico,India,United Kingdom,Spain,47.57,5.81,5.06,2.88,2.5,Health,2026-10-01,63.82,Cancer.gov,FALSE,36.18,Health
+938,Studysmarter.co.uk,United Kingdom,United States,India,Indonesia,Philippines,77.04,3,1.6,1.21,1.15,Education,2026-10-01,84,Studysmarter.co.uk,FALSE,16,Education
+939,Cntraveler.com,United States,Canada,United Kingdom,Australia,India,68.76,5.78,3.66,1.33,1.12,Travel,2026-10-01,80.65,Cntraveler.com,FALSE,19.35,Travel
+940,Worldpopulationreview.com,United States,India,Canada,United Kingdom,Australia,45.66,5.81,5.79,4.61,3.82,Education,2026-10-01,65.69,Worldpopulationreview.com,FALSE,34.31,Education
+941,Digitaltrends.com,United States,United Kingdom,Canada,Mexico,Spain,43.83,4.64,2.58,2.51,2.48,Technology,2026-10-01,56.04,Digitaltrends.com,FALSE,43.96,Technology
+942,Engoo.com,Philippines,United States,Japan,Brazil,South Korea,34.2,10.06,6.41,3.18,2.92,Education,2026-10-01,56.77,Engoo.com,FALSE,43.23,Education
+943,Meteoblue.com,France,Spain,Germany,Italy,Switzerland,14.39,13.05,11.54,9.32,5.87,Weather,2026-10-01,54.17,Meteoblue.com,FALSE,45.83,Other (small categories)
+944,Pressbooks.pub,United States,Canada,Philippines,India,Australia,53.58,11.32,3.67,3,2.64,Education,2026-10-01,74.21,Pressbooks.pub,FALSE,25.79,Education
+945,Ludwig.guru,United States,India,Russia,United Kingdom,Indonesia,18.7,4.67,4.23,3.14,3.13,Education,2026-10-01,33.87,Ludwig.guru,FALSE,66.13,Education
+946,Dexerto.com,United States,United Kingdom,Canada,Australia,Germany,43.06,10.57,5.94,2.45,2.45,Entertainment,2026-10-01,64.47,Dexerto.com,FALSE,35.53,Entertainment
+947,Komoot.com,Germany,Italy,France,Switzerland,Netherlands,37.14,10.35,8.09,6.15,5.34,Travel,2026-10-01,67.07,Komoot.com,FALSE,32.93,Travel
+948,Miraheze.org,United States,Philippines,United Kingdom,Indonesia,Canada,32.01,10.17,4.39,4.26,3.04,Hosting,2026-10-01,53.87,Miraheze.org,FALSE,46.13,Hosting
+949,Teacherspayteachers.com,United States,Canada,Australia,Morocco,Philippines,80.4,5.43,2.85,0.92,0.76,Education,2026-10-01,90.36,Teacherspayteachers.com,FALSE,9.64,Education
+950,Wikwik.org,France,Italy,United States,Portugal,Netherlands,28.43,22.89,8.27,6.64,4.32,Reference,2026-10-01,70.55,Wikwik.org,FALSE,29.45,Reference
+951,Pearson.com,United States,Canada,United Kingdom,Peru,Mexico,72.06,4.9,4.78,1.84,1.22,Education,2026-10-01,84.8,Pearson.com,FALSE,15.2,Education
+952,Wunderground.com,United States,Canada,Germany,South Africa,United Kingdom,89.93,1.72,0.65,0.64,0.63,Weather,2026-10-01,93.57,Wunderground.com,FALSE,6.43,Other (small categories)
+953,Esquire.com,United States,Spain,Italy,Japan,United Kingdom,34.65,13.88,9.68,9.68,6.77,News,2026-10-01,74.66,Esquire.com,FALSE,25.34,News
+954,Snappywords.com,United States,United Kingdom,Canada,India,Indonesia,37.66,8.87,6.63,6.18,4.56,Reference,2026-10-01,63.9,Snappywords.com,FALSE,36.1,Reference
+955,123rf.com,United States,Japan,Mexico,India,France,9.67,6.58,6.39,5.65,5.6,Creativity,2026-10-01,33.89,123rf.com,FALSE,66.11,Creativity
+956,Lyst.com,United States,Italy,Germany,Spain,France,35.51,17.48,10.12,6.38,5.34,E-Commerce,2026-10-01,74.83,Lyst.com,FALSE,25.17,E-Commerce
+957,Marketscreener.com,Germany,Italy,United States,Spain,India,21.75,15.89,13.62,10.43,4.19,Finance,2026-10-01,65.88,Marketscreener.com,FALSE,34.12,Finance
+958,Showmeword.com,Iraq,United States,India,United Kingdom,Romania,22.49,16.2,14.62,7.54,5.8,Education,2026-10-01,66.65,Showmeword.com,FALSE,33.35,Education
+959,Jdpower.com,United States,Canada,United Kingdom,Mexico,India,82.73,4.34,0.93,0.84,0.64,Business,2026-10-01,89.48,Jdpower.com,FALSE,10.52,Business
+960,Game8.co,United States,United Kingdom,Germany,Canada,Indonesia,40.12,5.24,5.02,4.11,3.67,Entertainment,2026-10-01,58.16,Game8.co,FALSE,41.84,Entertainment
+961,Rateyourmusic.com,United States,United Kingdom,Germany,Canada,Australia,35.25,7.44,4.31,4.3,3.42,Entertainment,2026-10-01,54.72,Rateyourmusic.com,FALSE,45.28,Entertainment
+962,Wikiquote.org,United States,Italy,Russia,Poland,Uzbekistan,17.52,16.55,10.21,6.54,4.38,Reference,2026-10-01,55.2,Wikiquote.org,FALSE,44.8,Reference
+963,Educalingo.com,Italy,India,United States,Germany,Brazil,6.81,6.7,5.08,4.29,3.85,Reference,2026-10-01,26.73,Educalingo.com,FALSE,73.27,Reference
+964,Rapidtables.com,United States,India,United Kingdom,Philippines,Canada,34.38,8.46,6.03,5.97,5.63,Reference,2026-10-01,60.47,Rapidtables.com,FALSE,39.53,Reference
+965,Youglish.com,Egypt,United States,Brazil,Vietnam,Saudi Arabia,10.2,8.48,6.35,5.71,4.4,Reference,2026-10-01,35.14,Youglish.com,FALSE,64.86,Reference
+966,Michelin.com,United States,Brazil,France,United Kingdom,Italy,26.02,9.79,7.87,6.81,4.96,Business,2026-11-01,55.45,Michelin.com,FALSE,44.55,Business
+967,Lonelyplanet.com,United States,United Kingdom,Vietnam,Australia,Canada,23.43,12.41,7.13,5.47,4.18,Travel,2026-11-01,52.62,Lonelyplanet.com,FALSE,47.38,Travel
+968,Rd.com,United States,United Kingdom,Canada,India,Australia,73.06,3.98,3.67,2.94,1.7,Publishing,2026-11-01,85.35,Rd.com,FALSE,14.65,Publishing
+969,Dict.cc,Germany,Austria,Switzerland,United States,India,61.26,11.46,6.37,4.98,2.21,Reference,2026-11-01,86.28,Dict.cc,FALSE,13.72,Reference
+970,Techtarget.com,United States,India,United Kingdom,Iraq,Canada,28.55,5.84,4.13,2.91,2.86,Technology,2026-11-01,44.29,Techtarget.com,FALSE,55.71,Technology
+971,Wanderboat.ai,United States,Spain,France,Brazil,Netherlands,85.67,6.16,3.2,1.89,1.28,Travel,2026-11-01,98.2,Wanderboat.ai,FALSE,1.8,Travel
+972,Flightaware.com,United States,India,Canada,United Kingdom,Australia,46.24,8.9,4.55,3.34,2.97,Travel,2026-11-01,66,Flightaware.com,FALSE,34,Travel
+973,Convertunits.com,United States,Canada,India,United Kingdom,Australia,29.83,8.29,4.83,4.42,4.14,Reference,2026-11-01,51.51,Convertunits.com,FALSE,48.49,Reference
+974,Twinkl.com,United States,Thailand,Indonesia,United Kingdom,Kazakhstan,45.48,3.32,2.71,2.66,2.41,Education,2026-11-01,56.58,Twinkl.com,FALSE,43.42,Education
+975,Travelmath.com,United States,Canada,United Kingdom,India,Singapore,81.97,2.68,1.7,1.05,1.02,Travel,2026-11-01,88.42,Travelmath.com,FALSE,11.58,Travel
+976,Ubiehealth.com,United States,United Kingdom,India,Canada,Australia,48.33,10.74,6.07,4.04,3.8,Health,2026-11-01,72.98,Ubiehealth.com,FALSE,27.02,Health
+977,Hellomagazine.com,United States,United Kingdom,Canada,Australia,Ireland,47.03,25.72,9.51,2.43,2.02,News,2026-11-01,86.71,Hellomagazine.com,FALSE,13.29,News
+978,Scmp.com,United States,Hong Kong,Singapore,Malaysia,India,28.59,13.76,11.41,6.25,4.88,News,2026-11-01,64.89,Scmp.com,FALSE,35.11,News
+979,Statmuse.com,United States,Canada,United Kingdom,Philippines,Australia,62.87,9.28,5.1,2.13,1.72,Sports,2026-11-01,81.1,Statmuse.com,FALSE,18.9,Sports
+980,Calculatorsoup.com,United States,United Kingdom,India,Canada,Australia,51.5,7.89,7.08,5.3,4.7,Reference,2026-11-01,76.47,Calculatorsoup.com,FALSE,23.53,Reference
+981,Crosswordsolver.com,United States,United Kingdom,Australia,Canada,Indonesia,69.61,13.26,3.84,3.39,2.1,Reference,2026-11-01,92.2,Crosswordsolver.com,FALSE,7.8,Reference
+982,Wego.com,Saudi Arabia,Egypt,United Arab Emirates,Oman,United States,26.8,12.7,9.18,8.51,5.71,Travel,2026-11-01,62.9,Wego.com,FALSE,37.1,Travel
+983,Gosupps.com,United States,United Kingdom,India,Saudi Arabia,Canada,42.19,5.07,4.55,3.32,2.94,E-Commerce,2026-11-01,58.07,Gosupps.com,FALSE,41.93,E-Commerce
+984,News-medical.net,United States,India,United Kingdom,Australia,Canada,49.82,14.77,7.05,3.83,3.72,Health,2026-11-01,79.19,News-medical.net,FALSE,20.81,Health
+985,Beebom.com,United States,Philippines,India,Thailand,Indonesia,18.78,17.77,9.56,4.97,3.78,Technology,2026-11-01,54.86,Beebom.com,FALSE,45.14,Technology
+986,Morningstar.com,United States,Italy,Canada,Spain,United Kingdom,54.73,10.25,5.3,5.06,3.23,Finance,2026-11-01,78.57,Morningstar.com,FALSE,21.43,Finance
+987,Verywellfit.com,United States,Canada,United Kingdom,Australia,Pakistan,66.62,6.27,3.56,2.59,1.9,Health,2026-11-01,80.94,Verywellfit.com,FALSE,19.06,Health
+988,Pngwing.com,India,Mexico,Brazil,Indonesia,Russia,12.02,6.18,6.04,5.9,5.61,Creativity,2026-11-01,35.75,Pngwing.com,FALSE,64.25,Creativity
+989,Soccerway.com,Nigeria,South Africa,United States,Georgia,Netherlands,34.93,10.24,6.26,4.92,4.8,Sports,2026-11-01,61.15,Soccerway.com,FALSE,38.85,Sports
+990,Bilibili.tv,Thailand,Indonesia,Philippines,Vietnam,Bangladesh,24.87,20.38,8.08,6.42,5.55,Entertainment,2026-11-01,65.3,Bilibili.tv,FALSE,34.7,Entertainment
+991,Coursehero.com,United States,Philippines,Canada,India,Indonesia,47.7,9.32,8.13,3.52,2.39,Education,2026-11-01,71.06,Coursehero.com,FALSE,28.94,Education
+992,Harpersbazaar.com,United States,Japan,Taiwan,United Kingdom,Canada,42.38,18.68,6.51,5.31,3.85,Entertainment,2026-11-01,76.73,Harpersbazaar.com,FALSE,23.27,Entertainment
+993,Iherb.com,United States,Saudi Arabia,Japan,South Korea,Hong Kong,17.3,13.92,11.14,5.49,4.68,E-Commerce,2026-11-01,52.53,Iherb.com,FALSE,47.47,E-Commerce
+994,24timezones.com,United States,India,Canada,Australia,Philippines,15.87,4.6,4.08,4.02,4,Reference,2026-11-01,32.57,24timezones.com,FALSE,67.43,Reference
+995,Radiopaedia.org,India,United States,Australia,United Kingdom,Philippines,25.44,16.29,5.43,3.96,2.95,Health,2026-11-01,54.07,Radiopaedia.org,FALSE,45.93,Health
+996,Reserving.com,Brazil,United States,Italy,France,Germany,14.25,13.97,8.76,8.23,7.66,Travel,2026-11-01,52.87,Reserving.com,FALSE,47.13,Travel
+997,Cozycozy.com,France,United States,Brazil,Italy,United Kingdom,15.87,12.05,10.96,9.76,8.6,Travel,2026-11-01,57.24,Cozycozy.com,FALSE,42.76,Travel
+998,Forvo.com,United States,Russia,Germany,Italy,Japan,18.24,8.57,5.05,4.39,3.88,Reference,2026-11-01,40.13,Forvo.com,FALSE,59.87,Reference
+999,Preply.com,United States,United Kingdom,Spain,Italy,Mexico,16.49,6.2,5.79,4.56,4.52,Education,2026-11-01,37.56,Preply.com,FALSE,62.44,Education
+1000,Trivago.com,United States,United Kingdom,Canada,Japan,Brazil,65.06,3.2,2.69,2.53,1.8,Travel,2026-11-01,75.28,Trivago.com,FALSE,24.72,Travel
